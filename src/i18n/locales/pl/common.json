@@ -31,5 +31,34 @@
     "text": "Używamy wyłącznie niezbędnych plików cookies do działania serwisu i logowania. Więcej w",
     "policy": "Polityce prywatności",
     "accept": "Akceptuję"
+  },
+  "meta": {
+    "title": "Peravenor — platforma dla nauczycieli i uczniów",
+    "description": "Peravenor to miejsce pracy nauczyciela i panel ucznia. Grupy, lekcje, zadania, obecność i finanse w jednym miejscu, z każdego przedmiotu. Do tego samodzielna nauka z AI. Bezpłatnie na start."
+  },
+  "langSelect": {
+    "placeholder": "Wybierz język",
+    "search": "Szukaj języka…",
+    "notFound": "Nic nie znaleziono"
+  },
+  "errors": {
+    "NO_AI_KEY": "AI nie jest teraz podłączone na serwerze.",
+    "AI_ERROR": "AI nie zdołało wykonać zapytania. Spróbuj ponownie.",
+    "AI_TIMEOUT": "AI nie odpowiedziało na czas. Spróbuj ponownie.",
+    "AI_UNAVAILABLE": "AI jest chwilowo niedostępne. Spróbuj za kilka minut.",
+    "AI_BUSY": "AI jest przeciążone. Spróbuj za minutę.",
+    "AI_LIMIT": "Dzienny limit zapytań AI wyczerpany ({{limit}} dziennie). Wróć jutro lub przejdź na wyższy plan.",
+    "VALIDATION": "Niektóre pola są wypełnione niepoprawnie. Sprawdź formularz.",
+    "RATE_LIMIT": "Zbyt wiele prób. Poczekaj chwilę i spróbuj ponownie.",
+    "EMAIL_TAKEN": "Konto z tym adresem email już istnieje.",
+    "INVALID_CREDENTIALS": "Nieprawidłowy email lub hasło.",
+    "SESSION_EXPIRED": "Sesja wygasła, zaloguj się ponownie.",
+    "WRONG_PASSWORD": "Obecne hasło jest nieprawidłowe.",
+    "LINK_INVALID": "Link jest nieprawidłowy lub został już użyty.",
+    "LINK_EXPIRED": "Link wygasł. Poproś o nowy.",
+    "EMAIL_ALREADY_VERIFIED": "Email jest już potwierdzony.",
+    "EMAIL_INVALID": "Sprawdź adres email.",
+    "EMAIL_DISPOSABLE": "Tymczasowe adresy email nie są akceptowane.",
+    "EMAIL_NO_MX": "Ta domena nie przyjmuje poczty. Sprawdź adres email."
   }
 }

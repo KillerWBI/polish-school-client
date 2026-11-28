@@ -1,14 +1,14 @@
 {
   "planLimit": {
-    "message": "Twój plan pozwala na nie więcej niż {{max}} {{resource}}. Aby dodać więcej, przejdź na wyższy plan.",
+    "message": "Limit Twojego planu: {{resource}} — {{max}}. Aby dodać więcej, przejdź na wyższy plan.",
     "action": "Plany",
     "resource": {
-      "groups": "grup",
-      "students": "uczniów",
-      "courses": "kursów indywidualnych",
-      "tracks": "ścieżek nauki",
-      "vocab": "słów w słowniku",
-      "notes": "notatek"
+      "groups": "grupy",
+      "students": "uczniowie",
+      "courses": "kursy indywidualne",
+      "tracks": "ścieżki nauki",
+      "vocab": "słowa w słowniku",
+      "notes": "notatki"
     }
   },
   "nav": {

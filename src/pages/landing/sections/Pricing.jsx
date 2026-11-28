@@ -30,10 +30,10 @@ export default function Pricing({ onPrimary }) {
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
         {PLANS.map(p => {
           const feats = [
-            [n(p.limits.groups), t('pricing.featGroups')],
-            [n(p.limits.students), t('pricing.featStudents')],
-            [n(p.limits.courses), t('pricing.featCourses')],
-            [n(p.limits.ai), t('pricing.featAi')],
+            [n(p.limits.groups), t('pricing.featGroups', { count: p.limits.groups })],
+            [n(p.limits.students), t('pricing.featStudents', { count: p.limits.students })],
+            [n(p.limits.courses), t('pricing.featCourses', { count: p.limits.courses })],
+            [n(p.limits.ai), t('pricing.featAi', { count: p.limits.ai })],
           ]
           return (
             <div

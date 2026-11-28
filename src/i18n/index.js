@@ -49,4 +49,18 @@ export const i18nReady = i18n
     react: { useSuspense: false },
   })
 
+// <html lang>, заголовок вкладки и meta description — на языке интерфейса.
+// В index.html они русские (их читают боты без JS); здесь — для живого посетителя и экранных читалок.
+const applyDocumentLang = () => {
+  const lng = i18n.resolvedLanguage || i18n.language
+  if (!lng) return
+  document.documentElement.lang = lng
+  const title = i18n.t('common:meta.title')
+  if (title && title !== 'meta.title') document.title = title
+  const desc = i18n.t('common:meta.description')
+  if (desc && desc !== 'meta.description') document.querySelector('meta[name="description"]')?.setAttribute('content', desc)
+}
+i18n.on('languageChanged', applyDocumentLang)
+i18n.on('loaded', applyDocumentLang) // словари ленивые — после смены языка тексты приходят позже
+
 export default i18n

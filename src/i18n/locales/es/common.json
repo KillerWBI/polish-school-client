@@ -31,5 +31,34 @@
     "text": "Solo usamos cookies esenciales para el funcionamiento del sitio y el inicio de sesión. Más información en la",
     "policy": "Política de privacidad",
     "accept": "Aceptar"
+  },
+  "meta": {
+    "title": "Peravenor — plataforma para profesores y estudiantes",
+    "description": "Peravenor es el espacio de trabajo del profesor y el panel del estudiante. Grupos, clases, tareas, asistencia y finanzas en un solo lugar, para cualquier materia. Además, aprendizaje autónomo con IA. Gratis para empezar."
+  },
+  "langSelect": {
+    "placeholder": "Elige un idioma",
+    "search": "Buscar idioma…",
+    "notFound": "No se encontró nada"
+  },
+  "errors": {
+    "NO_AI_KEY": "La IA no está conectada en el servidor en este momento.",
+    "AI_ERROR": "La IA no pudo completar la solicitud. Inténtalo de nuevo.",
+    "AI_TIMEOUT": "La IA no respondió a tiempo. Inténtalo de nuevo.",
+    "AI_UNAVAILABLE": "La IA no está disponible temporalmente. Inténtalo en unos minutos.",
+    "AI_BUSY": "La IA está sobrecargada. Inténtalo en un minuto.",
+    "AI_LIMIT": "Has agotado el límite diario de consultas de IA ({{limit}} al día). Vuelve mañana o cambia a un plan superior.",
+    "VALIDATION": "Algunos campos no son correctos. Revisa el formulario.",
+    "RATE_LIMIT": "Demasiados intentos. Espera un poco e inténtalo de nuevo.",
+    "EMAIL_TAKEN": "Ya existe una cuenta con este email.",
+    "INVALID_CREDENTIALS": "Email o contraseña incorrectos.",
+    "SESSION_EXPIRED": "La sesión ha caducado. Vuelve a iniciar sesión.",
+    "WRONG_PASSWORD": "La contraseña actual es incorrecta.",
+    "LINK_INVALID": "El enlace no es válido o ya se ha usado.",
+    "LINK_EXPIRED": "El enlace ha caducado. Solicita uno nuevo.",
+    "EMAIL_ALREADY_VERIFIED": "El email ya está confirmado.",
+    "EMAIL_INVALID": "Revisa la dirección de email.",
+    "EMAIL_DISPOSABLE": "No se aceptan direcciones de email temporales.",
+    "EMAIL_NO_MX": "Este dominio no recibe correo. Revisa la dirección de email."
   }
 }

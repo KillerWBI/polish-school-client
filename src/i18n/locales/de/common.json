@@ -31,5 +31,34 @@
     "text": "Wir verwenden nur notwendige Cookies für den Betrieb der Website und die Anmeldung. Mehr dazu in der",
     "policy": "Datenschutzerklärung",
     "accept": "Akzeptieren"
+  },
+  "meta": {
+    "title": "Peravenor — Plattform für Lehrkräfte und Lernende",
+    "description": "Peravenor ist der Arbeitsplatz für Lehrkräfte und das Dashboard für Lernende. Gruppen, Unterricht, Hausaufgaben, Anwesenheit und Finanzen an einem Ort, für jedes Fach. Dazu selbstständiges Lernen mit KI. Kostenlos starten."
+  },
+  "langSelect": {
+    "placeholder": "Sprache wählen",
+    "search": "Sprache suchen…",
+    "notFound": "Nichts gefunden"
+  },
+  "errors": {
+    "NO_AI_KEY": "Die KI ist auf dem Server derzeit nicht verbunden.",
+    "AI_ERROR": "Die KI konnte die Anfrage nicht ausführen. Bitte versuchen Sie es erneut.",
+    "AI_TIMEOUT": "Die KI hat nicht rechtzeitig geantwortet. Bitte versuchen Sie es erneut.",
+    "AI_UNAVAILABLE": "Die KI ist vorübergehend nicht verfügbar. Versuchen Sie es in ein paar Minuten.",
+    "AI_BUSY": "Die KI ist überlastet. Versuchen Sie es in einer Minute.",
+    "AI_LIMIT": "Das tägliche Limit für KI-Anfragen ist erreicht ({{limit}} pro Tag). Kommen Sie morgen wieder oder wechseln Sie zu einem höheren Tarif.",
+    "VALIDATION": "Einige Felder sind falsch ausgefüllt. Bitte prüfen Sie das Formular.",
+    "RATE_LIMIT": "Zu viele Versuche. Warten Sie kurz und versuchen Sie es erneut.",
+    "EMAIL_TAKEN": "Ein Konto mit dieser E-Mail existiert bereits.",
+    "INVALID_CREDENTIALS": "E-Mail oder Passwort ist falsch.",
+    "SESSION_EXPIRED": "Die Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.",
+    "WRONG_PASSWORD": "Das aktuelle Passwort ist falsch.",
+    "LINK_INVALID": "Der Link ist ungültig oder wurde bereits verwendet.",
+    "LINK_EXPIRED": "Der Link ist abgelaufen. Fordern Sie einen neuen an.",
+    "EMAIL_ALREADY_VERIFIED": "Die E-Mail ist bereits bestätigt.",
+    "EMAIL_INVALID": "Bitte prüfen Sie die E-Mail-Adresse.",
+    "EMAIL_DISPOSABLE": "Temporäre E-Mail-Adressen werden nicht akzeptiert.",
+    "EMAIL_NO_MX": "Diese Domain empfängt keine E-Mails. Bitte prüfen Sie die Adresse."
   }
 }

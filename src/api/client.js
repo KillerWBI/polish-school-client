@@ -17,6 +17,7 @@ client.interceptors.request.use((cfg) => {
   const token = getToken()
   if (token) cfg.headers.Authorization = `Bearer ${token}`
   cfg.headers['X-Act-As'] = getActAs() // режим админа; у остальных сервер его игнорирует
+  cfg.headers['X-Lang'] = i18n.resolvedLanguage || i18n.language // на этом языке ИИ пишет контент (utils/aiLanguage на бэке)
   // CSRF: только на мутирующие методы — на них сервер и проверяет
   const method = (cfg.method || 'get').toUpperCase()
   if (method !== 'GET' && method !== 'HEAD') {
@@ -25,6 +26,19 @@ client.interceptors.request.use((cfg) => {
   }
   return cfg
 })
+
+// Сервер пишет ошибки по-русски. Частые ошибки он помечает кодом (`code`), и здесь текст
+// заменяется переводом (common.json → errors.*) — один раз для всех мест, где ошибку показывают,
+// в т.ч. тех, что читают data.error напрямую. В русском интерфейсе текст сервера точнее перевода
+// (у валидации — конкретное поле) — его не трогаем. 5xx без кода на других языках — общий текст.
+function localizeServerError(data, status) {
+  if (!data || typeof data !== 'object') return
+  const lang = i18n.resolvedLanguage || i18n.language
+  if (lang === 'ru' || data.code === 'PLAN_LIMIT') return // PLAN_LIMIT собирается ниже, с кнопкой
+  const key = `common:errors.${data.code}`
+  if (data.code && i18n.exists(key)) data.error = i18n.t(key, { limit: data.limit })
+  else if (status >= 500) data.error = i18n.t('common:serverError')
+}
 
 // Сервер обновляет CSRF-токен вместе с сессией (login/register/refresh/me) — подхватываем.
 // В login/register он лежит внутри data (рядом с token), в /auth/me — на верхнем уровне.
@@ -61,6 +75,7 @@ client.interceptors.response.use(
 
     const status = err.response?.status
     const original = err.config
+    localizeServerError(err.response?.data, status)
     const isAuthCall = original?.url?.includes('/auth/refresh') || original?.url?.includes('/auth/login')
 
     if (status === 401 && original && !original._retry && !isAuthCall) {

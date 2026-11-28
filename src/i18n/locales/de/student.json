@@ -42,7 +42,9 @@
     "tipStart": "Wir zeigen Karten aus allen Pfaden und dem Wörterbuch, die heute zur Wiederholung anstehen. Dauert ein paar Minuten.",
     "cardHint": "Erinnern Sie sich an die Antwort und drehen Sie dann die Karte um",
     "weakTitle": "Schwache Stellen",
-    "weakSub": "Unterthemen, in denen Ihre Beherrschung noch niedrig ist — es lohnt sich, dorthin zurückzukehren."
+    "weakSub": "Unterthemen, in denen Ihre Beherrschung noch niedrig ist — es lohnt sich, dorthin zurückzukehren.",
+    "vocabLabel": "Wortschatz",
+    "trackLabel": "Lernpfad"
   },
   "cards": {
     "reviewed": "Wiederholt: {{count}}",
@@ -170,7 +172,7 @@
     "historyEmpty": "Noch keine abgeschlossenen Tests. Beginnen Sie mit dem ersten Schritt des Fahrplans.",
     "reviewAttempt": "Ansehen",
     "knowledgeMap": "Wissenskarte",
-    "exp": "Erf.",
+    "exp": "Beta",
     "locked": "Erreichen Sie {{gate}}% im vorherigen Schritt — oder öffnen Sie trotzdem",
     "lockedModule": "Erreichen Sie {{gate}}% im vorherigen Modul — oder öffnen Sie trotzdem",
     "moduleLabel": "Modul {{n}}",
@@ -334,7 +336,8 @@
     "statAttended": "Besuchte Stunden",
     "statGrade": "Durchschnittsnote",
     "statExternal": "Externe Stunden",
-    "daysShort": "Tage",
+    "daysShort_one": "Tag",
+    "daysShort_other": "Tage",
     "hoursShort": "Std.",
     "heatTitle": "Aktivität der letzten ~17 Wochen",
     "heatSub": "Unterricht, Hausaufgaben, Wörterbuch und Stunden",

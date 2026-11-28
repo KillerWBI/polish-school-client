@@ -83,6 +83,13 @@ export function formatMoney(amount, code, locale) {
   }
 }
 
+// Цена урока: у владельца (учителя) — в его валюте; валюта неизвестна (смотрит ученик) — просто число
+// без лишних нулей. Раньше показывалось сырое «50.00» из БД.
+export function formatPrice(amount, code, locale) {
+  const n = Number(amount) || 0
+  return code ? formatMoney(n, code, locale) : n.toLocaleString(locale || undefined, { maximumFractionDigits: 2 })
+}
+
 // Перевод суммы между валютами. Курсы от open.er-api.com даны к USD, поэтому
 // кросс-курс считаем через доллар: сумма → USD → целевая валюта.
 // Нет курса (сеть не ответила) → null, и вызывающий просто не покажет «≈».

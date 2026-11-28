@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useApiQuery from '../../hooks/useApiQuery'
 import useAuth from '../../hooks/useAuth'
+import { formatPrice } from '../../utils/money'
 import { getGroup, updateGroup, deleteGroup, addStudent, addPlaceholder, removeStudent, generateLessons } from '../../api/groups.api'
 import { getLessons, createLesson, updateLesson, deleteLesson } from '../../api/lessons.api'
 import { getMyStudents, mergeStudent, deletePlaceholder } from '../../api/students.api'
@@ -28,10 +29,10 @@ import PageHeader from '../../components/ui/PageHeader'
 const DAY_VALUES = [1, 2, 3, 4, 5, 6, 0]
 
 export default function GroupDetailPage() {
-  const { t } = useTranslation('teacher')
+  const { t, i18n } = useTranslation('teacher')
   const { id } = useParams()
   const navigate = useNavigate()
-  const { isTeacher } = useAuth()
+  const { isTeacher, user } = useAuth()
   const [tab, setTab] = useState('students')
   const weekdays = t('groups.weekdays', { returnObjects: true })
 
@@ -59,8 +60,8 @@ export default function GroupDetailPage() {
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 -mt-4 mb-6 text-sm text-slate-400">
         {schedule && <span className="inline-flex items-center gap-1.5"><IconCalendar size={14} /> {schedule}</span>}
-        <span className="inline-flex items-center gap-1.5"><IconPayments size={14} /> {group.pricePerLesson} {t('groupDetail.perLesson')}</span>
-        <span className="inline-flex items-center gap-1.5"><IconGroups size={14} /> {t('groupDetail.studentsCount', { n: group.students?.length ?? 0 })}</span>
+        <span className="inline-flex items-center gap-1.5"><IconPayments size={14} /> {formatPrice(group.pricePerLesson, isTeacher ? user?.currency : null, i18n.language)} {t('groupDetail.perLesson')}</span>
+        <span className="inline-flex items-center gap-1.5"><IconGroups size={14} /> {t('groupDetail.studentsCount', { count: group.students?.length ?? 0 })}</span>
         {group.chatLink && safeUrl(group.chatLink) && (
           <a href={safeUrl(group.chatLink)} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-teal-600 hover:text-teal-700 transition-colors">
@@ -107,7 +108,7 @@ function StudentsTab({ group, reload, isTeacher }) {
   return (
     <div>
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-sm font-medium text-slate-400">{t('groupDetail.studentsCount', { n: group.students?.length ?? 0 })}</h2>
+        <h2 className="text-sm font-medium text-slate-400">{t('groupDetail.studentsCount', { count: group.students?.length ?? 0 })}</h2>
         {isTeacher && (
           <div className="flex gap-2">
             <Button size="sm" variant="secondary" onClick={() => setPhModal(true)}>{t('groupDetail.addPlaceholderBtn')}</Button>

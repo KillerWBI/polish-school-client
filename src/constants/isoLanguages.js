@@ -1,6 +1,8 @@
 // Полный список языков (ISO 639-1) для словаря. Отдельно от constants/languages.js
 // (тот — короткий список для профиля, его не трогаем). Каждый элемент:
 // { code (ISO), name (англ.), native (родное написание) }.
+import i18n from '../i18n'
+
 export const ISO_LANGUAGES = [
   { code: 'ab', name: 'Abkhaz', native: 'аҧсуа' },
   { code: 'aa', name: 'Afar', native: 'Afaraf' },
@@ -157,5 +159,19 @@ export const ISO_LANGUAGES = [
 // Быстрый поиск по коду: LANG_BY_CODE.get('pl') → { code, name, native }
 export const LANG_BY_CODE = new Map(ISO_LANGUAGES.map((l) => [l.code, l]))
 
-// Человеческое имя по коду ('pl' → 'Polish'). Неизвестный/пустой код возвращаем как есть.
-export const langName = (code) => LANG_BY_CODE.get(code)?.name || code || '—'
+// Названия языков на языке интерфейса — через Intl, без своих словарей на 180 языков
+// (раньше всегда по-английски: «Spanish» в польском интерфейсе). Объект кэшируется на язык.
+const displayNames = new Map()
+const localName = (code) => {
+  const ui = i18n.resolvedLanguage || i18n.language || 'en'
+  try {
+    if (!displayNames.has(ui)) displayNames.set(ui, new Intl.DisplayNames([ui], { type: 'language' }))
+    const name = displayNames.get(ui).of(code)
+    // Устаревший или неизвестный Intl код он возвращает как есть — тогда английское имя
+    if (name && name !== code) return name.charAt(0).toLocaleUpperCase(ui) + name.slice(1)
+  } catch { /* старый браузер без Intl.DisplayNames */ }
+  return null
+}
+
+// Человеческое имя по коду ('pl' → «Польский» / «Polski» / «Polish»). Неизвестный/пустой код — как есть.
+export const langName = (code) => (code && LANG_BY_CODE.has(code) && localName(code)) || LANG_BY_CODE.get(code)?.name || code || '—'

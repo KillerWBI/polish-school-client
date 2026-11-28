@@ -45,7 +45,9 @@
     "start": "Rozpocznij powtórkę",
     "cardHint": "Przypomnij sobie odpowiedź, potem odwróć kartę",
     "weakTitle": "Słabe punkty",
-    "weakSub": "Podtematy, w których Twój poziom jest jeszcze niski — warto wrócić i poćwiczyć."
+    "weakSub": "Podtematy, w których Twój poziom jest jeszcze niski — warto wrócić i poćwiczyć.",
+    "vocabLabel": "Słownik",
+    "trackLabel": "Ścieżka nauki"
   },
   "cards": {
     "reviewed": "Powtórzono: {{count}}",
@@ -173,7 +175,7 @@
     "historyEmpty": "Brak ukończonych testów. Zacznij od pierwszego kroku planu.",
     "reviewAttempt": "Analiza",
     "knowledgeMap": "Mapa wiedzy",
-    "exp": "eksp.",
+    "exp": "Beta",
     "locked": "Opanuj poprzedni krok na {{gate}}% — albo otwórz mimo to",
     "lockedModule": "Opanuj poprzedni moduł na {{gate}}% — albo otwórz mimo to",
     "moduleLabel": "Moduł {{n}}",
@@ -336,7 +338,10 @@
     "statAttended": "Odbytych lekcji",
     "statGrade": "Średnia ocena",
     "statExternal": "Zajęć zewnętrznych",
-    "daysShort": "dni",
+    "daysShort_one": "dzień",
+    "daysShort_few": "dni",
+    "daysShort_many": "dni",
+    "daysShort_other": "dnia",
     "hoursShort": "godzin",
     "heatTitle": "Aktywność w ostatnich ~17 tygodniach",
     "heatSub": "Lekcje, zadania, słownik i zajęcia",

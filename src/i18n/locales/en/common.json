@@ -31,5 +31,34 @@
     "text": "We only use essential cookies to run the site and keep you signed in. Learn more in the",
     "policy": "Privacy Policy",
     "accept": "Accept"
+  },
+  "meta": {
+    "title": "Peravenor — a platform for teachers and students",
+    "description": "Peravenor is a teacher's workspace and a student's dashboard. Groups, lessons, homework, attendance and finances in one place, for any subject. Plus self-study with AI. Free to start."
+  },
+  "langSelect": {
+    "placeholder": "Choose a language",
+    "search": "Search languages…",
+    "notFound": "Nothing found"
+  },
+  "errors": {
+    "NO_AI_KEY": "AI is not connected on the server right now.",
+    "AI_ERROR": "AI could not complete the request. Please try again.",
+    "AI_TIMEOUT": "AI did not respond in time. Please try again.",
+    "AI_UNAVAILABLE": "AI is temporarily unavailable. Try again in a couple of minutes.",
+    "AI_BUSY": "AI is overloaded. Try again in a minute.",
+    "AI_LIMIT": "You have used today's AI requests ({{limit}} per day). Come back tomorrow or move to a higher plan.",
+    "VALIDATION": "Some fields are filled in incorrectly. Please check the form.",
+    "RATE_LIMIT": "Too many attempts. Wait a little and try again.",
+    "EMAIL_TAKEN": "An account with this email already exists.",
+    "INVALID_CREDENTIALS": "Incorrect email or password.",
+    "SESSION_EXPIRED": "Your session has expired. Please sign in again.",
+    "WRONG_PASSWORD": "The current password is incorrect.",
+    "LINK_INVALID": "The link is invalid or has already been used.",
+    "LINK_EXPIRED": "The link has expired. Request a new one.",
+    "EMAIL_ALREADY_VERIFIED": "Email is already confirmed.",
+    "EMAIL_INVALID": "Please check the email address.",
+    "EMAIL_DISPOSABLE": "Temporary email addresses are not accepted.",
+    "EMAIL_NO_MX": "This domain does not accept mail. Please check the email address."
   }
 }

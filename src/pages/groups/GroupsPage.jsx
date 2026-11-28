@@ -16,6 +16,7 @@ import Pagination from '../../components/ui/Pagination'
 import Tooltip from '../../components/ui/Tooltip'
 import PageContainer from '../../components/ui/PageContainer'
 import PageHeader from '../../components/ui/PageHeader'
+import { formatPrice } from '../../utils/money'
 
 const PAGE_SIZE = 12
 
@@ -144,7 +145,8 @@ function StudentInvitations({ onAccepted }) {
 }
 
 function GroupCard({ group, onClick }) {
-  const { t } = useTranslation('teacher')
+  const { t, i18n } = useTranslation('teacher')
+  const { user, isTeacher } = useAuth()
   const weekdays = t('groups.weekdays', { returnObjects: true })
   const schedule = (group.schedule || [])
     .map(s => `${weekdays[s.day] ?? ''} ${s.time}`)
@@ -168,7 +170,7 @@ function GroupCard({ group, onClick }) {
         </p>
       )}
       <p className="flex items-center gap-1.5 text-xs text-slate-500">
-        <IconMoney size={13} className="text-slate-400" /> {group.pricePerLesson} {t('groups.perLesson')}
+        <IconMoney size={13} className="text-slate-400" /> {formatPrice(group.pricePerLesson, isTeacher ? user?.currency : null, i18n.language)} {t('groups.perLesson')}
       </p>
     </button>
     </Tooltip>

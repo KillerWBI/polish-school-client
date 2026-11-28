@@ -42,7 +42,9 @@
     "tipStart": "Nous affichons les cartes de tous vos parcours et de votre lexique qui sont à réviser aujourd'hui. Cela prend deux minutes.",
     "cardHint": "Rappelez-vous la réponse, puis retournez la carte",
     "weakTitle": "Points faibles",
-    "weakSub": "Sous-thèmes où votre maîtrise est encore faible — il vaut la peine d'y revenir."
+    "weakSub": "Sous-thèmes où votre maîtrise est encore faible — il vaut la peine d'y revenir.",
+    "vocabLabel": "Vocabulaire",
+    "trackLabel": "Parcours d'apprentissage"
   },
   "cards": {
     "reviewed": "Révisées : {{count}}",
@@ -170,7 +172,7 @@
     "historyEmpty": "Pas encore de test terminé. Commencez par la première étape de la feuille de route.",
     "reviewAttempt": "Consulter",
     "knowledgeMap": "Carte des connaissances",
-    "exp": "exp.",
+    "exp": "Bêta",
     "locked": "Atteignez {{gate}}% à l'étape précédente — ou ouvrez quand même",
     "lockedModule": "Atteignez {{gate}}% au module précédent — ou ouvrez quand même",
     "moduleLabel": "Module {{n}}",
@@ -333,7 +335,9 @@
     "statAttended": "Cours suivis",
     "statGrade": "Note moyenne",
     "statExternal": "Cours hors plateforme",
-    "daysShort": "jours",
+    "daysShort_one": "jour",
+    "daysShort_many": "jours",
+    "daysShort_other": "jours",
     "hoursShort": "h",
     "heatTitle": "Activité des ~17 dernières semaines",
     "heatSub": "Cours, devoirs, lexique et séances",

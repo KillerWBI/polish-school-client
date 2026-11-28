@@ -31,5 +31,34 @@
     "text": "Nous utilisons uniquement les cookies nécessaires au fonctionnement du site et à la connexion. En savoir plus dans la",
     "policy": "Politique de confidentialité",
     "accept": "Accepter"
+  },
+  "meta": {
+    "title": "Peravenor — plateforme pour enseignants et élèves",
+    "description": "Peravenor est l'espace de travail de l'enseignant et le tableau de bord de l'élève. Groupes, cours, devoirs, présences et finances au même endroit, pour toutes les matières. Plus l'apprentissage autonome avec l'IA. Gratuit pour commencer."
+  },
+  "langSelect": {
+    "placeholder": "Choisir une langue",
+    "search": "Rechercher une langue…",
+    "notFound": "Aucun résultat"
+  },
+  "errors": {
+    "NO_AI_KEY": "L'IA n'est pas connectée sur le serveur pour le moment.",
+    "AI_ERROR": "L'IA n'a pas pu traiter la demande. Veuillez réessayer.",
+    "AI_TIMEOUT": "L'IA n'a pas répondu à temps. Veuillez réessayer.",
+    "AI_UNAVAILABLE": "L'IA est temporairement indisponible. Réessayez dans quelques minutes.",
+    "AI_BUSY": "L'IA est surchargée. Réessayez dans une minute.",
+    "AI_LIMIT": "La limite quotidienne de requêtes IA est atteinte ({{limit}} par jour). Revenez demain ou passez à une offre supérieure.",
+    "VALIDATION": "Certains champs sont mal remplis. Vérifiez le formulaire.",
+    "RATE_LIMIT": "Trop de tentatives. Patientez un peu et réessayez.",
+    "EMAIL_TAKEN": "Un compte avec cet email existe déjà.",
+    "INVALID_CREDENTIALS": "Email ou mot de passe incorrect.",
+    "SESSION_EXPIRED": "Votre session a expiré. Reconnectez-vous.",
+    "WRONG_PASSWORD": "Le mot de passe actuel est incorrect.",
+    "LINK_INVALID": "Le lien est invalide ou a déjà été utilisé.",
+    "LINK_EXPIRED": "Le lien a expiré. Demandez-en un nouveau.",
+    "EMAIL_ALREADY_VERIFIED": "L'email est déjà confirmé.",
+    "EMAIL_INVALID": "Vérifiez l'adresse email.",
+    "EMAIL_DISPOSABLE": "Les adresses email temporaires ne sont pas acceptées.",
+    "EMAIL_NO_MX": "Ce domaine ne reçoit pas de courrier. Vérifiez l'adresse email."
   }
 }

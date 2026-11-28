@@ -1,36 +1,34 @@
-const MONTHS_RU = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']
-const DAYS_RU   = ['Вс','Пн','Вт','Ср','Чт','Пт','Сб']
-const MONTHS_SHORT = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек']
+import i18n from '../i18n'
 
-// '2026-05-19' → '19 мая 2026'
-export const formatDate = (str) => {
-  if (!str) return ''
-  const [y, m, d] = str.split('-').map(Number)
-  return `${d} ${MONTHS_RU[m - 1]} ${y}`
+// Даты — на языке интерфейса через Intl. Раньше месяцы и дни недели были зашиты по-русски,
+// и польский интерфейс показывал «Termin oddania: 1 декабря 2026».
+const lang = () => i18n.resolvedLanguage || i18n.language || 'en'
+
+// 'YYYY-MM-DD' (или полная ISO-строка — берём дату) → локальная дата без сдвига часового пояса
+const toDate = (str) => {
+  const [y, m, d] = String(str).slice(0, 10).split('-').map(Number)
+  return new Date(y, (m || 1) - 1, d || 1, 12)
 }
-
-// '2026-05-19' → '19 мая'
-export const formatDateShort = (str) => {
-  if (!str) return ''
-  const [, m, d] = str.split('-').map(Number)
-  return `${d} ${MONTHS_SHORT[m - 1]}`
+const fmt = (str, opts) => {
+  const date = toDate(str)
+  return Number.isNaN(date.getTime()) ? '' : new Intl.DateTimeFormat(lang(), opts).format(date)
 }
+const cap = (s) => s.charAt(0).toLocaleUpperCase(lang()) + s.slice(1)
 
-// '2026-05-19' → 'Вт'
-export const formatDayName = (str) => {
-  if (!str) return ''
-  return DAYS_RU[new Date(str + 'T12:00:00').getDay()]
-}
+// '2026-05-19' → '19 мая 2026 г.' / '19 maja 2026' / 'May 19, 2026'
+export const formatDate = (str) => (str ? fmt(str, { day: 'numeric', month: 'long', year: 'numeric' }) : '')
 
-// day index 0-6 → 'Пн'
-export const dayLabel = (day) => DAYS_RU[day] ?? ''
+// '2026-05-19' → '19 мая' / '19 maj'
+export const formatDateShort = (str) => (str ? fmt(str, { day: 'numeric', month: 'short' }) : '')
 
-// '2026-05' → 'Май 2026'
-export const formatMonth = (str) => {
-  if (!str) return ''
-  const [y, m] = str.split('-').map(Number)
-  return `${MONTHS_SHORT[m - 1]} ${y}`
-}
+// '2026-05-19' → 'Вт' / 'Wt' / 'Tue'
+export const formatDayName = (str) => (str ? cap(fmt(str, { weekday: 'short' })) : '')
+
+// day index 0-6 (0 = воскресенье) → 'Пн'. 2026-11-01 — воскресенье.
+export const dayLabel = (day) => (day >= 0 && day <= 6 ? formatDayName(`2026-11-0${day + 1}`) : '')
+
+// '2026-05' → 'Май 2026' / 'Maj 2026'
+export const formatMonth = (str) => (str ? cap(fmt(`${str}-01`, { month: 'short', year: 'numeric' })) : '')
 
 // Current month as 'YYYY-MM'
 export const currentMonth = () => {

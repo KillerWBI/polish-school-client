@@ -24,9 +24,13 @@ export default function DailySessionPage() {
   const { data: weak } = useApiQuery(['weak-spots'], getWeakSpots)
   const [started, setStarted] = useState(false)
 
-  // У слов из словаря в подписи карточки — язык, чтобы было видно, что повторяется
-  const items = (data?.data || []).map((i) =>
-    i.kind === 'vocab' && i.language ? { ...i, context: `${langName(i.language)} · ${i.context}` } : i)
+  // Подпись карточки: трек — его название; слово — «Словарь · язык · пример», чтобы было видно, что повторяется
+  const items = (data?.data || []).map((i) => ({
+    ...i,
+    context: i.kind === 'vocab'
+      ? [t('study.vocabLabel'), i.language && langName(i.language), i.context].filter(Boolean).join(' · ')
+      : i.context || t('study.trackLabel'),
+  }))
   const meta  = data?.meta || { cards: 0, vocab: 0, total: 0 }
 
   if (loading) return <PageContainer width="form"><SkeletonList /></PageContainer>

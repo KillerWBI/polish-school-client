@@ -42,7 +42,7 @@ export default function ProgressPage({ embedded = false }) {
     <>
       {/* KPI */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-        <Stat Icon={Flame}        cls="bg-orange-50 text-orange-600"   value={`${streak} ${t('progress.daysShort', 'дн')}`}  label={t('progress.statStreak')} tip={t('progress.statStreakTip')} />
+        <Stat Icon={Flame}        cls="bg-orange-50 text-orange-600"   value={`${streak} ${t('progress.daysShort', { count: streak })}`}  label={t('progress.statStreak')} tip={t('progress.statStreakTip')} />
         <Stat Icon={CalendarCheck} cls="bg-emerald-50 text-emerald-600" value={attended}         label={t('progress.statAttended')} />
         <Stat Icon={Award}        cls="bg-teal-50 text-teal-600"        value={gradesAvg || '—'} label={t('progress.statGrade')} />
         <Stat Icon={Clock}        cls="bg-violet-50 text-violet-600"    value={`${extHours} ${t('progress.hoursShort', 'ч')}`}  label={t('progress.statExternal')} />

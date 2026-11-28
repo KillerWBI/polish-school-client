@@ -42,7 +42,9 @@
     "tipStart": "Te mostramos las tarjetas de todas tus rutas y del vocabulario que tocan hoy. Lleva un par de minutos.",
     "cardHint": "Recuerda la respuesta y luego gira la tarjeta",
     "weakTitle": "Puntos débiles",
-    "weakSub": "Subtemas donde tu dominio todavía es bajo — conviene volver a practicarlos."
+    "weakSub": "Subtemas donde tu dominio todavía es bajo — conviene volver a practicarlos.",
+    "vocabLabel": "Vocabulario",
+    "trackLabel": "Ruta de aprendizaje"
   },
   "cards": {
     "reviewed": "Repasadas: {{count}}",
@@ -170,7 +172,7 @@
     "historyEmpty": "Todavía no hay tests terminados. Empieza por el primer paso del itinerario.",
     "reviewAttempt": "Ver",
     "knowledgeMap": "Mapa de conocimientos",
-    "exp": "exp.",
+    "exp": "Beta",
     "locked": "Alcanza el {{gate}}% en el paso anterior — o ábrelo de todos modos",
     "lockedModule": "Alcanza el {{gate}}% en el módulo anterior — o ábrelo de todos modos",
     "moduleLabel": "Módulo {{n}}",
@@ -333,7 +335,9 @@
     "statAttended": "Clases asistidas",
     "statGrade": "Nota media",
     "statExternal": "Clases externas",
-    "daysShort": "días",
+    "daysShort_one": "día",
+    "daysShort_many": "días",
+    "daysShort_other": "días",
     "hoursShort": "h",
     "heatTitle": "Actividad de las últimas ~17 semanas",
     "heatSub": "Clases, deberes, vocabulario y sesiones",

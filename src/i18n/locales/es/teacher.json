@@ -481,8 +481,10 @@
   "groupDetail": {
     "notFound": "Grupo no encontrado",
     "backGroups": "Grupos",
-    "perLesson": "zł / clase",
-    "studentsCount": "{{n}} estudiantes",
+    "perLesson": "/ clase",
+    "studentsCount_one": "{{count}} estudiante",
+    "studentsCount_many": "{{count}} estudiantes",
+    "studentsCount_other": "{{count}} estudiantes",
     "chatGroup": "Chat del grupo",
     "tabStudents": "Estudiantes",
     "tabLessons": "Clases",

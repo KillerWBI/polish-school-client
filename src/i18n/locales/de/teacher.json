@@ -481,8 +481,9 @@
   "groupDetail": {
     "notFound": "Gruppe nicht gefunden",
     "backGroups": "Gruppen",
-    "perLesson": "zł / Stunde",
-    "studentsCount": "{{n}} Lernende",
+    "perLesson": "/ Stunde",
+    "studentsCount_one": "{{count}} Lernender",
+    "studentsCount_other": "{{count}} Lernende",
     "chatGroup": "Gruppenchat",
     "tabStudents": "Lernende",
     "tabLessons": "Unterricht",

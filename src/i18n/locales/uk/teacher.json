@@ -481,8 +481,11 @@
   "groupDetail": {
     "notFound": "Групу не знайдено",
     "backGroups": "Групи",
-    "perLesson": "zł / урок",
-    "studentsCount": "{{n}} студентів",
+    "perLesson": "/ урок",
+    "studentsCount_one": "{{count}} учень",
+    "studentsCount_few": "{{count}} учні",
+    "studentsCount_many": "{{count}} учнів",
+    "studentsCount_other": "{{count}} учня",
     "chatGroup": "Чат групи",
     "tabStudents": "Студенти",
     "tabLessons": "Уроки",

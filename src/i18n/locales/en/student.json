@@ -42,7 +42,9 @@
     "tipStart": "We'll show cards from all your tracks and vocabulary that are due for review today. Takes a couple of minutes.",
     "cardHint": "Recall the answer, then flip the card",
     "weakTitle": "Weak spots",
-    "weakSub": "Subtopics where your mastery is still low — worth going back and practising."
+    "weakSub": "Subtopics where your mastery is still low — worth going back and practising.",
+    "vocabLabel": "Vocabulary",
+    "trackLabel": "Learning track"
   },
   "cards": {
     "reviewed": "Reviewed: {{count}}",
@@ -170,7 +172,7 @@
     "historyEmpty": "No completed tests yet. Start with the first roadmap step.",
     "reviewAttempt": "Review",
     "knowledgeMap": "Knowledge map",
-    "exp": "exp.",
+    "exp": "Beta",
     "locked": "Reach {{gate}}% on the previous step — or open anyway",
     "lockedModule": "Reach {{gate}}% on the previous module — or open anyway",
     "moduleLabel": "Module {{n}}",
@@ -333,7 +335,8 @@
     "statAttended": "Lessons attended",
     "statGrade": "Average grade",
     "statExternal": "External lessons",
-    "daysShort": "days",
+    "daysShort_one": "day",
+    "daysShort_other": "days",
     "hoursShort": "hours",
     "heatTitle": "Activity over the last ~17 weeks",
     "heatSub": "Lessons, homework, vocabulary and lessons",
