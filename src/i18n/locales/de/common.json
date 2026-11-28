@@ -26,5 +26,10 @@
   "register": "Loslegen",
   "logout": "Abmelden",
   "noConnection": "Keine Verbindung zum Server",
-  "signUp": "Registrieren"
+  "signUp": "Registrieren",
+  "cookie": {
+    "text": "Wir verwenden nur notwendige Cookies für den Betrieb der Website und die Anmeldung. Mehr dazu in der",
+    "policy": "Datenschutzerklärung",
+    "accept": "Akzeptieren"
+  }
 }

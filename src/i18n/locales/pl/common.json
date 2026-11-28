@@ -26,5 +26,10 @@
   "login": "Zaloguj się",
   "register": "Rozpocznij",
   "logout": "Wyloguj się",
-  "signUp": "Rejestracja"
+  "signUp": "Rejestracja",
+  "cookie": {
+    "text": "Używamy wyłącznie niezbędnych plików cookies do działania serwisu i logowania. Więcej w",
+    "policy": "Polityce prywatności",
+    "accept": "Akceptuję"
+  }
 }

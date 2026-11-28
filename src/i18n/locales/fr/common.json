@@ -26,5 +26,10 @@
   "register": "Commencer",
   "logout": "Se déconnecter",
   "noConnection": "Pas de connexion au serveur",
-  "signUp": "S'inscrire"
+  "signUp": "S'inscrire",
+  "cookie": {
+    "text": "Nous utilisons uniquement les cookies nécessaires au fonctionnement du site et à la connexion. En savoir plus dans la",
+    "policy": "Politique de confidentialité",
+    "accept": "Accepter"
+  }
 }

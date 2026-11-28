@@ -26,5 +26,10 @@
   "login": "Log in",
   "register": "Get started",
   "logout": "Log out",
-  "signUp": "Sign up"
+  "signUp": "Sign up",
+  "cookie": {
+    "text": "We only use essential cookies to run the site and keep you signed in. Learn more in the",
+    "policy": "Privacy Policy",
+    "accept": "Accept"
+  }
 }

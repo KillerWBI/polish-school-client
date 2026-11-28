@@ -26,5 +26,10 @@
   "register": "Empezar",
   "logout": "Cerrar sesión",
   "noConnection": "Sin conexión con el servidor",
-  "signUp": "Registrarse"
+  "signUp": "Registrarse",
+  "cookie": {
+    "text": "Solo usamos cookies esenciales para el funcionamiento del sitio y el inicio de sesión. Más información en la",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar"
+  }
 }
