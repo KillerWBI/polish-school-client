@@ -1,6 +1,7 @@
 import client from './client'
 
 export const getAdminStats  = async ()       => { const { data } = await client.get('/admin/stats');  return data.data }
+export const getAdminAiUsage = async ()      => { const { data } = await client.get('/admin/ai-usage'); return data.data } // расход ИИ за месяц против выручки
 export const getAdminUsers  = async (params, signal) => { const { data } = await client.get('/admin/users', { params, signal }); return data }
 export const deactivateUser = async (id)     => { const { data } = await client.patch(`/admin/users/${id}/deactivate`); return data.data }
 export const activateUser   = async (id)     => { const { data } = await client.patch(`/admin/users/${id}/activate`);   return data.data }

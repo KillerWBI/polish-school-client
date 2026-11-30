@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from '../../utils/toast'
 import { Users, GraduationCap, LayoutGrid, DollarSign, Search, ChevronLeft, ChevronRight, RefreshCw, LifeBuoy, Check } from 'lucide-react'
-import { getAdminStats, getAdminUsers, deactivateUser, activateUser, setUserRole, setUserPlan, getSupportTickets, replySupportTicket } from '../../api/admin.api'
+import { getAdminStats, getAdminAiUsage, getAdminUsers, deactivateUser, activateUser, setUserRole, setUserPlan, getSupportTickets, replySupportTicket } from '../../api/admin.api'
 import useApiQuery from '../../hooks/useApiQuery'
 import ConfirmDialog from '../../components/ui/ConfirmDialog'
 import Modal from '../../components/ui/Modal'
@@ -30,11 +30,13 @@ export default function AdminPage() {
         { key: 'overview', label: t('admin.tabOverview') },
         { key: 'users',    label: t('admin.tabUsers') },
         { key: 'support',  label: t('admin.tabSupport') },
+        { key: 'ai',       label: t('admin.tabAi') },
       ]} />
 
       {tab === 'overview' && <OverviewTab />}
       {tab === 'users'    && <UsersTab />}
       {tab === 'support'  && <SupportTab />}
+      {tab === 'ai'       && <AiUsageTab />}
     </PageContainer>
   )
 }
@@ -81,6 +83,115 @@ function OverviewTab() {
         <p className="text-xs text-slate-400 mt-3">
           {t('admin.envNotePre')} <code className="bg-slate-100 px-1 rounded">ADMIN_EMAIL</code> {t('admin.envNotePost')}
         </p>
+      </div>
+    </div>
+  )
+}
+
+// ─── Расходы ИИ ─────────────────────────────────────────────────────────────
+// Окупаются ли тарифы: сколько ушло на платный ИИ за месяц против чистой выручки подписок.
+
+function AiUsageTab() {
+  const { t, i18n } = useTranslation('teacher')
+  const { t: tc } = useTranslation('common')
+  const { data, loading } = useApiQuery(['admin-ai-usage'], getAdminAiUsage)
+
+  if (loading) return <div className="h-40 flex items-center justify-center text-sm text-slate-400">{tc('loading')}</div>
+  if (!data)   return null
+
+  // Вызов стоит доли цента — до 4 знаков. null — бюджет без потолка (админ)
+  const usd = (n) => (n == null ? '∞' : new Intl.NumberFormat(i18n.language, {
+    style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 4,
+  }).format(n))
+  const money = (n) => <span className={n < 0 ? 'text-red-600' : 'text-emerald-600'}>{usd(n)}</span>
+  const month = new Intl.DateTimeFormat(i18n.language, { month: 'long', year: 'numeric' }).format(new Date(data.since))
+  const { totals } = data
+  const th = 'px-4 py-2.5 text-left text-xs font-medium text-slate-500'
+  const td = 'px-4 py-2.5 text-slate-700 whitespace-nowrap'
+
+  return (
+    <div className="space-y-6">
+      <h2 className="text-sm font-semibold text-slate-700">{t('admin.aiTitle', { month })}</h2>
+
+      <div className="grid sm:grid-cols-3 gap-4">
+        <div className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="text-2xl font-bold text-slate-900">{usd(totals.spent)}</div>
+          <div className="text-sm text-slate-500 mt-0.5">{t('admin.aiSpent')}</div>
+          <div className="text-xs text-slate-400 mt-2">
+            {t('admin.aiCalls', { calls: totals.calls, premium: totals.premiumCalls, fallback: totals.fallbackCalls })}
+          </div>
+        </div>
+        <div className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="text-2xl font-bold text-slate-900">{usd(totals.revenueNet)}</div>
+          <div className="text-sm text-slate-500 mt-0.5">{t('admin.aiRevenue')}</div>
+        </div>
+        <div className="rounded-2xl border border-slate-200 bg-white p-5">
+          <div className="text-2xl font-bold">{money(totals.margin)}</div>
+          <div className="text-sm text-slate-500 mt-0.5">{t('admin.aiMargin')}</div>
+        </div>
+      </div>
+
+      <div className="rounded-2xl border border-slate-200 bg-white overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead className="bg-slate-50">
+            <tr>
+              <th className={th}>{t('admin.aiPlan')}</th>
+              <th className={th}>{t('admin.aiPrice')}</th>
+              <th className={th}>{t('admin.aiBudget')}</th>
+              <th className={th}>{t('admin.aiPaying')}</th>
+              <th className={th}>{t('admin.aiPlanRevenue')}</th>
+              <th className={th}>{t('admin.aiPlanSpent')}</th>
+              <th className={th}>{t('admin.aiPlanMargin')}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-slate-100">
+            {data.plans.map((p) => (
+              <tr key={p.plan}>
+                <td className={td}><span className={`text-xs font-medium px-2 py-0.5 rounded-full ${PLAN_COLOR[p.plan]}`}>{PLAN_LABEL[p.plan]}</span></td>
+                <td className={td}>{usd(p.price)}</td>
+                <td className={td}>{usd(p.budget)}</td>
+                <td className={td}>{p.paying}</td>
+                <td className={td}>{usd(p.revenueNet)}</td>
+                <td className={td}>{usd(p.spent)}</td>
+                <td className={td}>{money(p.margin)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-xs text-slate-400">{t('admin.aiFormula', { share: Math.round(data.aiShare * 100) })}</p>
+
+      <div className="rounded-2xl border border-slate-200 bg-white overflow-x-auto">
+        <h3 className="px-4 pt-4 pb-2 text-sm font-semibold text-slate-700">{t('admin.aiTopTitle')}</h3>
+        {data.top.length === 0 ? (
+          <p className="px-4 pb-4 text-sm text-slate-400">{t('admin.aiEmpty')}</p>
+        ) : (
+          <table className="w-full text-sm">
+            <thead className="bg-slate-50">
+              <tr>
+                <th className={th}>{t('admin.aiUser')}</th>
+                <th className={th}>{t('admin.aiPlan')}</th>
+                <th className={th}>{t('admin.aiPlanSpent')}</th>
+                <th className={th}>{t('admin.aiBudget')}</th>
+                <th className={th}>{t('admin.aiPremium')}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {data.top.map((u) => (
+                <tr key={u.userId || 'deleted'}>
+                  <td className={td}>
+                    <div className="font-medium text-slate-900">{u.name || t('admin.aiDeleted')}</div>
+                    {u.email && <div className="text-xs text-slate-400">{u.email}</div>}
+                  </td>
+                  <td className={td}>{u.role === 'admin' ? t(ROLE_KEY.admin) : PLAN_LABEL[u.plan] || '—'}</td>
+                  <td className={td}>{usd(u.spent)}</td>
+                  <td className={td}>{usd(u.budget)}</td>
+                  <td className={td}>{u.premiumCalls} / {u.calls}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
       </div>
     </div>
   )
