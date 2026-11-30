@@ -1,8 +1,8 @@
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from '../../utils/toast'
-import { Users, GraduationCap, LayoutGrid, DollarSign, Search, ChevronLeft, ChevronRight, RefreshCw, LifeBuoy, Check } from 'lucide-react'
+import { Users, GraduationCap, CreditCard, Sparkles, Search, ChevronLeft, ChevronRight, RefreshCw, LifeBuoy, Check } from 'lucide-react'
 import { getAdminStats, getAdminAiUsage, getAdminUsers, deactivateUser, activateUser, setUserRole, setUserPlan, getSupportTickets, replySupportTicket } from '../../api/admin.api'
 import useApiQuery from '../../hooks/useApiQuery'
 import ConfirmDialog from '../../components/ui/ConfirmDialog'
@@ -43,47 +43,68 @@ export default function AdminPage() {
 
 // ─── Обзор ──────────────────────────────────────────────────────────────────
 
+// Только настоящие пользователи (без демо и админа), деньги — только подписки Paddle (GET /admin/stats)
 function OverviewTab() {
-  const { t } = useTranslation('teacher')
+  const { t, i18n } = useTranslation('teacher')
   const { t: tc } = useTranslation('common')
   const { data: stats, loading } = useApiQuery(['admin-stats'], getAdminStats)
 
   if (loading) return <div className="h-40 flex items-center justify-center text-sm text-slate-400">{tc('loading')}</div>
   if (!stats)  return null
 
+  // Вызов ИИ стоит доли цента — расходу до 4 знаков, выручке хватит 2
+  const usd = (n, max = 2) => new Intl.NumberFormat(i18n.language, {
+    style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: max,
+  }).format(n)
+  const { users, activity, subscriptions: subs, ai } = stats
+
   const cards = [
-    { icon: GraduationCap, label: t('admin.cardTeachers'), value: stats.teachers, color: 'bg-teal-50 text-teal-600' },
-    { icon: Users,          label: t('admin.cardStudents'), value: stats.students, color: 'bg-emerald-50 text-emerald-600' },
-    { icon: LayoutGrid,     label: t('admin.cardGroups'),   value: stats.groups,   color: 'bg-amber-50 text-amber-600' },
-    { icon: DollarSign,     label: t('admin.cardRevenue'),  value: stats.revenue.toFixed(0), color: 'bg-purple-50 text-purple-600' },
+    { icon: GraduationCap, label: t('admin.cardTeachers'), value: users.teachers, color: 'bg-teal-50 text-teal-600' },
+    { icon: Users,         label: t('admin.cardStudents'), value: users.students, color: 'bg-emerald-50 text-emerald-600' },
+    { icon: CreditCard,    label: t('admin.cardPaying'),   value: subs.paying,    color: 'bg-purple-50 text-purple-600',
+      note: t('admin.mrr', { gross: usd(subs.mrrGross), net: usd(subs.mrrNet) }) },
+    { icon: Sparkles,      label: t('admin.cardAiMonth'),  value: usd(ai.spent, 4), color: 'bg-amber-50 text-amber-600',
+      note: t('admin.aiCallsShort', { n: ai.calls }) },
+  ]
+  const activityCards = [
+    [t('admin.cardNew30'),   users.new30],
+    [t('admin.cardGroups'),  activity.groups],
+    [t('admin.cardLessons'), activity.lessons],
+    [t('admin.cardTracks'),  activity.tracks],
   ]
 
   return (
-    <div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-        {cards.map(({ icon: Icon, label, value, color }) => (
+    <div className="space-y-4">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {cards.map(({ icon: Icon, label, value, color, note }) => (
           <div key={label} className="rounded-2xl border border-slate-200 bg-white p-5">
             <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-3 ${color}`}>
               <Icon className="w-5 h-5" />
             </div>
             <div className="text-2xl font-bold text-slate-900">{value}</div>
             <div className="text-sm text-slate-500 mt-0.5">{label}</div>
+            {note && <div className="text-xs text-slate-400 mt-2">{note}</div>}
           </div>
         ))}
       </div>
 
-      <div className="rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="text-sm font-semibold text-slate-700 mb-3">{t('admin.howToTitle')}</h2>
-        <ol className="text-sm text-slate-600 space-y-2 list-decimal list-inside">
-          <li>{t('admin.howStep1')}</li>
-          <li>{t('admin.howStep2')}</li>
-          <li>{t('admin.howStep3')}</li>
-          <li>{t('admin.howStep4')}</li>
-        </ol>
-        <p className="text-xs text-slate-400 mt-3">
-          {t('admin.envNotePre')} <code className="bg-slate-100 px-1 rounded">ADMIN_EMAIL</code> {t('admin.envNotePost')}
-        </p>
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {activityCards.map(([label, value]) => (
+          <div key={label} className="rounded-2xl border border-slate-200 bg-white px-5 py-4">
+            <div className="text-xl font-semibold text-slate-900">{value}</div>
+            <div className="text-sm text-slate-500 mt-0.5">{label}</div>
+          </div>
+        ))}
       </div>
+
+      <p className="text-xs text-slate-400">{t('admin.realOnly')}</p>
+
+      {stats.demoUsers > 0 && (
+        <div className="rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm text-amber-800">
+          {t('admin.demoNote', { n: stats.demoUsers })}{' '}
+          <code className="bg-amber-100 px-1 rounded">node seed-demo.js --clean</code>
+        </div>
+      )}
     </div>
   )
 }
@@ -200,11 +221,16 @@ function AiUsageTab() {
 // ─── Пользователи ───────────────────────────────────────────────────────────
 
 function UsersTab() {
-  const { t } = useTranslation('teacher')
+  const { t, i18n } = useTranslation('teacher')
   const { t: tc } = useTranslation('common')
   const [search, setSearch]   = useState('')
   const [roleFilter, setRoleFilter] = useState('')
   const [page, setPage]       = useState(1)
+  const [q, setQ]             = useState('') // поиск с задержкой — не запрос на каждую букву
+  useEffect(() => {
+    const id = setTimeout(() => setQ(search.trim()), 300)
+    return () => clearTimeout(id)
+  }, [search])
 
   // Модальные состояния
   const [roleModal, setRoleModal]     = useState(null)  // { user, newRole }
@@ -213,19 +239,24 @@ function UsersTab() {
   const [confirmAc, setConfirmAc]     = useState(null)  // user to activate
   const [busy, setBusy]               = useState(false)
 
-  // Список — через общий кэш запросов: страница и роль в ключе, поиск фильтрует уже
-  // полученную страницу (как и раньше), поэтому в ключ не входит и лишнего запроса не делает.
+  // Поиск — на сервере по всей базе (имя, email, ник)
   const { data: res, loading, reload: load } = useApiQuery(
-    ['admin-users', { page, roleFilter }],
-    (signal) => getAdminUsers({ page, limit: 20, ...(roleFilter ? { role: roleFilter } : {}) }, signal),
+    ['admin-users', { page, roleFilter, q }],
+    (signal) => getAdminUsers({ page, limit: 20, ...(roleFilter ? { role: roleFilter } : {}), ...(q ? { q } : {}) }, signal),
   )
-
-  const q = search.toLowerCase()
-  const users = (res?.data || []).filter(u => !q
-    || u.name?.toLowerCase().includes(q)
-    || u.email?.toLowerCase().includes(q)
-    || u.username?.toLowerCase().includes(q))
+  const users = res?.data || []
   const meta = res?.meta || { total: 0, page: 1, pages: 1 }
+
+  // Цены тарифов — с сервера (config/aiBudget), а не вписанные в текст
+  const { data: stats } = useApiQuery(['admin-stats'], getAdminStats)
+  const priceOf = (plan) => {
+    const price = stats?.plans?.find(p => p.plan === plan)?.price
+    if (price == null) return ''
+    if (price === 0) return t('admin.planFree')
+    return t('admin.planPerMonth', {
+      price: new Intl.NumberFormat(i18n.language, { style: 'currency', currency: 'USD' }).format(price),
+    })
+  }
 
   // ── Действия ──
 
@@ -307,7 +338,7 @@ function UsersTab() {
       </div>
 
       {/* Счётчик */}
-      <p className="text-xs text-slate-400 mb-3">{t('admin.found', { n: users.length })} {!search && meta.total > 20 ? t('admin.ofTotal', { total: meta.total }) : ''}</p>
+      <p className="text-xs text-slate-400 mb-3">{t('admin.found', { n: meta.total })}</p>
 
       {/* Таблица */}
       {loading ? (
@@ -342,7 +373,7 @@ function UsersTab() {
       )}
 
       {/* Пагинация */}
-      {!search && meta.pages > 1 && (
+      {meta.pages > 1 && (
         <div className="flex items-center justify-center gap-3 mt-4">
           <button type="button" disabled={page <= 1} onClick={() => setPage(p => p - 1)}
             className="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 disabled:opacity-40 hover:bg-slate-50 transition-colors">
@@ -383,7 +414,6 @@ function UsersTab() {
         options={[
           ['teacher', t('admin.roleTeacher'), t('admin.roleTeacherDesc')],
           ['student', t('admin.roleStudent'), t('admin.roleStudentDesc')],
-          ['admin',   t('admin.roleAdmin'),   t('admin.roleAdminDesc')],
         ]}
         value={roleModal?.newRole}
         unchanged={roleModal?.newRole === roleModal?.user?.role}
@@ -399,10 +429,10 @@ function UsersTab() {
         title={t('admin.planModalTitle')}
         userName={planModal?.user?.name}
         options={[
-          ['free',   'Free',   t('admin.freeDesc')],
-          ['basic',  'Basic',  t('admin.basicDesc')],
-          ['pro',    'Pro',    t('admin.proDesc')],
-          ['school', 'School', t('admin.schoolDesc')],
+          ['free',   'Free',   priceOf('free')],
+          ['basic',  'Basic',  priceOf('basic')],
+          ['pro',    'Pro',    priceOf('pro')],
+          ['school', 'School', priceOf('school')],
         ]}
         value={planModal?.newPlan}
         unchanged={planModal?.newPlan === planModal?.user?.plan}
@@ -448,7 +478,12 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
     <tr className="hover:bg-slate-50 transition-colors">
       {/* Пользователь */}
       <td className="px-4 py-3">
-        <div className="font-medium text-slate-900">{user.name}</div>
+        <div className="font-medium text-slate-900">
+          {user.name}
+          {user.email?.endsWith('@linguaflow.demo') && (
+            <span className="ml-2 inline-flex px-1.5 py-0.5 rounded bg-amber-100 text-amber-700 text-[11px] font-medium align-middle">{t('admin.demoBadge')}</span>
+          )}
+        </div>
         <div className="text-xs text-slate-400">{user.email}</div>
         {user.username && <div className="text-xs text-slate-400">@{user.username}</div>}
       </td>
@@ -460,11 +495,20 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
         </span>
       </td>
 
-      {/* Тариф — у учителей и учеников (лимиты у каждой роли свои) */}
+      {/* Тариф — у учителей и учеников (лимиты у каждой роли свои); админ работает без лимитов */}
       <td className="px-4 py-3">
-        <span className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${PLAN_COLOR[user.plan] ?? 'bg-slate-100 text-slate-600'}`}>
-          {PLAN_LABEL[user.plan] ?? user.plan ?? '—'}
-        </span>
+        {user.role === 'admin' ? (
+          <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-purple-100 text-purple-700">{t('admin.planUnlimited')}</span>
+        ) : (
+          <>
+            <span className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${PLAN_COLOR[user.plan] ?? 'bg-slate-100 text-slate-600'}`}>
+              {PLAN_LABEL[user.plan] ?? user.plan ?? '—'}
+            </span>
+            {user.subscriptionStatus === 'active'
+              ? <div className="text-xs text-emerald-600 mt-0.5">{t('admin.subPaddle')}</div>
+              : user.plan !== 'free' && <div className="text-xs text-slate-400 mt-0.5">{t('admin.subManual')}</div>}
+          </>
+        )}
       </td>
 
       {/* Статус */}
@@ -481,10 +525,13 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
 
       {/* Действия */}
       <td className="px-4 py-3 text-right">
+        {/* Администратор один (ADMIN_EMAIL) и без лимитов — менять ему нечего */}
+        {user.role === 'admin' ? <span className="text-slate-300">—</span> : (
         <button ref={btnRef} type="button" onClick={handleOpen}
           className="text-sm px-3 py-1.5 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50 transition-colors">
           {t('admin.actionsBtn')}
         </button>
+        )}
 
         {/* Portal — рендерим в document.body, вне overflow-hidden таблицы */}
         {open && createPortal(
@@ -497,7 +544,7 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
               className="bg-white rounded-xl border border-slate-200 shadow-xl z-[9999] py-1 text-left max-h-72 overflow-y-auto"
             >
               <MenuSection label={t('admin.menuRole')}>
-                {['teacher', 'student', 'admin'].map(r => (
+                {['teacher', 'student'].map(r => (
                   <MenuBtn key={r} active={user.role === r}
                     onClick={() => { setOpen(false); onRole(r) }}>
                     {t(ROLE_KEY[r])}
