@@ -1,4 +1,4 @@
-import client from './client'
+import client, { AI_TIMEOUT } from './client'
 
 // Личный словарь ученика (SR-тренажёр).
 export const getVocab = async (params = {}) => {
@@ -28,7 +28,7 @@ export const bulkAddVocab = async (payload) => {
 // AI-генерация набора: { language, nativeLanguage, topic, count, level }
 // → { data:[созданные], meta:{ generated, added, skipped } }
 export const generateVocab = async (payload) => {
-  const { data } = await client.post('/vocab/generate', payload)
+  const { data } = await client.post('/vocab/generate', payload, { timeout: AI_TIMEOUT })
   return data
 }
 

@@ -1,4 +1,4 @@
-import client from './client'
+import client, { AI_TIMEOUT } from './client'
 
 export const getStudents = async () => {
   const { data } = await client.get('/users')
@@ -50,6 +50,6 @@ export const getTrackInsights = async (id, signal) => {
 
 // POST /students/:id/targeted-quiz — сгенерировать адресный тест по выбранным слабым подтемам → Quiz
 export const generateTargetedQuiz = async (id, spots, count) => {
-  const { data } = await client.post(`/students/${id}/targeted-quiz`, { spots, ...(count ? { count } : {}) })
+  const { data } = await client.post(`/students/${id}/targeted-quiz`, { spots, ...(count ? { count } : {}) }, { timeout: AI_TIMEOUT })
   return data.data
 }

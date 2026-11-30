@@ -1,10 +1,10 @@
-import client from './client'
+import client, { AI_TIMEOUT } from './client'
 
 // Флеш-карточки учебного трека (генерация ИИ + интервальное повторение).
 
 // Сгенерировать карточки по шагу трека
 export const generateCards = async (topicId, stepId, count) => {
-  const { data } = await client.post(`/topics/${topicId}/cards/generate`, { stepId, ...(count ? { count } : {}) })
+  const { data } = await client.post(`/topics/${topicId}/cards/generate`, { stepId, ...(count ? { count } : {}) }, { timeout: AI_TIMEOUT })
   return data.data // массив созданных карточек
 }
 

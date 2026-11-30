@@ -1,4 +1,4 @@
-import client from './client'
+import client, { AI_TIMEOUT } from './client'
 
 // Самостоятельные темы ученика с адаптивными AI-тестами.
 export const getTopics = async (signal) => {
@@ -33,13 +33,13 @@ export const shareTopic = async (id, shared) => {
 
 // Сгенерировать следующую практику по шагу (type: 'single' тест | 'open' открытый ответ)
 export const nextTopicQuiz = async (id, stepId, type = 'single') => {
-  const { data } = await client.post(`/topics/${id}/next`, { stepId, type })
+  const { data } = await client.post(`/topics/${id}/next`, { stepId, type }, { timeout: AI_TIMEOUT })
   return data.data // { topic, stepId, type, difficulty, questions }
 }
 
 // Оценить открытые ответы (ИИ) → { results:[{score,feedback}], avg, score, total, topic }
 export const gradeOpenAnswers = async (id, payload) => {
-  const { data } = await client.post(`/topics/${id}/grade-open`, payload)
+  const { data } = await client.post(`/topics/${id}/grade-open`, payload, { timeout: AI_TIMEOUT })
   return data.data
 }
 
@@ -52,7 +52,7 @@ export const getSources = async (id, stepId, signal) => {
 // Подобрать источники к шагу (ИИ + проверка) → сохранить и вернуть НОВЫЕ.
 // loose=true — добавить «менее проверенные» по запросу.
 export const suggestSources = async (id, stepId, loose = false) => {
-  const { data } = await client.post(`/topics/${id}/sources`, { stepId, ...(loose ? { loose: true } : {}) })
+  const { data } = await client.post(`/topics/${id}/sources`, { stepId, ...(loose ? { loose: true } : {}) }, { timeout: AI_TIMEOUT })
   return data.data // [{ id, type, title, author?, url, verified }]
 }
 
@@ -63,13 +63,13 @@ export const getTheory = async (id, stepId, signal) => {
 }
 
 export const createTheory = async (id, stepId) => {
-  const { data } = await client.post(`/topics/${id}/theory`, { stepId })
+  const { data } = await client.post(`/topics/${id}/theory`, { stepId }, { timeout: AI_TIMEOUT })
   return data.data
 }
 
 // Источники сразу ко всем подтемам модуля (один вызов ИИ) — каждый сохранён под своим stepId
 export const suggestModuleSources = async (id, moduleId) => {
-  const { data } = await client.post(`/topics/${id}/sources/module`, { moduleId })
+  const { data } = await client.post(`/topics/${id}/sources/module`, { moduleId }, { timeout: AI_TIMEOUT })
   return data.data // [{ id, stepId, type, title, author?, url, verified }]
 }
 
@@ -80,7 +80,7 @@ export const deleteSource = async (id, sourceId) => {
 
 // Импорт карточек из вставленного текста
 export const importCardsFromText = async (id, payload) => {
-  const { data } = await client.post(`/topics/${id}/cards/from-text`, payload)
+  const { data } = await client.post(`/topics/${id}/cards/from-text`, payload, { timeout: AI_TIMEOUT })
   return data.data
 }
 
