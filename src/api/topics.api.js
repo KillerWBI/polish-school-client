@@ -89,3 +89,23 @@ export const submitTopicAttempt = async (id, payload) => {
   const { data } = await client.post(`/topics/${id}/attempt`, payload)
   return data.data // обновлённая тема
 }
+
+// ── Глобальная цель: цель → темы (треки) → модули → подтемы ──
+
+// Набросок цели от ИИ (ничего не сохраняет) → { goal, themes:[{title,summary,subtopics}], assessment, maxThemes }
+export const goalOutline = async (payload) => {
+  const { data } = await client.post('/topics/goals/outline', payload, { timeout: AI_TIMEOUT })
+  return data.data
+}
+
+// Создать цель из выбранных тем — без ИИ, мгновенно
+export const createGoal = async (payload) => {
+  const { data } = await client.post('/topics/goals', payload)
+  return data.data
+}
+
+// Подробный план одной темы цели (1 запрос ИИ). Уже развёрнутая тема возвращается как есть.
+export const expandTopic = async (id) => {
+  const { data } = await client.post(`/topics/${id}/expand`, {}, { timeout: AI_TIMEOUT, quiet: true })
+  return data.data
+}

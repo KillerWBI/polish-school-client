@@ -20,6 +20,7 @@ import PageContainer from '../../components/ui/PageContainer'
 import Tabs from '../../components/ui/Tabs'
 import IdeasModal from './IdeasModal'
 import CardReview from './CardReview'
+import { GoalView, ExpandingTopic } from './Goal'
 
 const DIFF_KEY = { easy: 'diffEasy', medium: 'diffMedium', hard: 'diffHard' }
 
@@ -46,6 +47,7 @@ export default function TopicDetailPage() {
   const [ideasOpen, setIdeasOpen]       = useState(false)
   const [reviewId, setReviewId]         = useState(null) // id попытки для разбора
   const [sharing, setSharing]           = useState(false) // тоггл «поделиться с учителем»
+  const [useDraft, setUseDraft]         = useState(false) // тема цели: ИИ не смог — работаем по черновому плану
 
   if (loading) return <PageContainer><SkeletonList /></PageContainer>
   if (error || !data?.topic) {
@@ -58,6 +60,11 @@ export default function TopicDetailPage() {
   }
 
   const { topic, attempts } = data
+  // Глобальная цель — своя страница; тема цели без подробного плана — ИИ составит его сейчас
+  if (topic.kind === 'goal') return <GoalView data={data} reload={reload} />
+  if (topic.pendingExpand && !useDraft && !topic.attempts) {
+    return <ExpandingTopic topic={topic} onDone={reload} onDraft={() => setUseDraft(true)} />
+  }
   const roadmap = (Array.isArray(topic.roadmap) ? topic.roadmap : []).slice().sort((a, b) => a.order - b.order)
   const modules = groupModules(roadmap)
   const m = Math.round(topic.masteryPercent || 0)
@@ -138,7 +145,7 @@ export default function TopicDetailPage() {
 
   return (
     <PageContainer>
-      <BackLink onClick={() => navigate('/topics')} />
+      <BackLink onClick={() => navigate(topic.parentId ? `/topics/${topic.parentId}` : '/topics')} toGoal={!!topic.parentId} />
 
       {/* Шапка трека */}
       <div className="flex items-start gap-3 mt-4 mb-1">
@@ -271,11 +278,11 @@ export default function TopicDetailPage() {
   )
 }
 
-function BackLink({ onClick }) {
+function BackLink({ onClick, toGoal = false }) {
   const { t } = useTranslation('student')
   return (
     <button onClick={onClick} className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-700 transition-colors">
-      <ArrowLeft className="w-4 h-4" /> {t('detail.backToTracks')}
+      <ArrowLeft className="w-4 h-4" /> {toGoal ? t('goals.backToGoal') : t('detail.backToTracks')}
     </button>
   )
 }
