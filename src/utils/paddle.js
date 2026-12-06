@@ -1,4 +1,12 @@
 // Paddle.js v2 — оверлей-чекаут подписки. Ключи — из .env (VITE_PADDLE_*).
+import i18n from '../i18n'
+
+// Причина — разработчику в консоль; человеку — «оплата недоступна» на языке интерфейса
+const unavailable = (reason) => {
+  console.error(reason)
+  return new Error(i18n.t('common:paymentUnavailable'))
+}
+
 let paddlePromise = null
 let successHandler = null // колбэк текущего чекаута (checkout.completed)
 
@@ -10,7 +18,7 @@ const usableEmail = (e) => typeof e === 'string' && /^[^@\s]+@[^@\s]+\.[a-z]{2,}
 function loadPaddle() {
   if (paddlePromise) return paddlePromise
   const token = import.meta.env.VITE_PADDLE_CLIENT_TOKEN
-  if (!token) return Promise.reject(new Error('Paddle не настроен (нет VITE_PADDLE_CLIENT_TOKEN)'))
+  if (!token) return Promise.reject(unavailable('Paddle не настроен (нет VITE_PADDLE_CLIENT_TOKEN)'))
 
   paddlePromise = new Promise((resolve, reject) => {
     const init = () => {
@@ -32,7 +40,7 @@ function loadPaddle() {
     s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js'
     s.async = true
     s.onload = init
-    s.onerror = () => reject(new Error('Не удалось загрузить Paddle.js'))
+    s.onerror = () => reject(unavailable('Не удалось загрузить Paddle.js'))
     document.head.appendChild(s)
   })
   return paddlePromise
@@ -40,7 +48,7 @@ function loadPaddle() {
 
 // Открыть чекаут подписки. onSuccess вызовется при checkout.completed.
 export async function openCheckout({ priceId, email, userId, onSuccess }) {
-  if (!priceId) throw new Error('Не указан priceId тарифа (VITE_PADDLE_PRICE_*)')
+  if (!priceId) throw unavailable('Не указан priceId тарифа (VITE_PADDLE_PRICE_*)')
   const Paddle = await loadPaddle()
   successHandler = onSuccess || null
   Paddle.Checkout.open({

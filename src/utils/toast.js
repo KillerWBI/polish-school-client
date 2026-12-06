@@ -1,5 +1,6 @@
 // Обёртка над sonner — единая точка для уведомлений.
 import { toast as sonner } from 'sonner'
+import i18n from '../i18n'
 
 const opts = {
   duration: 3500,
@@ -21,7 +22,7 @@ export const toast = {
 
 // Извлекает понятную ошибку из axios-ошибки.
 // Упор в лимит тарифа перехватчик уже показал отдельным тостом с кнопкой — здесь молчим.
-export function errMsg(e, fallback = 'Что-то пошло не так') {
+export function errMsg(e, fallback = i18n.t('common:somethingWrong')) {
   if (e?.planLimitShown) return ''
   return e?.response?.data?.error || e?.message || fallback
 }

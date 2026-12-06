@@ -59,6 +59,19 @@
     "EMAIL_ALREADY_VERIFIED": "Email jest już potwierdzony.",
     "EMAIL_INVALID": "Sprawdź adres email.",
     "EMAIL_DISPOSABLE": "Tymczasowe adresy email nie są akceptowane.",
-    "EMAIL_NO_MX": "Ta domena nie przyjmuje poczty. Sprawdź adres email."
-  }
+    "EMAIL_NO_MX": "Ta domena nie przyjmuje poczty. Sprawdź adres email.",
+    "BAD_REQUEST": "Nie udało się wykonać działania. Sprawdź wprowadzone dane.",
+    "FORBIDDEN": "Nie masz do tego dostępu.",
+    "NOT_FOUND": "Nie znaleziono — możliwe, że zostało usunięte.",
+    "CONFLICT": "Taki wpis już istnieje."
+  },
+  "interfaceLanguage": "Język interfejsu",
+  "next": "Dalej",
+  "loadError": "Nie udało się wczytać danych",
+  "somethingWrong": "Coś poszło nie tak",
+  "crashText": "Wystąpił nieoczekiwany błąd. Wróć do poprzedniej strony lub na stronę główną.",
+  "toHome": "Strona główna",
+  "reload": "Odśwież",
+  "uploadError": "Nie udało się przesłać pliku. Spróbuj ponownie.",
+  "paymentUnavailable": "Płatność jest teraz niedostępna. Spróbuj później."
 }

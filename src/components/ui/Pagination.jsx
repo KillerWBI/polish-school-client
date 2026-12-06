@@ -1,8 +1,10 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 // Простая пагинация: prev/next + номера страниц.
 // page — текущая (1-based), pages — всего, onChange(n) — коллбэк.
 export default function Pagination({ page, pages, onChange }) {
+  const { t } = useTranslation('common')
   if (!pages || pages <= 1) return null
 
   // Показываем не более 5 номеров; скрываем крайние с многоточием
@@ -15,7 +17,7 @@ export default function Pagination({ page, pages, onChange }) {
 
   return (
     <div className="flex items-center justify-center gap-1 mt-4">
-      <NavBtn disabled={page <= 1} onClick={() => onChange(page - 1)} aria-label="Назад">
+      <NavBtn disabled={page <= 1} onClick={() => onChange(page - 1)} aria-label={t('back')}>
         <ChevronLeft className="w-4 h-4" />
       </NavBtn>
 
@@ -25,7 +27,7 @@ export default function Pagination({ page, pages, onChange }) {
           : <PageBtn key={n} active={n === page} onClick={() => onChange(n)}>{n}</PageBtn>
       )}
 
-      <NavBtn disabled={page >= pages} onClick={() => onChange(page + 1)} aria-label="Вперёд">
+      <NavBtn disabled={page >= pages} onClick={() => onChange(page + 1)} aria-label={t('next')}>
         <ChevronRight className="w-4 h-4" />
       </NavBtn>
     </div>

@@ -140,7 +140,7 @@ export function ProfileMenu({ navigate, onNavigate }) {
           <div className="py-1 border-t border-slate-100">
             <button onClick={() => setLangOpen(v => !v)} className={rowCls} aria-expanded={langOpen}>
               <IconLanguage size={16} className="text-slate-400" />
-              <span className="flex-1">{tc('language')}</span>
+              <span className="flex-1">{tc('interfaceLanguage')}</span>
               <span className="text-xs text-slate-400 uppercase">{currentLang}</span>
               <IconExpand size={14} className={`text-slate-400 transition-transform ${langOpen ? 'rotate-180' : ''}`} />
             </button>

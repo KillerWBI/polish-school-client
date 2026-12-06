@@ -59,6 +59,19 @@
     "EMAIL_ALREADY_VERIFIED": "Die E-Mail ist bereits bestätigt.",
     "EMAIL_INVALID": "Bitte prüfen Sie die E-Mail-Adresse.",
     "EMAIL_DISPOSABLE": "Temporäre E-Mail-Adressen werden nicht akzeptiert.",
-    "EMAIL_NO_MX": "Diese Domain empfängt keine E-Mails. Bitte prüfen Sie die Adresse."
-  }
+    "EMAIL_NO_MX": "Diese Domain empfängt keine E-Mails. Bitte prüfen Sie die Adresse.",
+    "BAD_REQUEST": "Die Aktion konnte nicht ausgeführt werden. Prüfen Sie Ihre Eingaben.",
+    "FORBIDDEN": "Sie haben keinen Zugriff darauf.",
+    "NOT_FOUND": "Nicht gefunden — möglicherweise wurde es gelöscht.",
+    "CONFLICT": "Dieser Eintrag existiert bereits."
+  },
+  "interfaceLanguage": "Sprache der Oberfläche",
+  "next": "Weiter",
+  "loadError": "Daten konnten nicht geladen werden",
+  "somethingWrong": "Etwas ist schiefgelaufen",
+  "crashText": "Ein unerwarteter Fehler ist aufgetreten. Gehen Sie zur vorherigen Seite oder zur Startseite.",
+  "toHome": "Startseite",
+  "reload": "Neu laden",
+  "uploadError": "Die Datei konnte nicht hochgeladen werden. Bitte versuchen Sie es erneut.",
+  "paymentUnavailable": "Die Zahlung ist gerade nicht verfügbar. Bitte versuchen Sie es später."
 }

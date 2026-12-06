@@ -1,6 +1,7 @@
 import { Component } from 'react'
 import { captureException } from '../utils/sentry.js'
 import { IconSad } from './ui/icons'
+import i18n from '../i18n'
 
 // Глобальный перехватчик ошибок рендера — спасает от белого экрана.
 export default class ErrorBoundary extends Component {
@@ -46,14 +47,15 @@ export default class ErrorBoundary extends Component {
 
   render() {
     if (!this.state.error) return this.props.children
+    const t = (k) => i18n.t(`common:${k}`)
 
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#F1F3F6] p-6">
         <div className="max-w-md w-full rounded-2xl border border-slate-200 bg-white shadow-sm p-8 text-center">
           <IconSad size={44} className="mx-auto mb-4 text-slate-300" />
-          <h1 className="text-xl font-semibold text-slate-900 mb-2">Что-то пошло не так</h1>
+          <h1 className="text-xl font-semibold text-slate-900 mb-2">{t('somethingWrong')}</h1>
           <p className="text-sm text-slate-500 mb-6">
-            Произошла непредвиденная ошибка. Вернитесь на предыдущую страницу или на главную.
+            {t('crashText')}
           </p>
           {import.meta.env.DEV && (
             <pre className="text-xs text-red-600 text-left bg-red-50 border border-red-100 p-3 rounded-lg mb-5 overflow-auto max-h-40">
@@ -64,17 +66,17 @@ export default class ErrorBoundary extends Component {
             <button
               onClick={this.handleBack}
               className="h-11 px-5 rounded-xl text-white bg-teal-500 hover:bg-teal-600 cursor-pointer transition-colors font-medium">
-              Назад
+              {t('back')}
             </button>
             <button
               onClick={this.handleHome}
               className="h-11 px-5 rounded-xl text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors font-medium">
-              На главную
+              {t('toHome')}
             </button>
             <button
               onClick={this.handleReload}
               className="h-11 px-5 rounded-xl text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors font-medium">
-              Перезагрузить
+              {t('reload')}
             </button>
           </div>
         </div>

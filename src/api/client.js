@@ -31,6 +31,8 @@ client.interceptors.request.use((cfg) => {
 // заменяется переводом (common.json → errors.*) — один раз для всех мест, где ошибку показывают,
 // в т.ч. тех, что читают data.error напрямую. В русском интерфейсе текст сервера точнее перевода
 // (у валидации — конкретное поле) — его не трогаем. 5xx без кода на других языках — общий текст.
+const STATUS_ERROR = { 400: 'BAD_REQUEST', 403: 'FORBIDDEN', 404: 'NOT_FOUND', 409: 'CONFLICT', 429: 'RATE_LIMIT' }
+
 function localizeServerError(data, status) {
   if (!data || typeof data !== 'object') return
   const lang = i18n.resolvedLanguage || i18n.language
@@ -38,6 +40,9 @@ function localizeServerError(data, status) {
   const key = `common:errors.${data.code}`
   if (data.code && i18n.exists(key)) data.error = i18n.t(key, { limit: data.limit })
   else if (status >= 500) data.error = i18n.t('common:serverError')
+  // Остальные ответы сервера без кода — русский текст. Не на русском интерфейсе
+  // показываем общий смысл по статусу: понятнее, чем фраза на чужом языке.
+  else if (STATUS_ERROR[status]) data.error = i18n.t(`common:errors.${STATUS_ERROR[status]}`)
 }
 
 // Сервер обновляет CSRF-токен вместе с сессией (login/register/refresh/me) — подхватываем.

@@ -23,6 +23,7 @@ import PageHeader from '../../components/ui/PageHeader'
 import Tabs from '../../components/ui/Tabs'
 import LanguagesEditor from '../profile/components/LanguagesEditor'
 import SocialsEditor   from '../profile/components/SocialsEditor'
+import { SUPPORTED, LANG_NAMES } from '../../i18n/countryToLang'
 
 /* ═══════════════════════════════════════════════════════════
    Страница Настройки (заменяет Профиль)
@@ -107,6 +108,11 @@ function PersonalTab({ user, isTeacher, updateUser }) {
           <ReadField label={t('settings.emailStatus')} value={user.emailVerified ? t('settings.verified') : t('settings.notVerified')} accent={user.emailVerified ? 'text-emerald-600' : 'text-amber-600'} />
         </div>
         <p className="text-[11px] text-slate-400 mt-2">{t('settings.emailRoleNote')}</p>
+      </Section>
+
+      {/* Язык интерфейса и язык материалов — разные вещи: первый меняет подписи, второй — то, что пишет ИИ */}
+      <Section title={t('settings.langTitle')}>
+        <LanguageSettings user={user} updateUser={updateUser} />
       </Section>
 
       {/* Валюта: в ней хранятся и считаются все суммы преподавателя */}
@@ -423,6 +429,78 @@ function Section({ title, children }) {
       <h2 className="text-sm font-medium text-slate-600 mb-3">{title}</h2>
       {children}
     </div>
+  )
+}
+
+/* ═══════════════════════════════════════════════════════════
+   Язык интерфейса и язык материалов.
+
+   Интерфейс — подписи и кнопки, меняется сразу и хранится в браузере.
+   Материалы — на каком языке ИИ пишет новые треки, теорию, тесты и разбор ответов;
+   хранится в аккаунте (User.contentLanguage), пусто — как интерфейс.
+   Готовое не переводится: язык трека фиксируется при создании. Поэтому смену
+   языка материалов подтверждаем и прямо говорим, что прежнее останется как было.
+   ═══════════════════════════════════════════════════════════ */
+function LanguageSettings({ user, updateUser }) {
+  const { t, i18n } = useTranslation('teacher')
+  const [pending, setPending] = useState(null) // { code } — язык материалов, ждущий подтверждения
+  const [saving, setSaving]   = useState(false)
+  const uiLang = (i18n.language || 'en').split('-')[0]
+  const content = user.contentLanguage || ''
+  const nameOf = (code) => LANG_NAMES[code || uiLang] || code
+
+  const chooseUi = (lng) => {
+    i18n.changeLanguage(lng)
+    try { localStorage.setItem('lf_lang', lng) } catch { /* приватный режим */ }
+  }
+
+  const saveContent = async (code) => {
+    setSaving(true)
+    try {
+      await updateMyProfile({ contentLanguage: code || null })
+      updateUser(await fetchMe())
+      toast.success(t('settings.dataSaved'))
+    } catch (e) {
+      toast.error(errMsg(e, t('settings.saveError')))
+    } finally {
+      setSaving(false)
+      setPending(null)
+    }
+  }
+
+  const selectCls = 'w-full h-11 px-3 rounded-lg bg-white border border-slate-200 text-sm outline-none focus:border-teal-500 disabled:opacity-60'
+  return (
+    <>
+      <div className="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label className="block text-xs font-medium text-slate-600 mb-1.5">{t('settings.uiLangLabel')}</label>
+          <select value={uiLang} onChange={(e) => chooseUi(e.target.value)} className={selectCls}>
+            {SUPPORTED.map(code => <option key={code} value={code}>{LANG_NAMES[code]}</option>)}
+          </select>
+          <p className="text-[11px] text-slate-400 mt-1.5">{t('settings.uiLangHint')}</p>
+        </div>
+        <div>
+          <label className="block text-xs font-medium text-slate-600 mb-1.5">{t('settings.contentLangLabel')}</label>
+          <select value={content} disabled={saving}
+            onChange={(e) => { if (e.target.value !== content) setPending({ code: e.target.value }) }}
+            className={selectCls}>
+            <option value="">{t('settings.contentLangAuto', { lang: LANG_NAMES[uiLang] })}</option>
+            {SUPPORTED.map(code => <option key={code} value={code}>{LANG_NAMES[code]}</option>)}
+          </select>
+          <p className="text-[11px] text-slate-400 mt-1.5">{t('settings.contentLangHint')}</p>
+        </div>
+      </div>
+
+      <ConfirmDialog
+        open={Boolean(pending)}
+        onClose={() => setPending(null)}
+        onConfirm={() => saveContent(pending.code)}
+        busy={saving}
+        title={t('settings.contentLangConfirmTitle')}
+        message={t('settings.contentLangConfirmText', { from: nameOf(content), to: nameOf(pending?.code) })}
+        confirmLabel={t('settings.contentLangConfirmCta')}
+      />
+    </>
   )
 }
 

@@ -11,12 +11,13 @@ import { PageSpinner } from '../../components/ui/Spinner'
 import PageContainer from '../../components/ui/PageContainer'
 import PageHeader from '../../components/ui/PageHeader'
 import useAuth from '../../hooks/useAuth'
+import { LANG_NAMES } from '../../i18n/countryToLang'
 import QuizRunner from './QuizRunner'
 
 export default function QuizGeneratorPage({ embedded }) {
   const navigate = useNavigate()
   const { t } = useTranslation('app')
-  const { isTeacher } = useAuth()
+  const { user, isTeacher } = useAuth()
   const DIFFICULTY = [
     { v: 'easy', label: t('quiz.diffEasy') },
     { v: 'medium', label: t('quiz.diffMedium') },
@@ -29,7 +30,7 @@ export default function QuizGeneratorPage({ embedded }) {
     { v: 'truefalse', label: t('quiz.typeTrueFalse') },
     { v: 'open', label: t('quiz.typeOpen') },
   ]
-  const [form, setForm] = useState({ topic: '', count: 5, difficulty: 'medium', type: 'mixed', language: t('quiz.defaultLanguage') })
+  const [form, setForm] = useState({ topic: '', count: 5, difficulty: 'medium', type: 'mixed', language: LANG_NAMES[user?.contentLanguage] || t('quiz.defaultLanguage') })
   const [loading, setLoading] = useState(false)
   const [saving, setSaving] = useState(false)
   const [quiz, setQuiz] = useState(null)

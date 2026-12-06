@@ -865,7 +865,16 @@
     "pushDismissed": "The prompt was closed without an answer. Click again and allow notifications",
     "pushUnsupported": "This browser does not support notifications",
     "pushInstallFirst": "On iPhone, notifications work only after installing the app: Share → Add to Home Screen.",
-    "pushFail": "Could not change the setting"
+    "pushFail": "Could not change the setting",
+    "langTitle": "Language",
+    "uiLangLabel": "Interface language",
+    "uiLangHint": "Menus, buttons and labels. Changes immediately, in this browser only.",
+    "contentLangLabel": "Language of materials and AI answers",
+    "contentLangAuto": "Same as interface ({{lang}})",
+    "contentLangHint": "The AI writes new tracks, theory, tests and answer feedback in it.",
+    "contentLangConfirmTitle": "Change the materials language?",
+    "contentLangConfirmText": "New tracks, tests and AI answers will be in {{to}}. Everything already created stays in the previous language ({{from}}) — it isn't translated.",
+    "contentLangConfirmCta": "Change language"
   },
   "profile": {
     "tabProfile": "Profile",

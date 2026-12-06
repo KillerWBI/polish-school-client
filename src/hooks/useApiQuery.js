@@ -1,4 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
+import i18n from '../i18n'
 
 // Обёртка над TanStack Query с интерфейсом старого useFetch (data/loading/error/reload) —
 // чтобы не переписывать разметку всех страниц, но получить реальный кэш и stale-while-revalidate:
@@ -16,7 +17,7 @@ export default function useApiQuery(queryKey, fn, options = {}) {
     data: data ?? null,
     loading: isLoading,
     fetching: isFetching,
-    error: error ? (error.response?.data?.error || 'Ошибка загрузки') : null,
+    error: error ? (error.response?.data?.error || i18n.t('common:loadError')) : null,
     reload: refetch,
     // метка времени последнего успешного ответа — по ней удобно сбрасывать
     // локальное состояние, привязанное к конкретной порции данных

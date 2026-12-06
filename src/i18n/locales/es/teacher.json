@@ -866,7 +866,16 @@
     "pushDismissed": "Ha cerrado el aviso sin responder. Pulse de nuevo y permita las notificaciones",
     "pushUnsupported": "Este navegador no admite notificaciones",
     "pushInstallFirst": "En iPhone las notificaciones funcionan solo tras instalar la aplicación: Compartir → Añadir a pantalla de inicio.",
-    "pushFail": "No se ha podido cambiar el ajuste"
+    "pushFail": "No se ha podido cambiar el ajuste",
+    "langTitle": "Idioma",
+    "uiLangLabel": "Idioma de la interfaz",
+    "uiLangHint": "Menús, botones y textos. Cambia al momento y solo en este navegador.",
+    "contentLangLabel": "Idioma de los materiales y respuestas de la IA",
+    "contentLangAuto": "Como la interfaz ({{lang}})",
+    "contentLangHint": "En él la IA escribe nuevas rutas, teoría, tests y comentarios de respuestas.",
+    "contentLangConfirmTitle": "¿Cambiar el idioma de los materiales?",
+    "contentLangConfirmText": "Las nuevas rutas, tests y respuestas de la IA estarán en {{to}}. Todo lo ya creado se queda en el idioma anterior ({{from}}): no se traduce.",
+    "contentLangConfirmCta": "Cambiar idioma"
   },
   "profile": {
     "tabProfile": "Perfil",

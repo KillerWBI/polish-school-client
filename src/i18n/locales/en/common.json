@@ -59,6 +59,19 @@
     "EMAIL_ALREADY_VERIFIED": "Email is already confirmed.",
     "EMAIL_INVALID": "Please check the email address.",
     "EMAIL_DISPOSABLE": "Temporary email addresses are not accepted.",
-    "EMAIL_NO_MX": "This domain does not accept mail. Please check the email address."
-  }
+    "EMAIL_NO_MX": "This domain does not accept mail. Please check the email address.",
+    "BAD_REQUEST": "The action couldn't be completed. Check the data you entered.",
+    "FORBIDDEN": "You don't have access to this.",
+    "NOT_FOUND": "Not found — it may have been deleted.",
+    "CONFLICT": "This entry already exists."
+  },
+  "interfaceLanguage": "Interface language",
+  "next": "Next",
+  "loadError": "Couldn't load the data",
+  "somethingWrong": "Something went wrong",
+  "crashText": "An unexpected error occurred. Go back to the previous page or to the home page.",
+  "toHome": "Home page",
+  "reload": "Reload",
+  "uploadError": "Couldn't upload the file. Please try again.",
+  "paymentUnavailable": "Payment is unavailable right now. Please try later."
 }

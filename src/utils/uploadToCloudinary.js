@@ -1,3 +1,4 @@
+import i18n from '../i18n'
 // Загружает файл на Cloudinary напрямую из браузера.
 // Требует: VITE_CLOUDINARY_CLOUD_NAME и VITE_CLOUDINARY_UPLOAD_PRESET (unsigned preset).
 export async function uploadToCloudinary(file) {
@@ -5,7 +6,9 @@ export async function uploadToCloudinary(file) {
   const uploadPreset = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET
 
   if (!cloudName || !uploadPreset) {
-    throw new Error('Cloudinary не настроен: заполни VITE_CLOUDINARY_CLOUD_NAME и VITE_CLOUDINARY_UPLOAD_PRESET в .env')
+    // Подробность — разработчику в консоль, человеку — понятное сообщение на его языке
+    console.error('Cloudinary не настроен: заполните VITE_CLOUDINARY_CLOUD_NAME и VITE_CLOUDINARY_UPLOAD_PRESET')
+    throw new Error(i18n.t('common:uploadError'))
   }
 
   const formData = new FormData()
@@ -19,7 +22,8 @@ export async function uploadToCloudinary(file) {
 
   if (!res.ok) {
     const err = await res.json().catch(() => ({}))
-    throw new Error(err.error?.message || 'Ошибка загрузки файла на Cloudinary')
+    console.error('Cloudinary:', err.error?.message)
+    throw new Error(i18n.t('common:uploadError'))
   }
 
   const data = await res.json()

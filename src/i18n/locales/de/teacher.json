@@ -865,7 +865,16 @@
     "pushDismissed": "Die Abfrage wurde ohne Antwort geschlossen. Klicken Sie erneut und erlauben Sie Benachrichtigungen",
     "pushUnsupported": "Dieser Browser unterstützt keine Benachrichtigungen",
     "pushInstallFirst": "Auf dem iPhone funktionieren Benachrichtigungen erst nach der Installation: Teilen → Zum Home-Bildschirm.",
-    "pushFail": "Einstellung konnte nicht geändert werden"
+    "pushFail": "Einstellung konnte nicht geändert werden",
+    "langTitle": "Sprache",
+    "uiLangLabel": "Sprache der Oberfläche",
+    "uiLangHint": "Menüs, Tasten und Beschriftungen. Gilt sofort und nur in diesem Browser.",
+    "contentLangLabel": "Sprache der Materialien und KI-Antworten",
+    "contentLangAuto": "Wie die Oberfläche ({{lang}})",
+    "contentLangHint": "In dieser Sprache schreibt die KI neue Lernpfade, Theorie, Tests und Rückmeldungen zu Antworten.",
+    "contentLangConfirmTitle": "Sprache der Materialien ändern?",
+    "contentLangConfirmText": "Neue Lernpfade, Tests und KI-Antworten sind dann auf {{to}}. Alles bereits Erstellte bleibt in der bisherigen Sprache ({{from}}) — es wird nicht übersetzt.",
+    "contentLangConfirmCta": "Sprache ändern"
   },
   "profile": {
     "tabProfile": "Profil",

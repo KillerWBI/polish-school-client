@@ -866,7 +866,16 @@
     "pushDismissed": "La demande a été fermée sans réponse. Cliquez à nouveau et autorisez les notifications",
     "pushUnsupported": "Ce navigateur ne prend pas en charge les notifications",
     "pushInstallFirst": "Sur iPhone, les notifications ne fonctionnent qu’après installation : Partager → Sur l’écran d’accueil.",
-    "pushFail": "Impossible de modifier le réglage"
+    "pushFail": "Impossible de modifier le réglage",
+    "langTitle": "Langue",
+    "uiLangLabel": "Langue de l'interface",
+    "uiLangHint": "Menus, boutons et libellés. Le changement est immédiat, dans ce navigateur seulement.",
+    "contentLangLabel": "Langue des supports et des réponses de l'IA",
+    "contentLangAuto": "Comme l'interface ({{lang}})",
+    "contentLangHint": "L'IA y rédige les nouveaux parcours, la théorie, les tests et la correction des réponses.",
+    "contentLangConfirmTitle": "Changer la langue des supports ?",
+    "contentLangConfirmText": "Les nouveaux parcours, tests et réponses de l'IA seront en {{to}}. Tout ce qui existe déjà reste dans la langue précédente ({{from}}) — rien n'est traduit.",
+    "contentLangConfirmCta": "Changer de langue"
   },
   "profile": {
     "tabProfile": "Profil",

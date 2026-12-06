@@ -59,6 +59,19 @@
     "EMAIL_ALREADY_VERIFIED": "El email ya está confirmado.",
     "EMAIL_INVALID": "Revisa la dirección de email.",
     "EMAIL_DISPOSABLE": "No se aceptan direcciones de email temporales.",
-    "EMAIL_NO_MX": "Este dominio no recibe correo. Revisa la dirección de email."
-  }
+    "EMAIL_NO_MX": "Este dominio no recibe correo. Revisa la dirección de email.",
+    "BAD_REQUEST": "No se pudo realizar la acción. Revisa los datos introducidos.",
+    "FORBIDDEN": "No tienes acceso a esto.",
+    "NOT_FOUND": "No encontrado: puede que se haya eliminado.",
+    "CONFLICT": "Este registro ya existe."
+  },
+  "interfaceLanguage": "Idioma de la interfaz",
+  "next": "Siguiente",
+  "loadError": "No se pudieron cargar los datos",
+  "somethingWrong": "Algo ha salido mal",
+  "crashText": "Se ha producido un error inesperado. Vuelve a la página anterior o a la página de inicio.",
+  "toHome": "Inicio",
+  "reload": "Recargar",
+  "uploadError": "No se pudo subir el archivo. Inténtalo de nuevo.",
+  "paymentUnavailable": "El pago no está disponible ahora. Inténtalo más tarde."
 }

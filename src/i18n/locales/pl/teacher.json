@@ -867,7 +867,16 @@
     "pushDismissed": "Okno zamknięto bez odpowiedzi. Kliknij ponownie i zezwól na powiadomienia",
     "pushUnsupported": "Ta przeglądarka nie obsługuje powiadomień",
     "pushInstallFirst": "Na iPhonie powiadomienia działają dopiero po zainstalowaniu aplikacji: Udostępnij → Do ekranu początkowego.",
-    "pushFail": "Nie udało się zmienić ustawienia"
+    "pushFail": "Nie udało się zmienić ustawienia",
+    "langTitle": "Język",
+    "uiLangLabel": "Język interfejsu",
+    "uiLangHint": "Menu, przyciski i podpisy. Zmienia się od razu i tylko w tej przeglądarce.",
+    "contentLangLabel": "Język materiałów i odpowiedzi AI",
+    "contentLangAuto": "Jak język interfejsu ({{lang}})",
+    "contentLangHint": "W tym języku AI pisze nowe ścieżki, teorię, testy i omówienie odpowiedzi.",
+    "contentLangConfirmTitle": "Zmienić język materiałów?",
+    "contentLangConfirmText": "Nowe ścieżki, testy i odpowiedzi AI będą w języku: {{to}}. Wszystko, co już powstało, zostanie w poprzednim języku ({{from}}) — nie tłumaczymy tego.",
+    "contentLangConfirmCta": "Zmień język"
   },
   "profile": {
     "tabProfile": "Profil",
