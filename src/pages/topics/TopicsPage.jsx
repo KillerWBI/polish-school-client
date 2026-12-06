@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { toast } from '../../utils/toast'
-import { Plus, Trash2, ChevronRight, Lightbulb, Map, Loader2 } from 'lucide-react'
+import { Plus, Trash2, ChevronRight, Lightbulb, Map, Loader2, Compass } from 'lucide-react'
 import useApiQuery from '../../hooks/useApiQuery'
 import { getTopics, createTopic, deleteTopic } from '../../api/topics.api'
 
@@ -29,6 +29,7 @@ import PageContainer from '../../components/ui/PageContainer'
 import PageHeader from '../../components/ui/PageHeader'
 import Tooltip from '../../components/ui/Tooltip'
 import IdeasModal from './IdeasModal'
+import { GoalWizard } from './Goal'
 
 // Цвет прогресса обладания темой
 const masteryColor = (m) => m >= 70 ? 'bg-emerald-500' : m >= 40 ? 'bg-teal-500' : 'bg-amber-500'
@@ -39,6 +40,7 @@ export default function TopicsPage() {
   const { data: topics, loading, reload } = useApiQuery(['topics'], getTopics)
   const [createOpen, setCreateOpen] = useState(false)
   const [ideasOpen, setIdeasOpen]   = useState(false)
+  const [goalOpen, setGoalOpen]     = useState(false)
   const [pending, setPending]       = useState([]) // треки, которые сейчас создаются: [{ key, title, subject }]
 
   // Модалка закрывается сразу, в списке крутится карточка «Создаём трек…», пока трек не появится
@@ -67,9 +69,14 @@ export default function TopicsPage() {
         title={t('topics.title')}
         subtitle={t('topics.subtitle')}
         actions={
-          <Tooltip text={t('topics.tipCreate')} side="left">
-            <Button size="sm" onClick={() => setCreateOpen(true)}><Plus className="w-4 h-4 mr-1" /> {t('topics.addTopic')}</Button>
-          </Tooltip>
+          <div className="flex gap-2">
+            <Tooltip text={t('goals.tip')} side="left">
+              <Button size="sm" variant="secondary" onClick={() => setGoalOpen(true)}><Compass className="w-4 h-4 mr-1" /> {t('goals.add')}</Button>
+            </Tooltip>
+            <Tooltip text={t('topics.tipCreate')} side="left">
+              <Button size="sm" onClick={() => setCreateOpen(true)}><Plus className="w-4 h-4 mr-1" /> {t('topics.addTopic')}</Button>
+            </Tooltip>
+          </div>
         }
       />
 
@@ -87,17 +94,22 @@ export default function TopicsPage() {
       ) : (
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {pending.map((p) => <PendingCard key={p.key} title={p.title} subject={p.subject} />)}
-          {(topics || []).map(t => <TopicCard key={t.id} topic={t} onDeleted={reload} />)}
+          {/* Темы глобальных целей — внутри своей цели, в общем списке только цели и одиночные треки */}
+          {(topics || []).filter((x) => !x.parentId).map((x) => (
+            <TopicCard key={x.id} topic={x} onDeleted={reload}
+              themes={x.kind === 'goal' ? topics.filter((c) => c.parentId === x.id).length : null} />
+          ))}
         </div>
       )}
 
       {createOpen && <CreateModal onClose={() => setCreateOpen(false)} onSubmit={startCreate} />}
       {ideasOpen && <IdeasModal onClose={() => setIdeasOpen(false)} />}
+      {goalOpen && <GoalWizard onClose={() => setGoalOpen(false)} />}
     </PageContainer>
   )
 }
 
-function TopicCard({ topic, onDeleted }) {
+function TopicCard({ topic, onDeleted, themes = null }) {
   const { t } = useTranslation('student')
   const navigate = useNavigate()
   const [confirmDel, setConfirmDel] = useState(false)
@@ -117,10 +129,15 @@ function TopicCard({ topic, onDeleted }) {
       <button onClick={() => navigate(`/topics/${topic.id}`)} className="w-full text-left group">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
-            <div className="font-medium text-slate-900 truncate group-hover:text-teal-600 transition-colors">{topic.title}</div>
+            <div className="font-medium text-slate-900 truncate group-hover:text-teal-600 transition-colors">
+              {themes !== null && <Compass className="w-4 h-4 inline -mt-0.5 mr-1 text-indigo-500" />}{topic.title}
+            </div>
             <div className="text-xs text-slate-400 mt-0.5 flex items-center gap-1.5">
               {topic.subject ? `${topic.subject} · ` : ''}
-              <Map className="w-3 h-3" /> {steps} {t('topics.steps', { count: steps })} · {topic.attempts} {t('topics.practices', { count: topic.attempts })}
+              {themes !== null
+                ? <>{t('goals.badge')} · {themes} {t('goals.themesCount', { count: themes })}</>
+                : <><Map className="w-3 h-3" /> {steps} {t('topics.steps', { count: steps })}</>}
+              {' · '}{topic.attempts} {t('topics.practices', { count: topic.attempts })}
             </div>
           </div>
           <div className={`text-lg font-bold shrink-0 tabular-nums ${masteryText(m)}`}>{m}%</div>
@@ -147,7 +164,7 @@ function TopicCard({ topic, onDeleted }) {
         onClose={() => setConfirmDel(false)}
         onConfirm={doDelete}
         title={t('topics.deleteTitle')}
-        message={t('topics.deleteMsg', { title: topic.title })}
+        message={themes !== null ? t('goals.deleteMsg', { title: topic.title, count: themes }) : t('topics.deleteMsg', { title: topic.title })}
         confirmLabel={t('common:delete')}
         busy={busy}
       />
