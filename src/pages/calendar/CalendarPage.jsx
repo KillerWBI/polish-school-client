@@ -141,7 +141,7 @@ export default function CalendarPage() {
       </div>
 
       {/* Календарь */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
+      <div data-tour="calendar" className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
         <FullCalendar
           ref={calRef}
           plugins={CAL_PLUGINS}

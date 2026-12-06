@@ -2,7 +2,7 @@
   "title": "Aide",
   "subtitle": "Comment faire dans l'application — en bref, avec des repères directement sur les éléments.",
   "startTour": "Faire la visite",
-  "footer": "Vous n'avez pas trouvé de réponse ? Écrivez-nous — nous l'ajouterons. Et nous continuons d'enrichir les repères dans l'application : une visite interactive de l'interface est prévue.",
+  "footer": "Vous n'avez pas trouvé de réponse ? Écrivez-nous — nous l'ajouterons. Chaque rubrique a une courte visite guidée : elle s'ouvre à votre première visite, et vous pouvez la relancer via « Astuces de la page » dans le menu du profil.",
   "t": {
     "dashboard": {
       "title": "Tableau de bord",

@@ -1,0 +1,181 @@
+{
+  "ui": {
+    "step": "Paso {{n}} de {{total}}",
+    "next": "Siguiente",
+    "back": "Atrás",
+    "done": "Entendido",
+    "skip": "Omitir",
+    "never": "No volver a mostrar consejos"
+  },
+  "teacher": {
+    "dashboard": {
+      "welcome": { "title": "Bienvenido a Peravenor", "text": "Aquí gestionas estudiantes, clases, deberes, asistencia y dinero: en grupos, en clases individuales o incluso sin estudiantes en la plataforma. La primera vez que abras cada sección verás una guía breve: primero lo básico, luego lo avanzado." },
+      "quickstart": { "title": "Inicio rápido", "text": "Tres pasos para empezar: crea un grupo, añade un estudiante y pon deberes. Las marcas se completan solas." },
+      "kpi": { "title": "Las cifras clave", "text": "Clases de esta semana, deberes sin revisar, saldos de los estudiantes y asistencia. Haz clic en una tarjeta para abrir esa sección." },
+      "create": { "title": "Crear en dos clics", "text": "Desde aquí añades una clase, unos deberes o un estudiante sin cambiar de sección." },
+      "nav": { "title": "Todas las secciones", "text": "El menú de la izquierda: clases, estudiantes, deberes, asistencia, materiales, tests y pagos. Pasa el ratón por encima y se despliega con los nombres." },
+      "menu": { "title": "Todas las secciones", "text": "El botón de menú abre todas las secciones: clases, estudiantes, deberes, asistencia, materiales, tests y pagos." },
+      "plan": { "title": "Tu plan", "text": "Todos los planes tienen todas las funciones; solo cambian los límites: grupos, estudiantes y consultas a la IA. Haz clic para comparar." },
+      "profile": { "title": "Menú del perfil", "text": "Ajustes, ayuda, soporte e idioma. Aquí están también los «Consejos de la página»: repite esta guía en cualquier sección." }
+    },
+    "calendar": {
+      "intro": { "title": "Horario", "text": "Todas las clases en un calendario: las de grupo y las individuales en colores distintos." },
+      "calendar": { "title": "Mes o semana", "text": "Cambia la vista con los botones de arriba. Haz clic en una clase para ver los detalles, el enlace a la clase y el chat del grupo." },
+      "feed": { "title": "Las clases en tu calendario", "text": "En «Ajustes» hay un enlace de suscripción: añádelo a Google o Apple Calendar y tus clases aparecerán allí solas, con los cambios incluidos." }
+    },
+    "lessons": {
+      "tabs": { "title": "Grupos e individuales", "text": "La pestaña «Grupos» es para clases con varios estudiantes; «Cursos individuales», para clases uno a uno. Funcionan igual." },
+      "create": { "title": "Crear", "text": "Un grupo nuevo o un curso individual. Fija el precio por clase y los días de la semana: se crean solas las clases de tres meses." },
+      "groups": { "title": "Dentro del grupo", "text": "Abre un grupo: miembros, clases, materiales y enlace al chat. Puedes llevar estudiantes aunque no tengan cuenta." },
+      "individual": { "title": "Cursos individuales", "text": "Un curso con un solo estudiante: una serie de clases según el horario o clases sueltas a mano. Asistencia y saldo se calculan igual que en los grupos." }
+    },
+    "groupDetail": {
+      "intro": { "title": "Ficha del grupo", "text": "Horario, precio por clase y número de estudiantes. Si añades un enlace de chat, aquí aparece el botón «Chat del grupo»." },
+      "tabs": { "title": "Tres pestañas", "text": "«Estudiantes»: miembros; «Clases»: fechas, temas y materiales; «Ajustes»: horario, precio y enlaces." },
+      "students": { "title": "Cómo añadir estudiantes", "text": "«Estudiante sin cuenta»: tú llevas los registros y él no recibe nada. «Invitar»: busca al estudiante por su usuario; acepta y ve el horario, los deberes y las notas. Las invitaciones por correo se envían desde la página «Estudiantes»." },
+      "lessons": { "title": "Clases y materiales", "text": "Añade una clase a mano o genéralas según el horario. Cada clase tiene tema, enlace a la videollamada, archivos, enlaces y texto; el estudiante lo ve todo." },
+      "settings": { "title": "Ajustes del grupo", "text": "Cambia el nombre, el horario, el precio por clase y el enlace al chat." }
+    },
+    "courseDetail": {
+      "intro": { "title": "Curso individual", "text": "Un curso con un estudiante: su horario, el precio y todas las clases." },
+      "lessons": { "title": "Clases del curso", "text": "«Generar una serie» crea clases según el horario para un periodo; «+ Clase», una sola a mano. Cada clase tiene tema, materiales y enlace a la llamada." },
+      "money": { "title": "Asistencia y dinero", "text": "Marca la asistencia en «Asistencia» → «Individuales». Cada clase impartida se suma al saldo del estudiante al precio del curso." }
+    },
+    "individualLessons": {
+      "intro": { "title": "Clases sueltas", "text": "Clases individuales en forma de lista: útil cuando no hay un horario fijo." },
+      "create": { "title": "Nueva clase", "text": "Elige estudiante (o créalo sin cuenta), fecha, hora y precio. La clase aparece en el horario al momento." }
+    },
+    "students": {
+      "add": { "title": "Añadir estudiante", "text": "Tres formas: invitar por usuario, invitar por correo (hasta 50 direcciones a la vez; se registran y entran en el grupo) o crear un estudiante sin cuenta." },
+      "invites": { "title": "Invitaciones enviadas", "text": "Mientras el estudiante no acepte, la invitación se ve aquí. Puedes cancelarla." },
+      "card": { "title": "Ficha del estudiante", "text": "«Abrir ficha» muestra sus grupos y cursos, asistencia, deberes y saldo en una sola ventana." },
+      "merge": { "title": "El estudiante se registró", "text": "Si llevabas a un estudiante sin cuenta y ahora se ha registrado, pulsa «Trasladar» junto a él en el grupo y elige su cuenta. Se conservan la asistencia, los pagos y los deberes." },
+      "weak": { "title": "Puntos débiles y test dirigido", "text": "Si un estudiante comparte contigo una ruta de aprendizaje, verás sus subtemas débiles. Con ellos la IA prepara un test dirigido que puedes poner como deberes." }
+    },
+    "homework": {
+      "create": { "title": "Poner deberes", "text": "Elige un grupo, luego una clase, escribe la tarea y, si hace falta, la fecha de entrega. Puedes adjuntar un test de tu biblioteca." },
+      "check": { "title": "Revisión", "text": "Abre los deberes: quién entregó, archivos y comentarios. Pon una nota de 0 a 100 y el estudiante recibe un aviso." },
+      "quiz": { "title": "Un test en vez de corregir a mano", "text": "Si hay un test adjunto, el resultado se calcula solo y ves las respuestas de cada estudiante." }
+    },
+    "attendance": {
+      "tabs": { "title": "Registro", "text": "«Registro»: tus marcas; «Esperando a estudiantes»: pendientes de confirmar; «En disputa»: donde el estudiante no está de acuerdo." },
+      "journal": { "title": "Cómo marcar", "text": "Una cuadrícula estudiantes × fechas: haz clic en una celda para presente o ausente. Al pulsar una fecha se marca la clase entera. No olvides guardar." },
+      "confirm": { "title": "Doble confirmación", "text": "El estudiante con cuenta confirma la marca desde su lado. En los estudiantes sin cuenta, la marca cuenta al momento." },
+      "disputes": { "title": "Disputas", "text": "Si un estudiante disputa una marca, acepta su versión o mantén la tuya. Mientras la disputa siga abierta, la clase no afecta al porcentaje de asistencia." },
+      "money": { "title": "Relación con los pagos", "text": "Cada clase a la que asistió el estudiante suma su precio al saldo. No hay que calcular nada aparte." }
+    },
+    "materials": {
+      "intro": { "title": "Todos los materiales", "text": "Archivos, enlaces y textos de todas las clases en un solo lugar, con buscador." },
+      "add": { "title": "Cómo añadir", "text": "Los materiales se añaden dentro de la clase: grupo → «Clases» → clase. Los estudiantes los ven en esta misma sección." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests con IA", "text": "«Mis tests»: tu biblioteca; «Crear»: un test nuevo sobre cualquier tema." },
+      "create": { "title": "Crear un test", "text": "Indica tema, número de preguntas, dificultad y tipo: una respuesta, varias, verdadero/falso, abierta o mixta, con opciones trampa y respuestas para escribir." },
+      "assign": { "title": "Asignar a estudiantes", "text": "Guarda el test y pasará a tu biblioteca. Adjúntalo a unos deberes y el resultado se calcula solo." },
+      "targeted": { "title": "Test dirigido", "text": "En la página «Estudiantes» puedes preparar un test según los puntos débiles de un estudiante concreto, si ha compartido su ruta de aprendizaje." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanzas", "text": "«Saldos»: quién debe cuánto; «Facturas»: documentos de pago; «Historial de pagos»: todo lo recibido." },
+      "debts": { "title": "El saldo se calcula solo", "text": "Saldo = clases impartidas × precio − pagos. ¿Te han pagado? Pulsa «Registrar» junto al estudiante." },
+      "review": { "title": "Pagos de los estudiantes", "text": "El estudiante puede comunicar un pago con captura de pantalla. Te llega para revisar: apruébalo y el saldo baja, o recházalo indicando el motivo." },
+      "invoices": { "title": "Facturas", "text": "Emite una factura por un periodo: las clases y los importes se rellenan solos. Imprímela o guárdala en PDF y después márcala como pagada." },
+      "details": { "title": "Tus datos de cobro", "text": "Completa los métodos de cobro en «Ajustes» (IBAN, BLIK, PayPal, Revolut y otros): el estudiante los verá en la página de pago." }
+    },
+    "settings": {
+      "tabs": { "title": "Ajustes", "text": "«Datos personales», «Métodos de cobro» y «Seguridad» (cambio de contraseña)." },
+      "profile": { "title": "Usuario y perfil", "text": "Tu usuario (@username) es como te encuentran los estudiantes. Aquí también eliges la moneda de precios y saldos." },
+      "payment": { "title": "Métodos de cobro", "text": "Añade los datos a los que los estudiantes envían el dinero. Sin ellos, los estudiantes no tienen dónde pagar." },
+      "extra": { "title": "Calendario y notificaciones", "text": "Enlace de suscripción para Google o Apple Calendar y notificaciones en el móvil aunque la app esté cerrada." }
+    },
+    "plans": {
+      "intro": { "title": "Planes", "text": "Todas las funciones en todos los planes. Solo cambian los límites: grupos, estudiantes, cursos individuales y consultas a la IA al día." },
+      "manage": { "title": "Pago y cancelación", "text": "El pago lo gestiona Paddle. Aquí administras la suscripción: la cancelación se aplica al final del periodo pagado." }
+    },
+    "notifications": {
+      "intro": { "title": "Todos los eventos", "text": "Deberes entregados, pagos, invitaciones, asistencia. Lo leído desaparece de la campana al cabo de una hora, pero queda aquí." },
+      "push": { "title": "En el móvil", "text": "Activa las notificaciones en «Ajustes»: llegan aunque la app esté cerrada. En iPhone, solo en la app instalada." }
+    }
+  },
+  "student": {
+    "dashboard": {
+      "welcome": { "title": "Bienvenido a Peravenor", "text": "Aquí estudias con un docente o por tu cuenta: horario, deberes, notas y además rutas de aprendizaje, tests y vocabulario. La primera vez que abras cada sección verás una guía breve." },
+      "kpi": { "title": "Tu semana de un vistazo", "text": "Clases de esta semana, deberes pendientes, asistencia y saldo. Haz clic en una tarjeta para abrir esa sección." },
+      "nav": { "title": "Todas las secciones", "text": "El menú de la izquierda: «Con docente» — grupos, deberes, asistencia, pagos; «Por tu cuenta» — rutas de aprendizaje, tests, vocabulario y diario." },
+      "menu": { "title": "Todas las secciones", "text": "El botón de menú lo abre todo: clases con docente y estudio por tu cuenta — rutas, tests, vocabulario y diario." },
+      "self": { "title": "Aprende también sin docente", "text": "Las rutas de aprendizaje preparan un plan sobre cualquier tema, los tests se adaptan a tu nivel y el vocabulario te recuerda repasar. Empieza por «Rutas de aprendizaje»." },
+      "profile": { "title": "Menú del perfil", "text": "Ajustes, ayuda, soporte e idioma. Aquí están también los «Consejos de la página»: repite esta guía en cualquier sección." }
+    },
+    "calendar": {
+      "intro": { "title": "Horario", "text": "Todas tus clases: en grupo, individuales y fuera de la plataforma, en colores distintos." },
+      "calendar": { "title": "Mes o semana", "text": "Cambia la vista con los botones de arriba. Haz clic en una clase para ver los detalles y el botón para entrar." },
+      "feed": { "title": "Las clases en tu calendario", "text": "En «Ajustes» hay un enlace de suscripción: añádelo a Google o Apple Calendar y tus clases aparecerán allí solas." }
+    },
+    "study": {
+      "intro": { "title": "Repaso diario", "text": "Todo lo que toca repasar hoy: tarjetas de todas tus rutas de aprendizaje y de tu vocabulario." },
+      "how": { "title": "Cómo funciona", "text": "Si la recuerdas, la tarjeta vuelve más tarde; si fallas, vuelve pronto. Así repasas justo cuando empiezas a olvidar. Bastan 10 minutos al día." }
+    },
+    "groups": {
+      "intro": { "title": "Mis grupos", "text": "Los grupos en los que estudias: horario, clases y materiales." },
+      "invites": { "title": "Invitaciones", "text": "Cuando un docente te invite, la invitación aparecerá aquí: pulsa «Aceptar». Para que te encuentren, elige un usuario en «Ajustes»." }
+    },
+    "homework": {
+      "intro": { "title": "Deberes", "text": "Tareas de tus docentes con fecha de entrega: quién las puso, en qué grupo y para qué clase." },
+      "submit": { "title": "Cómo entregar", "text": "Abre los deberes → «Entregar»: adjunta un archivo o escribe un comentario. Si hay un test adjunto, hazlo aquí mismo." },
+      "grade": { "title": "Nota", "text": "Tras la revisión, la nota de 0 a 100 aparece en la tarjeta de los deberes y recibes un aviso." }
+    },
+    "attendance": {
+      "tabs": { "title": "Asistencia", "text": "«Historial»: tu asistencia; «Confirmar»: marcas del docente que esperan tu respuesta; «En disputa»: donde no estuviste de acuerdo." },
+      "confirm": { "title": "Confirma o disputa", "text": "Pulsa «Presente» o «Ausente». Si el docente se equivocó, dispútala: verá la disputa y la resolverá." }
+    },
+    "materials": {
+      "intro": { "title": "Materiales", "text": "Archivos, enlaces y textos de todas las clases en un solo lugar, con buscador." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanzas", "text": "«Mi saldo»: por cada docente; «Facturas»: documentos de pago; «Historial de pagos»: qué pagaste y cuándo." },
+      "pay": { "title": "Cómo pagar", "text": "«Pagar» abre los datos de cobro del docente. Envía el dinero, añade una captura: el docente lo revisa y tu saldo baja." },
+      "own": { "title": "Tus propios docentes", "text": "¿Estudias con alguien fuera de la plataforma? Lleva esas clases y su saldo en «Mi diario» → «Clases externas»: también aparecerán aquí." }
+    },
+    "topics": {
+      "create": { "title": "Nueva ruta o meta", "text": "«Tema» es una ruta de aprendizaje: la IA prepara un plan de módulos y subtemas. «Meta» es un objetivo grande como «Mecánica en un semestre»: hasta 10 temas-ruta con una estimación de tu nivel." },
+      "ideas": { "title": "¿No sabes por dónde empezar?", "text": "Ejemplos de lo que puede ser una ruta: una asignatura, un idioma, una habilidad, un libro, preparar un examen, o cualquier tema propio." },
+      "track": { "title": "Tarjeta de la ruta", "text": "La tarjeta muestra cuánto dominas el tema. Sube con cada test, y solo las preguntas difíciles llevan al 100 %." },
+      "goal": { "title": "Metas", "text": "Una meta reúne varios temas. El plan detallado de cada tema se crea al abrirlo, y el progreso de la meta es la media de los temas." }
+    },
+    "topicDetail": {
+      "intro": { "title": "Ruta de aprendizaje", "text": "El plan del tema: módulos y subtemas, con tu progreso en cada uno." },
+      "tabs": { "title": "Tres formas de aprender", "text": "«Teoría»: lo esencial del subtema con ejemplos y errores típicos; «Test»: preguntas a tu nivel; «Respuesta abierta»: la IA revisa tu respuesta desarrollada." },
+      "plan": { "title": "Paso a paso", "text": "Avanza por los subtemas en orden: la dificultad sube con tus resultados. Bajo cada subtema hay fuentes verificadas para leer." },
+      "cards": { "title": "Tarjetas", "text": "Puedes generar tarjetas de repaso o importarlas de tu propio texto: pasarán al repaso diario." },
+      "share": { "title": "Compartir con el docente", "text": "Actívalo y tu docente verá tus subtemas débiles y podrá ponerte un test dirigido. Puedes retirar el acceso." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests", "text": "«Mis tests»: hechos y guardados; «Crear»: un test nuevo sobre cualquier tema." },
+      "create": { "title": "Un test para ti", "text": "Tema, número de preguntas, dificultad y tipo: la IA prepara el test. Útil para comprobarte antes de un examen." },
+      "history": { "title": "Historial", "text": "Los tests hechos se guardan con su resultado: ves tus respuestas, las correctas y las explicaciones." }
+    },
+    "vocab": {
+      "tabs": { "title": "Vocabulario", "text": "«Repaso»: las tarjetas de hoy; «Todas las palabras»: todo tu vocabulario; «Añadir»: palabras nuevas." },
+      "add": { "title": "Tres formas de añadir", "text": "De una en una, en lista (pega pares «palabra - traducción») o como conjunto de la IA por tema y nivel. Sirve para idiomas y para términos de cualquier materia." },
+      "review": { "title": "Repaso", "text": "Las tarjetas vuelven a intervalos crecientes. Si estudias varios idiomas, elige cuál repasar ahora." }
+    },
+    "diary": {
+      "tabs": { "title": "Mi diario", "text": "«Notas», «Clases externas» y «Progreso»: tu aprendizaje en un solo lugar." },
+      "notes": { "title": "Notas", "text": "Un cuaderno personal: solo lo ves tú." },
+      "lessons": { "title": "Clases fuera de la plataforma", "text": "Profesor particular, cursos, escuela o estudio propio: añade al docente, registra clases (también con «Repetir cada semana») y marca los pagos; el saldo se calcula solo." },
+      "invite": { "title": "Invita a tu docente", "text": "El botón del sobre en la tarjeta de un docente le envía una invitación a la plataforma. Cuando se una, vuestras clases serán compartidas." },
+      "progress": { "title": "Progreso", "text": "Tu racha de días de estudio, mapa de actividad, notas, asistencia y vocabulario." }
+    },
+    "settings": {
+      "tabs": { "title": "Ajustes", "text": "«Datos personales» y «Seguridad» (cambio de contraseña)." },
+      "profile": { "title": "Usuario", "text": "Elige un usuario (@username): así te encuentra tu docente y te invita a un grupo." },
+      "extra": { "title": "Calendario y notificaciones", "text": "Enlace de suscripción para Google o Apple Calendar y notificaciones en el móvil aunque la app esté cerrada." }
+    },
+    "plans": {
+      "intro": { "title": "Planes", "text": "Todas las funciones en todos los planes. Solo cambian los límites: rutas de aprendizaje y metas, palabras del vocabulario, notas y consultas a la IA al día." }
+    },
+    "notifications": {
+      "intro": { "title": "Todos los eventos", "text": "Nuevos deberes, notas, invitaciones y marcas de asistencia. Lo leído desaparece de la campana al cabo de una hora, pero queda aquí." },
+      "push": { "title": "En el móvil", "text": "Activa las notificaciones en «Ajustes»: llegan aunque la app esté cerrada. En iPhone, solo en la app instalada." }
+    }
+  }
+}

@@ -129,7 +129,7 @@ export default function Sidebar({ onClose, collapsible = true }) {
       </nav>
 
       {/* Тариф — заметная точка входа к оплате */}
-      <div className={`shrink-0 border-t border-[#EAECEF] ${open ? 'p-3' : 'p-2 flex justify-center'}`}>
+      <div data-tour="plan" className={`shrink-0 border-t border-[#EAECEF] ${open ? 'p-3' : 'p-2 flex justify-center'}`}>
         <Tooltip side="right" text={open ? '' : t('sidebar.planTooltip', { plan: planName })}>
           <Link to="/plans" onClick={onClose}
             className={`flex items-center rounded-xl border border-teal-200 bg-teal-50 text-teal-700 hover:bg-teal-100 transition-colors ${

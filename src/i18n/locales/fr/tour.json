@@ -1,0 +1,181 @@
+{
+  "ui": {
+    "step": "Étape {{n}} sur {{total}}",
+    "next": "Suivant",
+    "back": "Retour",
+    "done": "Compris",
+    "skip": "Passer",
+    "never": "Ne plus afficher les astuces"
+  },
+  "teacher": {
+    "dashboard": {
+      "welcome": { "title": "Bienvenue sur Peravenor", "text": "Ici, vous gérez élèves, cours, devoirs, présence et argent — en groupe, en cours particuliers ou même sans élèves sur la plateforme. À votre première visite de chaque rubrique, une courte visite guidée s'affiche : l'essentiel d'abord, puis le reste." },
+      "quickstart": { "title": "Démarrage rapide", "text": "Trois étapes pour commencer : créez un groupe, ajoutez un élève et donnez un devoir. Les coches se mettent toutes seules." },
+      "kpi": { "title": "Les chiffres clés", "text": "Cours de la semaine, devoirs non corrigés, soldes des élèves et présence. Cliquez sur une carte pour ouvrir la rubrique correspondante." },
+      "create": { "title": "Créer en deux clics", "text": "Ajoutez d'ici un cours, un devoir ou un élève sans changer de rubrique." },
+      "nav": { "title": "Toutes les rubriques", "text": "Le menu de gauche : cours, élèves, devoirs, présence, supports, tests et paiements. Survolez-le : il s'ouvre avec les intitulés." },
+      "menu": { "title": "Toutes les rubriques", "text": "Le bouton de menu ouvre toutes les rubriques : cours, élèves, devoirs, présence, supports, tests et paiements." },
+      "plan": { "title": "Votre formule", "text": "Toutes les fonctions sont incluses dans chaque formule ; seules les limites changent : groupes, élèves et requêtes IA. Cliquez pour comparer." },
+      "profile": { "title": "Menu du profil", "text": "Paramètres, aide, assistance et langue. Vous y trouvez aussi « Astuces de la page » pour relancer cette visite sur n'importe quelle rubrique." }
+    },
+    "calendar": {
+      "intro": { "title": "Planning", "text": "Tous les cours dans un seul calendrier : collectifs et particuliers dans des couleurs différentes." },
+      "calendar": { "title": "Mois ou semaine", "text": "Changez de vue avec les boutons en haut. Cliquez sur un cours pour voir les détails, le lien du cours et la messagerie du groupe." },
+      "feed": { "title": "Vos cours dans votre agenda", "text": "Dans « Paramètres », un lien d'abonnement : ajoutez-le à Google ou Apple Agenda et vos cours, modifications comprises, y apparaîtront automatiquement." }
+    },
+    "lessons": {
+      "tabs": { "title": "Groupes et particuliers", "text": "L'onglet « Groupes » réunit plusieurs élèves, « Cours particuliers » le face-à-face. Les deux fonctionnent de la même façon." },
+      "create": { "title": "Créer", "text": "Un nouveau groupe ou cours particulier. Fixez le prix du cours et les jours de la semaine : trois mois de cours se créent automatiquement." },
+      "groups": { "title": "Dans un groupe", "text": "Ouvrez un groupe : membres, cours, supports et lien de messagerie. Vous pouvez suivre des élèves même sans leur compte." },
+      "individual": { "title": "Cours particuliers", "text": "Un cours avec un seul élève : une série selon le planning ou des cours isolés ajoutés à la main. Présence et solde se calculent comme pour les groupes." }
+    },
+    "groupDetail": {
+      "intro": { "title": "Fiche du groupe", "text": "Planning, prix du cours et nombre d'élèves. Si vous indiquez un lien de messagerie, le bouton « Messagerie du groupe » apparaît ici." },
+      "tabs": { "title": "Trois onglets", "text": "« Élèves » — les membres, « Cours » — dates, thèmes et supports, « Paramètres » — planning, prix et liens." },
+      "students": { "title": "Ajouter des élèves", "text": "« Élève sans compte » — vous tenez les registres vous-même, l'élève ne reçoit rien. « Inviter » — trouvez l'élève par son pseudo : il accepte et voit le planning, les devoirs et les notes. Les invitations par e-mail s'envoient depuis la page « Élèves »." },
+      "lessons": { "title": "Cours et supports", "text": "Ajoutez un cours à la main ou générez-les selon le planning. Un cours contient un thème, un lien de visio, des fichiers, des liens et du texte — l'élève voit tout cela." },
+      "settings": { "title": "Paramètres du groupe", "text": "Modifiez le nom, le planning, le prix du cours et le lien de messagerie." }
+    },
+    "courseDetail": {
+      "intro": { "title": "Cours particulier", "text": "Un cours avec un élève : son planning, son prix et tous les cours." },
+      "lessons": { "title": "Séances du cours", "text": "« Générer une série » crée des cours selon le planning sur une période, « + Cours » en ajoute un seul à la main. Un cours contient un thème, des supports et un lien d'appel." },
+      "money": { "title": "Présence et argent", "text": "Notez la présence dans « Présence » → « Particuliers ». Chaque cours donné s'ajoute au solde de l'élève au prix du cours." }
+    },
+    "individualLessons": {
+      "intro": { "title": "Cours ponctuels", "text": "Les cours particuliers sous forme de liste — pratique quand il n'y a pas de planning fixe." },
+      "create": { "title": "Nouveau cours", "text": "Choisissez l'élève (ou ajoutez-le sans compte), la date, l'heure et le prix. Le cours apparaît aussitôt dans le planning." }
+    },
+    "students": {
+      "add": { "title": "Ajouter un élève", "text": "Trois façons : inviter par pseudo, inviter par e-mail (jusqu'à 50 adresses à la fois — l'élève s'inscrit et rejoint le groupe) ou ajouter un élève sans compte." },
+      "invites": { "title": "Invitations envoyées", "text": "Tant que l'élève n'a pas accepté, l'invitation s'affiche ici. Vous pouvez l'annuler." },
+      "card": { "title": "Fiche de l'élève", "text": "« Ouvrir la fiche » affiche ses groupes et cours, sa présence, ses devoirs et son solde dans une seule fenêtre." },
+      "merge": { "title": "L'élève a créé un compte", "text": "Si vous suiviez un élève sans compte et qu'il s'est inscrit, cliquez sur « Transférer » à côté de lui dans le groupe et choisissez son compte. Présence, paiements et devoirs sont conservés." },
+      "weak": { "title": "Points faibles et test ciblé", "text": "Si un élève partage avec vous un parcours d'apprentissage, vous voyez ses sous-thèmes faibles. À partir d'eux, l'IA prépare un test ciblé à donner en devoir." }
+    },
+    "homework": {
+      "create": { "title": "Donner un devoir", "text": "Choisissez un groupe, puis un cours, rédigez la consigne et, si besoin, la date limite. Vous pouvez joindre un test de votre bibliothèque." },
+      "check": { "title": "Correction", "text": "Ouvrez le devoir : qui a rendu, fichiers et commentaires. Mettez une note de 0 à 100 — l'élève reçoit une notification." },
+      "quiz": { "title": "Un test au lieu d'une correction manuelle", "text": "Si un test est joint, le résultat est calculé automatiquement et vous voyez les réponses de chaque élève." }
+    },
+    "attendance": {
+      "tabs": { "title": "Registre", "text": "« Registre » — vos pointages, « En attente des élèves » — à confirmer par l'élève, « Contestés » — là où l'élève n'est pas d'accord." },
+      "journal": { "title": "Comment pointer", "text": "Une grille élèves × dates : cliquez sur une case pour présent ou absent. Un clic sur la date pointe tout le cours. N'oubliez pas d'enregistrer." },
+      "confirm": { "title": "Double confirmation", "text": "L'élève qui a un compte confirme le pointage de son côté. Pour les élèves sans compte, il compte tout de suite." },
+      "disputes": { "title": "Contestations", "text": "Si un élève conteste un pointage, acceptez sa version ou gardez la vôtre. Tant que la contestation est ouverte, le cours ne compte pas dans le taux de présence." },
+      "money": { "title": "Lien avec les paiements", "text": "Chaque cours suivi par l'élève ajoute son prix au solde. Rien à calculer à part." }
+    },
+    "materials": {
+      "intro": { "title": "Tous les supports", "text": "Fichiers, liens et textes de tous les cours au même endroit, avec recherche." },
+      "add": { "title": "Comment ajouter", "text": "Les supports s'ajoutent dans un cours : groupe → « Cours » → cours. Les élèves les voient dans cette même rubrique." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests avec l'IA", "text": "« Mes tests » — votre bibliothèque, « Créer » — un nouveau test sur n'importe quel sujet." },
+      "create": { "title": "Créer un test", "text": "Indiquez le sujet, le nombre de questions, la difficulté et le type : réponse unique, multiple, vrai/faux, ouverte ou mixte — avec options pièges et réponses à saisir." },
+      "assign": { "title": "Donner aux élèves", "text": "Enregistrez le test : il rejoint votre bibliothèque. Joignez-le à un devoir et le résultat se calcule tout seul." },
+      "targeted": { "title": "Test ciblé", "text": "Sur la page « Élèves », vous pouvez créer un test sur les points faibles d'un élève précis — s'il a partagé son parcours d'apprentissage." }
+    },
+    "payments": {
+      "tabs": { "title": "Finances", "text": "« Soldes » — qui doit combien, « Factures » — documents de paiement, « Historique des paiements » — tout ce qui a été reçu." },
+      "debts": { "title": "Le solde se calcule tout seul", "text": "Solde = cours donnés × prix − paiements. Vous avez été payé ? Cliquez sur « Enregistrer » à côté de l'élève." },
+      "review": { "title": "Paiements des élèves", "text": "L'élève peut signaler un paiement avec une capture d'écran. Il vous arrive pour vérification : validez-le et le solde baisse, ou refusez-le en indiquant la raison." },
+      "invoices": { "title": "Factures", "text": "Émettez une facture pour une période : cours et montants se remplissent seuls. Imprimez-la ou enregistrez-la en PDF, puis marquez-la payée." },
+      "details": { "title": "Vos coordonnées de paiement", "text": "Renseignez vos moyens de paiement dans « Paramètres » (IBAN, BLIK, PayPal, Revolut et autres) — l'élève les verra sur la page de paiement." }
+    },
+    "settings": {
+      "tabs": { "title": "Paramètres", "text": "« Données personnelles », « Moyens de paiement » et « Sécurité » (changement de mot de passe)." },
+      "profile": { "title": "Pseudo et profil", "text": "Votre pseudo (@username) permet aux élèves de vous trouver. C'est aussi ici que vous choisissez la devise des prix et des soldes." },
+      "payment": { "title": "Moyens de paiement", "text": "Ajoutez les coordonnées sur lesquelles les élèves vous paient. Sans elles, ils n'ont aucun moyen de payer." },
+      "extra": { "title": "Agenda et notifications", "text": "Lien d'abonnement pour Google ou Apple Agenda et notifications sur le téléphone, même application fermée." }
+    },
+    "plans": {
+      "intro": { "title": "Tarifs", "text": "Toutes les fonctions dans chaque formule. Seules les limites changent : groupes, élèves, cours particuliers et requêtes IA par jour." },
+      "manage": { "title": "Paiement et résiliation", "text": "Le paiement passe par Paddle. Gérez votre abonnement ici : la résiliation prend effet à la fin de la période payée." }
+    },
+    "notifications": {
+      "intro": { "title": "Tous les événements", "text": "Devoirs rendus, paiements, invitations, présence. Ce qui est lu quitte la cloche au bout d'une heure, mais reste ici." },
+      "push": { "title": "Sur votre téléphone", "text": "Activez les notifications dans « Paramètres » — elles arrivent même application fermée. Sur iPhone, uniquement dans l'application installée." }
+    }
+  },
+  "student": {
+    "dashboard": {
+      "welcome": { "title": "Bienvenue sur Peravenor", "text": "Ici, vous apprenez avec un enseignant ou en autonomie : planning, devoirs, notes, et aussi parcours d'apprentissage, tests et lexique. À votre première visite de chaque rubrique, une courte visite guidée s'affiche." },
+      "kpi": { "title": "Votre semaine en un coup d'œil", "text": "Cours de la semaine, devoirs à rendre, présence et solde. Cliquez sur une carte pour ouvrir la rubrique correspondante." },
+      "nav": { "title": "Toutes les rubriques", "text": "Le menu de gauche : « Avec l'enseignant » — groupes, devoirs, présence, paiements ; « En autonomie » — parcours d'apprentissage, tests, lexique et journal." },
+      "menu": { "title": "Toutes les rubriques", "text": "Le bouton de menu ouvre tout : cours avec un enseignant et apprentissage en autonomie — parcours, tests, lexique et journal." },
+      "self": { "title": "Apprenez aussi sans enseignant", "text": "Les parcours d'apprentissage construisent un plan sur n'importe quel sujet, les tests s'adaptent à votre niveau et le lexique vous rappelle de réviser. Commencez par « Parcours d'apprentissage »." },
+      "profile": { "title": "Menu du profil", "text": "Paramètres, aide, assistance et langue. Vous y trouvez aussi « Astuces de la page » pour relancer cette visite sur n'importe quelle rubrique." }
+    },
+    "calendar": {
+      "intro": { "title": "Planning", "text": "Tous vos cours : en groupe, particuliers et hors plateforme — dans des couleurs différentes." },
+      "calendar": { "title": "Mois ou semaine", "text": "Changez de vue avec les boutons en haut. Cliquez sur un cours pour voir les détails et le bouton pour le rejoindre." },
+      "feed": { "title": "Vos cours dans votre agenda", "text": "Dans « Paramètres », un lien d'abonnement : ajoutez-le à Google ou Apple Agenda et vos cours y apparaîtront automatiquement." }
+    },
+    "study": {
+      "intro": { "title": "Révision du jour", "text": "Tout ce qu'il faut réviser aujourd'hui : les cartes de tous vos parcours d'apprentissage et de votre lexique." },
+      "how": { "title": "Comment ça marche", "text": "Vous vous en souvenez : la carte revient plus tard ; vous vous trompez : elle revient bientôt. Vous révisez ainsi au moment où vous commencez à oublier. 10 minutes par jour suffisent." }
+    },
+    "groups": {
+      "intro": { "title": "Mes groupes", "text": "Les groupes dans lesquels vous étudiez : planning, cours et supports." },
+      "invites": { "title": "Invitations", "text": "Quand un enseignant vous invite, l'invitation apparaît ici — cliquez sur « Accepter ». Pour qu'on vous trouve, choisissez un pseudo dans « Paramètres »." }
+    },
+    "homework": {
+      "intro": { "title": "Devoirs", "text": "Les devoirs de vos enseignants avec leur date limite : qui les a donnés, dans quel groupe et pour quel cours." },
+      "submit": { "title": "Comment rendre", "text": "Ouvrez le devoir → « Rendre » : joignez un fichier ou écrivez un commentaire. Si un test est joint, faites-le directement ici." },
+      "grade": { "title": "Note", "text": "Après correction, une note de 0 à 100 apparaît sur la carte du devoir et vous recevez une notification." }
+    },
+    "attendance": {
+      "tabs": { "title": "Présence", "text": "« Historique » — vos présences, « Confirmer » — pointages de l'enseignant qui attendent votre réponse, « Contestés » — là où vous n'étiez pas d'accord." },
+      "confirm": { "title": "Confirmer ou contester", "text": "Cliquez sur « Présent » ou « Absent ». Si l'enseignant s'est trompé, contestez : il verra la contestation et tranchera." }
+    },
+    "materials": {
+      "intro": { "title": "Supports", "text": "Fichiers, liens et textes de tous les cours au même endroit, avec recherche." }
+    },
+    "payments": {
+      "tabs": { "title": "Finances", "text": "« Mon solde » — par enseignant, « Factures » — documents de paiement, « Historique des paiements » — ce que vous avez payé et quand." },
+      "pay": { "title": "Comment payer", "text": "« Payer » ouvre les coordonnées de paiement de l'enseignant. Faites le virement, ajoutez une capture : l'enseignant vérifie et votre solde baisse." },
+      "own": { "title": "Vos propres enseignants", "text": "Vous apprenez avec quelqu'un hors plateforme ? Suivez ces cours et leur solde dans « Mon journal » → « Cours hors plateforme » — ils apparaîtront aussi ici." }
+    },
+    "topics": {
+      "create": { "title": "Nouveau parcours ou objectif", "text": "« Sujet » est un parcours d'apprentissage : l'IA construit un plan en modules et sous-thèmes. « Objectif » est un grand objectif comme « La mécanique en un semestre » : jusqu'à 10 sujets-parcours avec une estimation de votre niveau." },
+      "ideas": { "title": "Vous ne savez pas par où commencer ?", "text": "Exemples de parcours : une matière scolaire, une langue, une compétence, un livre, la préparation d'un examen — ou tout sujet personnel." },
+      "track": { "title": "Carte du parcours", "text": "La carte indique votre maîtrise du sujet. Elle progresse à chaque test, et seules les questions difficiles mènent à 100 %." },
+      "goal": { "title": "Objectifs", "text": "Un objectif regroupe plusieurs sujets. Le plan détaillé de chaque sujet se crée quand vous l'ouvrez, et la progression de l'objectif est la moyenne des sujets." }
+    },
+    "topicDetail": {
+      "intro": { "title": "Parcours d'apprentissage", "text": "Le plan du sujet : modules et sous-thèmes, avec votre progression dans chacun." },
+      "tabs": { "title": "Trois façons d'apprendre", "text": "« Théorie » — l'essentiel du sous-thème avec exemples et erreurs courantes, « Test » — des questions à votre niveau, « Réponse ouverte » — l'IA corrige votre réponse rédigée." },
+      "plan": { "title": "Étape par étape", "text": "Suivez les sous-thèmes dans l'ordre : la difficulté augmente avec vos résultats. Sous chaque sous-thème, des sources vérifiées à lire." },
+      "cards": { "title": "Cartes", "text": "Générez des cartes de révision ou importez-les depuis votre propre texte — elles rejoignent la révision du jour." },
+      "share": { "title": "Partager avec l'enseignant", "text": "Activez-le : votre enseignant verra vos sous-thèmes faibles et pourra vous donner un test ciblé. Vous pouvez retirer l'accès." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests", "text": "« Mes tests » — faits et enregistrés, « Créer » — un nouveau test sur n'importe quel sujet." },
+      "create": { "title": "Un test pour vous", "text": "Sujet, nombre de questions, difficulté et type : l'IA prépare le test. Pratique pour vous tester avant un contrôle." },
+      "history": { "title": "Historique", "text": "Les tests faits sont enregistrés avec leur résultat : vous voyez vos réponses, les bonnes réponses et les explications." }
+    },
+    "vocab": {
+      "tabs": { "title": "Lexique", "text": "« Révision » — les cartes du jour, « Tous les mots » — tout votre lexique, « Ajouter » — de nouveaux mots." },
+      "add": { "title": "Trois façons d'ajouter", "text": "Un par un, en liste (collez des paires « mot - traduction ») ou en lot généré par l'IA selon un thème et un niveau. Pour les langues comme pour le vocabulaire de n'importe quelle matière." },
+      "review": { "title": "Révision", "text": "Les cartes reviennent à des intervalles croissants. Si vous apprenez plusieurs langues, choisissez celle à réviser maintenant." }
+    },
+    "diary": {
+      "tabs": { "title": "Mon journal", "text": "« Notes », « Cours hors plateforme » et « Progression » — votre apprentissage au même endroit." },
+      "notes": { "title": "Notes", "text": "Un carnet personnel — vous seul le voyez." },
+      "lessons": { "title": "Cours hors plateforme", "text": "Professeur particulier, cours, école ou autoformation : ajoutez l'enseignant, notez les cours (« Répéter chaque semaine » fonctionne aussi) et cochez les paiements — le solde se calcule tout seul." },
+      "invite": { "title": "Invitez votre enseignant", "text": "Le bouton enveloppe sur la carte d'un enseignant lui envoie une invitation sur la plateforme. Une fois inscrit, vos cours deviennent partagés." },
+      "progress": { "title": "Progression", "text": "Votre série de jours d'étude, la carte d'activité, les notes, la présence et le lexique." }
+    },
+    "settings": {
+      "tabs": { "title": "Paramètres", "text": "« Données personnelles » et « Sécurité » (changement de mot de passe)." },
+      "profile": { "title": "Pseudo", "text": "Choisissez un pseudo (@username) : c'est ainsi qu'un enseignant vous trouve et vous invite dans un groupe." },
+      "extra": { "title": "Agenda et notifications", "text": "Lien d'abonnement pour Google ou Apple Agenda et notifications sur le téléphone, même application fermée." }
+    },
+    "plans": {
+      "intro": { "title": "Tarifs", "text": "Toutes les fonctions dans chaque formule. Seules les limites changent : parcours d'apprentissage et objectifs, mots du lexique, notes et requêtes IA par jour." }
+    },
+    "notifications": {
+      "intro": { "title": "Tous les événements", "text": "Nouveaux devoirs, notes, invitations et pointages de présence. Ce qui est lu quitte la cloche au bout d'une heure, mais reste ici." },
+      "push": { "title": "Sur votre téléphone", "text": "Activez les notifications dans « Paramètres » — elles arrivent même application fermée. Sur iPhone, uniquement dans l'application installée." }
+    }
+  }
+}

@@ -8,7 +8,7 @@ import { SUPPORTED, LANG_NAMES } from '../../i18n/countryToLang'
 import Tooltip from '../ui/Tooltip'
 import {
   IconNotifications, IconExpand, IconSettings, IconHelp, IconSupport,
-  IconLanguage, IconInstall, IconLogout, IconCheck,
+  IconLanguage, IconInstall, IconLogout, IconCheck, IconIdea,
 } from '../ui/icons'
 import { notifMeta } from '../ui/notifMeta'
 import { switchActAs } from '../../utils/actAs'
@@ -21,8 +21,8 @@ export default function Topbar() {
     <header className="hidden lg:flex items-center h-16 px-6 bg-white border-b border-slate-200">
       <div className="ml-auto flex items-center gap-2">
         <RoleBadge />
-        <NotifBell navigate={navigate} />
-        <ProfileMenu navigate={navigate} />
+        <span data-tour="bell"><NotifBell navigate={navigate} /></span>
+        <span data-tour="profile"><ProfileMenu navigate={navigate} /></span>
       </div>
     </header>
   )
@@ -114,6 +114,10 @@ export function ProfileMenu({ navigate, onNavigate }) {
             </button>
             <button onClick={() => go('/help')} className={rowCls}>
               <IconHelp size={16} className="text-slate-400" /> {t('sidebar.help')}
+            </button>
+            {/* Тур по текущей странице — components/tour/Tour слушает это событие */}
+            <button onClick={() => { setOpen(false); onNavigate?.(); window.dispatchEvent(new Event('lf:tour-start')) }} className={rowCls}>
+              <IconIdea size={16} className="text-slate-400" /> {t('sidebar.pageTour')}
             </button>
             <button onClick={() => go('/support')} className={rowCls}>
               <IconSupport size={16} className="text-slate-400" /> {t('sidebar.support')}

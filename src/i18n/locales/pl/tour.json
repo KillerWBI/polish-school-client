@@ -1,0 +1,181 @@
+{
+  "ui": {
+    "step": "Krok {{n}} z {{total}}",
+    "next": "Dalej",
+    "back": "Wstecz",
+    "done": "Rozumiem",
+    "skip": "Pomiń",
+    "never": "Nie pokazuj więcej podpowiedzi"
+  },
+  "teacher": {
+    "dashboard": {
+      "welcome": { "title": "Witaj w Peravenor", "text": "Tu prowadzisz uczniów, lekcje, zadania, obecność i pieniądze — w grupach, indywidualnie albo zupełnie bez uczniów na platformie. Przy pierwszej wizycie w każdej zakładce zobaczysz krótką podpowiedź: najpierw podstawy, potem więcej." },
+      "quickstart": { "title": "Szybki start", "text": "Trzy kroki, by panel zaczął działać: utwórz grupę, dodaj ucznia i zadaj zadanie. Znaczniki zaznaczą się same." },
+      "kpi": { "title": "Najważniejsze liczby", "text": "Lekcje w tym tygodniu, niesprawdzone zadania, zadłużenia uczniów i obecność. Kliknij kartę — otworzy się właściwa sekcja." },
+      "create": { "title": "Utwórz w dwa kliknięcia", "text": "Stąd dodasz nową lekcję, zadanie albo ucznia bez przechodzenia między sekcjami." },
+      "nav": { "title": "Wszystkie sekcje", "text": "Menu po lewej: zajęcia, uczniowie, zadania, obecność, materiały, testy i płatności. Najedź myszą — menu rozwinie się z podpisami." },
+      "menu": { "title": "Wszystkie sekcje", "text": "Przycisk menu otwiera wszystkie sekcje: zajęcia, uczniów, zadania, obecność, materiały, testy i płatności." },
+      "plan": { "title": "Twój plan", "text": "Wszystkie funkcje są w każdym planie, różnią się tylko limity: grupy, uczniowie i zapytania do AI. Kliknij, aby porównać." },
+      "profile": { "title": "Menu profilu", "text": "Ustawienia, pomoc, wsparcie i język. Tu są też „Podpowiedzi do strony” — ten samouczek możesz powtórzyć w każdej zakładce." }
+    },
+    "calendar": {
+      "intro": { "title": "Plan zajęć", "text": "Wszystkie lekcje w jednym kalendarzu: grupowe i indywidualne w różnych kolorach." },
+      "calendar": { "title": "Miesiąc lub tydzień", "text": "Zmieniaj widok przyciskami u góry. Kliknij lekcję — zobaczysz szczegóły, link do lekcji i czat grupy." },
+      "feed": { "title": "Lekcje w Twoim kalendarzu", "text": "W „Ustawieniach” jest link subskrypcji: dodaj go do Kalendarza Google lub Apple, a lekcje pojawią się tam same, razem ze zmianami." }
+    },
+    "lessons": {
+      "tabs": { "title": "Grupy i indywidualne", "text": "Zakładka „Grupy” to zajęcia z kilkoma uczniami, „Kursy indywidualne” — jeden na jeden. Działają tak samo." },
+      "create": { "title": "Utwórz", "text": "Nowa grupa lub kurs indywidualny. Ustaw cenę lekcji i plan według dni — lekcje na trzy miesiące pojawią się same." },
+      "groups": { "title": "Wewnątrz grupy", "text": "Otwórz grupę: skład, lekcje, materiały i link do czatu. Uczniów możesz prowadzić także bez ich kont." },
+      "individual": { "title": "Kursy indywidualne", "text": "Kurs z jednym uczniem: seria lekcji według planu albo pojedyncze lekcje ręcznie. Obecność i zadłużenie liczą się tak jak w grupach." }
+    },
+    "groupDetail": {
+      "intro": { "title": "Karta grupy", "text": "Plan, cena lekcji i liczba uczniów. Jeśli podasz link do czatu, pojawi się tu przycisk „Czat grupy”." },
+      "tabs": { "title": "Trzy zakładki", "text": "„Uczniowie” — skład, „Lekcje” — daty, tematy i materiały, „Ustawienia” — plan, cena i linki." },
+      "students": { "title": "Jak dodać uczniów", "text": "„Uczeń bez konta” — prowadzisz zapisy sam, uczeń nic nie dostaje. „Zaproś” — znajdź ucznia po nicku: przyjmie zaproszenie i zobaczy plan, zadania i oceny. Zaproszenie e-mailem wyślesz ze strony „Uczniowie”." },
+      "lessons": { "title": "Lekcje i materiały", "text": "Dodaj lekcję ręcznie lub wygeneruj według planu. W lekcji: temat, link do rozmowy wideo, pliki, linki i tekst. Uczeń zobaczy to wszystko u siebie." },
+      "settings": { "title": "Ustawienia grupy", "text": "Zmieniaj nazwę, plan, cenę lekcji i link do czatu." }
+    },
+    "courseDetail": {
+      "intro": { "title": "Kurs indywidualny", "text": "Kurs z jednym uczniem: jego plan, cena i wszystkie lekcje." },
+      "lessons": { "title": "Lekcje kursu", "text": "„Wygeneruj serię” tworzy lekcje według planu na wybrany okres, „+ Lekcja” — jedną lekcję ręcznie. W lekcji: temat, materiały i link do rozmowy." },
+      "money": { "title": "Obecność i pieniądze", "text": "Zaznaczaj obecność w „Obecność” → „Indywidualne”. Każda odbyta lekcja dolicza się do zadłużenia ucznia według ceny kursu." }
+    },
+    "individualLessons": {
+      "intro": { "title": "Pojedyncze lekcje", "text": "Lekcje indywidualne w formie listy — wygodne, gdy zajęcia nie mają stałego planu." },
+      "create": { "title": "Nowa lekcja", "text": "Wybierz ucznia (albo dodaj bez konta), datę, godzinę i cenę. Lekcja od razu pojawi się w planie." }
+    },
+    "students": {
+      "add": { "title": "Dodaj ucznia", "text": "Trzy sposoby: zaproś po nicku, zaproś e-mailem (do 50 adresów naraz — uczeń się zarejestruje i trafi do grupy) albo dodaj ucznia bez konta." },
+      "invites": { "title": "Wysłane zaproszenia", "text": "Dopóki uczeń nie przyjmie zaproszenia, widać je tutaj. Możesz je anulować." },
+      "card": { "title": "Karta ucznia", "text": "„Otwórz kartę” — grupy i kursy ucznia, obecność, zadania i zadłużenie w jednym oknie." },
+      "merge": { "title": "Uczeń założył konto", "text": "Jeśli prowadziłeś ucznia bez konta, a on się zarejestrował, w grupie kliknij przy nim „Przenieś” i wybierz jego konto. Obecność, płatności i zadania zostaną zachowane." },
+      "weak": { "title": "Słabe punkty i test celowany", "text": "Jeśli uczeń udostępnił Ci ścieżkę nauki, widać jego słabe podtematy. Na ich podstawie AI ułoży test celowany — możesz zadać go jako pracę domową." }
+    },
+    "homework": {
+      "create": { "title": "Zadaj zadanie", "text": "Wybierz grupę, potem lekcję, napisz treść i w razie potrzeby termin oddania. Możesz dołączyć test z biblioteki." },
+      "check": { "title": "Sprawdzanie", "text": "Otwórz zadanie: kto oddał, pliki i komentarze. Wystaw ocenę od 0 do 100 — uczeń dostanie powiadomienie." },
+      "quiz": { "title": "Test zamiast ręcznego sprawdzania", "text": "Jeśli do zadania dołączony jest test, wynik liczy się automatycznie, a Ty widzisz odpowiedzi każdego ucznia." }
+    },
+    "attendance": {
+      "tabs": { "title": "Dziennik", "text": "„Dziennik” — znaczniki, „Oczekują uczniów” — czekają na potwierdzenie ucznia, „Sporne” — tam, gdzie uczeń się nie zgadza." },
+      "journal": { "title": "Jak zaznaczać", "text": "Siatka „uczniowie × daty”: kliknij komórkę — był albo nie był. Kliknięcie daty zaznacza całą lekcję. Nie zapomnij zapisać." },
+      "confirm": { "title": "Podwójne potwierdzenie", "text": "Uczeń z kontem potwierdza znacznik u siebie. U uczniów bez konta znacznik liczy się od razu." },
+      "disputes": { "title": "Spory", "text": "Jeśli uczeń zakwestionował znacznik, przyjmij jego wersję albo zostaw swoją. Dopóki spór jest otwarty, lekcja nie wpływa na procent obecności." },
+      "money": { "title": "Powiązanie z płatnościami", "text": "Każda lekcja, na której uczeń był, dolicza cenę lekcji do jego zadłużenia. Nie trzeba nic liczyć osobno." }
+    },
+    "materials": {
+      "intro": { "title": "Wszystkie materiały", "text": "Pliki, linki i teksty ze wszystkich lekcji w jednym miejscu, z wyszukiwaniem." },
+      "add": { "title": "Jak dodać", "text": "Materiały dodaje się w lekcji: grupa → „Lekcje” → lekcja. Uczniowie widzą je u siebie w tej samej sekcji." }
+    },
+    "tests": {
+      "tabs": { "title": "Testy z AI", "text": "„Moje testy” — Twoja biblioteka, „Utwórz” — nowy test z dowolnego tematu." },
+      "create": { "title": "Utwórz test", "text": "Podaj temat, liczbę pytań, poziom i typ: jedna odpowiedź, kilka, prawda/fałsz, otwarta albo mieszany — z odpowiedziami-pułapkami i wpisywaniem odpowiedzi." },
+      "assign": { "title": "Zadaj uczniom", "text": "Zapisz test — trafi do biblioteki. Dołącz go do pracy domowej, a wynik policzy się sam." },
+      "targeted": { "title": "Test celowany", "text": "Na stronie „Uczniowie” ułożysz test pod słabe punkty konkretnego ucznia — jeśli udostępnił Ci swoją ścieżkę nauki." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanse", "text": "„Zadłużenia” — kto ile jest winien, „Rachunki” — dokumenty do zapłaty, „Historia wpłat” — wszystkie wpływy." },
+      "debts": { "title": "Zadłużenie liczy się samo", "text": "Zadłużenie = odbyte lekcje × cena − wpłaty. Dostałeś pieniądze — kliknij „Wprowadź” przy uczniu." },
+      "review": { "title": "Wpłaty od uczniów", "text": "Uczeń może sam zgłosić wpłatę ze zrzutem ekranu. Trafia ona do Ciebie „do sprawdzenia”: zatwierdź — zadłużenie się zmniejszy, odrzuć — z podaniem powodu." },
+      "invoices": { "title": "Rachunki", "text": "Wystaw rachunek za okres: lekcje i kwoty zbiorą się same. Rachunek możesz wydrukować lub zapisać jako PDF, a potem oznaczyć jako opłacony." },
+      "details": { "title": "Twoje dane do przelewu", "text": "Uzupełnij metody płatności w „Ustawieniach” (IBAN, BLIK, PayPal, Revolut i inne) — uczeń zobaczy je na stronie płatności." }
+    },
+    "settings": {
+      "tabs": { "title": "Ustawienia", "text": "„Dane osobowe”, „Metody płatności” i „Bezpieczeństwo” (zmiana hasła)." },
+      "profile": { "title": "Nick i profil", "text": "Nick (@username) — po nim znajdują Cię uczniowie. Tu ustawisz też walutę, w której liczą się ceny i zadłużenia." },
+      "payment": { "title": "Metody płatności", "text": "Dodaj dane, na które uczniowie przelewają pieniądze. Bez nich uczniowie nie mają jak zapłacić." },
+      "extra": { "title": "Kalendarz i powiadomienia", "text": "Link subskrypcji do Kalendarza Google lub Apple oraz powiadomienia na telefon, nawet gdy aplikacja jest zamknięta." }
+    },
+    "plans": {
+      "intro": { "title": "Plany", "text": "Wszystkie funkcje w każdym planie. Różnią się tylko limity: grupy, uczniowie, kursy indywidualne i zapytania do AI dziennie." },
+      "manage": { "title": "Płatność i anulowanie", "text": "Płatność obsługuje Paddle. Subskrypcją zarządzasz tutaj: anulowanie działa z końcem opłaconego okresu." }
+    },
+    "notifications": {
+      "intro": { "title": "Wszystkie zdarzenia", "text": "Oddane zadania, wpłaty, zaproszenia, obecność. Przeczytane po godzinie znikają z dzwonka, ale zostają tutaj." },
+      "push": { "title": "Na telefon", "text": "Włącz powiadomienia w „Ustawieniach” — będą przychodzić, nawet gdy aplikacja jest zamknięta. Na iPhonie — tylko w zainstalowanej aplikacji." }
+    }
+  },
+  "student": {
+    "dashboard": {
+      "welcome": { "title": "Witaj w Peravenor", "text": "Tu uczysz się z nauczycielem albo samodzielnie: plan zajęć, zadania, oceny, a do tego ścieżki nauki, testy i słownik. Przy pierwszej wizycie w każdej zakładce zobaczysz krótką podpowiedź." },
+      "kpi": { "title": "Najważniejsze w tym tygodniu", "text": "Lekcje w tym tygodniu, zadania do oddania, obecność i zadłużenie. Kliknij kartę — otworzy się właściwa sekcja." },
+      "nav": { "title": "Wszystkie sekcje", "text": "Menu po lewej: „Z nauczycielem” — grupy, zadania, obecność, płatności; „Samodzielnie” — ścieżki nauki, testy, słownik i dziennik." },
+      "menu": { "title": "Wszystkie sekcje", "text": "Przycisk menu otwiera wszystko: zajęcia z nauczycielem i samodzielną naukę — ścieżki, testy, słownik i dziennik." },
+      "self": { "title": "Ucz się także bez nauczyciela", "text": "Ścieżki nauki układają plan z dowolnego tematu, testy dopasowują się do Twojego poziomu, a słownik przypomina o powtórkach. Zacznij od sekcji „Ścieżki nauki”." },
+      "profile": { "title": "Menu profilu", "text": "Ustawienia, pomoc, wsparcie i język. Tu są też „Podpowiedzi do strony” — ten samouczek możesz powtórzyć w każdej zakładce." }
+    },
+    "calendar": {
+      "intro": { "title": "Plan zajęć", "text": "Wszystkie Twoje lekcje: w grupach, indywidualne i zajęcia poza platformą — w różnych kolorach." },
+      "calendar": { "title": "Miesiąc lub tydzień", "text": "Zmieniaj widok przyciskami u góry. Kliknij lekcję — zobaczysz szczegóły i przycisk wejścia na lekcję." },
+      "feed": { "title": "Lekcje w Twoim kalendarzu", "text": "W „Ustawieniach” jest link subskrypcji: dodaj go do Kalendarza Google lub Apple, a lekcje pojawią się tam same." }
+    },
+    "study": {
+      "intro": { "title": "Codzienna sesja", "text": "Wszystko, co warto dziś powtórzyć — fiszki ze wszystkich ścieżek nauki i ze słownika." },
+      "how": { "title": "Jak to działa", "text": "Pamiętasz — fiszka wróci później, pomylisz się — wróci szybko. Dzięki temu powtórka trafia na moment, gdy zaczynasz zapominać. 10 minut dziennie wystarczy." }
+    },
+    "groups": {
+      "intro": { "title": "Moje grupy", "text": "Grupy, w których się uczysz: plan, lekcje i materiały." },
+      "invites": { "title": "Zaproszenia", "text": "Gdy nauczyciel Cię zaprosi, zaproszenie pojawi się tutaj — kliknij „Akceptuję”. Żeby można było Cię znaleźć, ustaw nick w „Ustawieniach”." }
+    },
+    "homework": {
+      "intro": { "title": "Prace domowe", "text": "Zadania od nauczycieli z terminem oddania: kto zadał, w której grupie i do której lekcji." },
+      "submit": { "title": "Jak oddać", "text": "Otwórz zadanie → „Oddaj”: dołącz plik albo napisz komentarz. Jeśli do zadania dołączony jest test — rozwiąż go od razu tutaj." },
+      "grade": { "title": "Ocena", "text": "Po sprawdzeniu ocena od 0 do 100 pojawi się w karcie zadania, a Ty dostaniesz powiadomienie." }
+    },
+    "attendance": {
+      "tabs": { "title": "Obecność", "text": "„Historia” — Twoje obecności, „Potwierdź” — znaczniki nauczyciela czekające na Twoją odpowiedź, „Sporne” — tam, gdzie się nie zgodziłeś." },
+      "confirm": { "title": "Potwierdź lub zakwestionuj", "text": "Kliknij „Byłem” albo „Nie byłem”. Jeśli nauczyciel się pomylił — zakwestionuj, a on zobaczy spór i go rozstrzygnie." }
+    },
+    "materials": {
+      "intro": { "title": "Materiały", "text": "Pliki, linki i teksty ze wszystkich lekcji w jednym miejscu, z wyszukiwaniem." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanse", "text": "„Moje zadłużenie” — u każdego nauczyciela, „Rachunki” — dokumenty do zapłaty, „Historia wpłat” — co i kiedy płaciłeś." },
+      "pay": { "title": "Jak zapłacić", "text": "„Zapłać” otwiera dane nauczyciela do przelewu. Przelej pieniądze, dodaj zrzut ekranu — nauczyciel sprawdzi, a zadłużenie się zmniejszy." },
+      "own": { "title": "Twoi nauczyciele", "text": "Uczysz się z kimś poza platformą? Prowadź takie zajęcia i zadłużenie w „Mój dziennik” → „Zajęcia zewnętrzne” — pojawią się także tutaj." }
+    },
+    "topics": {
+      "create": { "title": "Nowa ścieżka lub cel", "text": "„Temat” — ścieżka nauki: AI ułoży plan z modułów i podtematów. „Cel” — duży cel, np. „Mechanika w semestr”: do 10 tematów-ścieżek z oceną Twojego poziomu." },
+      "ideas": { "title": "Nie wiesz, od czego zacząć?", "text": "Przykłady tego, co można ująć w ścieżkę: przedmiot szkolny, język, umiejętność, książka, przygotowanie do egzaminu — albo dowolny własny temat." },
+      "track": { "title": "Karta ścieżki", "text": "Na karcie widać procent opanowania tematu. Rośnie z każdym testem, a 100% dają tylko trudne pytania." },
+      "goal": { "title": "Cele", "text": "Cel łączy kilka tematów. Szczegółowy plan każdego tematu powstaje, gdy go otworzysz, a postęp celu to średnia z tematów." }
+    },
+    "topicDetail": {
+      "intro": { "title": "Ścieżka nauki", "text": "Plan tematu: moduły i podtematy oraz Twój postęp w każdym z nich." },
+      "tabs": { "title": "Trzy sposoby nauki", "text": "„Teoria” — najważniejsze z podtematu z przykładami i typowymi błędami, „Test” — pytania na Twoim poziomie, „Otwarta odpowiedź” — AI sprawdzi Twoją rozbudowaną odpowiedź." },
+      "plan": { "title": "Krok po kroku", "text": "Przechodź podtematy po kolei: poziom trudności rośnie razem z Twoimi wynikami. Pod podtematem znajdziesz sprawdzone źródła do czytania." },
+      "cards": { "title": "Fiszki", "text": "Fiszki do powtórek możesz wygenerować albo zaimportować z własnego tekstu — trafią do codziennej sesji." },
+      "share": { "title": "Udostępnij nauczycielowi", "text": "Włącz — a nauczyciel zobaczy Twoje słabe podtematy i będzie mógł dać Ci test celowany. Dostęp możesz cofnąć." }
+    },
+    "tests": {
+      "tabs": { "title": "Testy", "text": "„Moje testy” — rozwiązane i zapisane, „Utwórz” — nowy test z dowolnego tematu." },
+      "create": { "title": "Test dla siebie", "text": "Temat, liczba pytań, poziom i typ — AI ułoży test. Wygodne do sprawdzenia się przed sprawdzianem." },
+      "history": { "title": "Historia", "text": "Rozwiązane testy zapisują się z wynikiem: widać Twoje odpowiedzi, poprawne odpowiedzi i wyjaśnienia." }
+    },
+    "vocab": {
+      "tabs": { "title": "Słownik", "text": "„Powtórz” — fiszki na dziś, „Wszystkie słowa” — cały słownik, „Dodaj” — nowe słowa." },
+      "add": { "title": "Trzy sposoby dodawania", "text": "Pojedynczo, listą (wklej pary „słowo - tłumaczenie”) albo zestawem od AI według tematu i poziomu. Pasuje do języków i do terminów z dowolnego przedmiotu." },
+      "review": { "title": "Powtórki", "text": "Fiszki wracają w odstępach. Jeśli uczysz się kilku języków, wybierz, który powtarzasz teraz." }
+    },
+    "diary": {
+      "tabs": { "title": "Mój dziennik", "text": "„Notatki”, „Zajęcia zewnętrzne” i „Postępy” — Twoja nauka w jednym miejscu." },
+      "notes": { "title": "Notatki", "text": "Osobisty notatnik — widzisz go tylko Ty." },
+      "lessons": { "title": "Zajęcia poza platformą", "text": "Korepetytor, kursy, szkoła albo nauka samodzielna: dodaj nauczyciela, zapisuj zajęcia (można „Powtarzaj co tydzień”) i zaznaczaj płatności — zadłużenie policzy się samo." },
+      "invite": { "title": "Zaproś nauczyciela", "text": "Przycisk z kopertą na karcie nauczyciela wyśle mu zaproszenie na platformę. Gdy założy panel, Wasze zajęcia staną się wspólne." },
+      "progress": { "title": "Postępy", "text": "Seria dni nauki, mapa aktywności, oceny, obecność i słownik." }
+    },
+    "settings": {
+      "tabs": { "title": "Ustawienia", "text": "„Dane osobowe” i „Bezpieczeństwo” (zmiana hasła)." },
+      "profile": { "title": "Nick", "text": "Ustaw nick (@username) — po nim nauczyciel Cię znajdzie i zaprosi do grupy." },
+      "extra": { "title": "Kalendarz i powiadomienia", "text": "Link subskrypcji do Kalendarza Google lub Apple oraz powiadomienia na telefon, nawet gdy aplikacja jest zamknięta." }
+    },
+    "plans": {
+      "intro": { "title": "Plany", "text": "Wszystkie funkcje w każdym planie. Różnią się tylko limity: ścieżki nauki i cele, słowa w słowniku, notatki i zapytania do AI dziennie." }
+    },
+    "notifications": {
+      "intro": { "title": "Wszystkie zdarzenia", "text": "Nowe zadania, oceny, zaproszenia i znaczniki obecności. Przeczytane po godzinie znikają z dzwonka, ale zostają tutaj." },
+      "push": { "title": "Na telefon", "text": "Włącz powiadomienia w „Ustawieniach” — będą przychodzić, nawet gdy aplikacja jest zamknięta. Na iPhonie — tylko w zainstalowanej aplikacji." }
+    }
+  }
+}

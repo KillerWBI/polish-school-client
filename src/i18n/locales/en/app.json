@@ -54,7 +54,8 @@
     "planUpgrade": "Get more capacity",
     "planCurrent": "Your plan — {{plan}}",
     "adminMode": "Admin mode",
-    "planUnlimited": "Unlimited"
+    "planUnlimited": "Unlimited",
+    "pageTour": "Page tips"
   },
   "role": {
     "teacher": "Teacher",

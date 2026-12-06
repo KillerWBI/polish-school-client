@@ -54,7 +54,8 @@
     "planUpgrade": "Mehr Kapazität holen",
     "planCurrent": "Ihr Tarif — {{plan}}",
     "adminMode": "Admin-Modus",
-    "planUnlimited": "unbegrenzt"
+    "planUnlimited": "unbegrenzt",
+    "pageTour": "Tipps zur Seite"
   },
   "role": {
     "teacher": "Lehrkraft",

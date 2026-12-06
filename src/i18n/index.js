@@ -33,7 +33,7 @@ export const i18nReady = i18n
   .init({
     supportedLngs: SUPPORTED,
     fallbackLng: FALLBACK,
-    ns: ['common', 'landing', 'app', 'teacher', 'student', 'legal', 'help'],
+    ns: ['common', 'landing', 'app', 'teacher', 'student', 'legal', 'help', 'tour'],
     defaultNS: 'common',
     load: 'languageOnly', // 'pl-PL' → 'pl'
     interpolation: { escapeValue: false },

@@ -1,0 +1,181 @@
+{
+  "ui": {
+    "step": "Schritt {{n}} von {{total}}",
+    "next": "Weiter",
+    "back": "Zurück",
+    "done": "Verstanden",
+    "skip": "Überspringen",
+    "never": "Tipps nicht mehr anzeigen"
+  },
+  "teacher": {
+    "dashboard": {
+      "welcome": { "title": "Willkommen bei Peravenor", "text": "Hier verwalten Sie Lernende, Stunden, Hausaufgaben, Anwesenheit und Geld — in Gruppen, im Einzelunterricht oder ganz ohne Lernende auf der Plattform. Beim ersten Besuch jedes Bereichs erscheint ein kurzer Rundgang: zuerst das Wichtigste, dann mehr." },
+      "quickstart": { "title": "Schnellstart", "text": "Drei Schritte, damit alles läuft: Gruppe anlegen, Lernende hinzufügen, Hausaufgabe stellen. Die Häkchen setzen sich von selbst." },
+      "kpi": { "title": "Die wichtigsten Zahlen", "text": "Stunden diese Woche, ungeprüfte Hausaufgaben, Salden der Lernenden und Anwesenheit. Ein Klick auf die Karte öffnet den passenden Bereich." },
+      "create": { "title": "In zwei Klicks erstellen", "text": "Von hier aus legen Sie eine neue Stunde, Hausaufgabe oder Lernende an, ohne den Bereich zu wechseln." },
+      "nav": { "title": "Alle Bereiche", "text": "Das Menü links: Unterricht, Lernende, Hausaufgaben, Anwesenheit, Materialien, Tests und Zahlungen. Fahren Sie mit der Maus darüber — es klappt mit Beschriftungen auf." },
+      "menu": { "title": "Alle Bereiche", "text": "Die Menütaste öffnet alle Bereiche: Unterricht, Lernende, Hausaufgaben, Anwesenheit, Materialien, Tests und Zahlungen." },
+      "plan": { "title": "Ihr Tarif", "text": "Alle Funktionen gibt es in jedem Tarif, nur die Limits unterscheiden sich: Gruppen, Lernende und KI-Anfragen. Klicken Sie zum Vergleichen." },
+      "profile": { "title": "Profilmenü", "text": "Einstellungen, Hilfe, Support und Sprache. Hier finden Sie auch „Tipps zur Seite“ — damit wiederholen Sie diesen Rundgang in jedem Bereich." }
+    },
+    "calendar": {
+      "intro": { "title": "Zeitplan", "text": "Alle Stunden in einem Kalender: Gruppen- und Einzelunterricht in verschiedenen Farben." },
+      "calendar": { "title": "Monat oder Woche", "text": "Wechseln Sie die Ansicht mit den Tasten oben. Ein Klick auf eine Stunde zeigt Details, den Stundenlink und den Gruppenchat." },
+      "feed": { "title": "Stunden in Ihrem Kalender", "text": "In den „Einstellungen“ gibt es einen Abo-Link: Fügen Sie ihn in Google oder Apple Kalender ein, und die Stunden erscheinen dort automatisch, samt Änderungen." }
+    },
+    "lessons": {
+      "tabs": { "title": "Gruppen und Einzelkurse", "text": "„Gruppen“ sind Stunden mit mehreren Lernenden, „Einzelkurse“ Unterricht unter vier Augen. Beide funktionieren gleich." },
+      "create": { "title": "Erstellen", "text": "Eine neue Gruppe oder ein Einzelkurs. Legen Sie Preis pro Stunde und Wochentage fest — Stunden für drei Monate entstehen automatisch." },
+      "groups": { "title": "In der Gruppe", "text": "Öffnen Sie eine Gruppe: Mitglieder, Stunden, Materialien und Chat-Link. Lernende können Sie auch ohne deren Konto führen." },
+      "individual": { "title": "Einzelkurse", "text": "Ein Kurs mit einer Person: eine Serie nach Zeitplan oder einzelne Stunden von Hand. Anwesenheit und Saldo werden wie bei Gruppen berechnet." }
+    },
+    "groupDetail": {
+      "intro": { "title": "Gruppenseite", "text": "Zeitplan, Preis pro Stunde und Zahl der Lernenden. Mit einem Chat-Link erscheint hier die Taste „Gruppenchat“." },
+      "tabs": { "title": "Drei Reiter", "text": "„Lernende“ — Mitglieder, „Unterricht“ — Termine, Themen und Materialien, „Einstellungen“ — Zeitplan, Preis und Links." },
+      "students": { "title": "Lernende hinzufügen", "text": "„Lernende ohne Konto“ — Sie führen die Einträge selbst, die Person erhält nichts. „Einladen“ — Lernende per Nutzername finden: Sie nehmen an und sehen Zeitplan, Hausaufgaben und Noten. Einladungen per E-Mail versenden Sie auf der Seite „Lernende“." },
+      "lessons": { "title": "Stunden und Materialien", "text": "Fügen Sie Stunden von Hand hinzu oder erzeugen Sie sie nach Zeitplan. Eine Stunde enthält Thema, Videocall-Link, Dateien, Links und Text — die Lernenden sehen das alles." },
+      "settings": { "title": "Gruppeneinstellungen", "text": "Ändern Sie Name, Zeitplan, Preis pro Stunde und Chat-Link." }
+    },
+    "courseDetail": {
+      "intro": { "title": "Einzelkurs", "text": "Ein Kurs mit einer Person: Zeitplan, Preis und alle Stunden." },
+      "lessons": { "title": "Stunden des Kurses", "text": "„Serie erzeugen“ legt Stunden nach Zeitplan für einen Zeitraum an, „+ Stunde“ eine einzelne von Hand. Eine Stunde enthält Thema, Materialien und Call-Link." },
+      "money": { "title": "Anwesenheit und Geld", "text": "Erfassen Sie die Anwesenheit unter „Anwesenheit“ → „Einzelunterricht“. Jede gehaltene Stunde kommt zum Kurspreis auf den Saldo." }
+    },
+    "individualLessons": {
+      "intro": { "title": "Einzelne Stunden", "text": "Einzelstunden als Liste — praktisch, wenn es keinen festen Zeitplan gibt." },
+      "create": { "title": "Neue Stunde", "text": "Wählen Sie Lernende (oder legen Sie sie ohne Konto an), Datum, Uhrzeit und Preis. Die Stunde erscheint sofort im Zeitplan." }
+    },
+    "students": {
+      "add": { "title": "Lernende hinzufügen", "text": "Drei Wege: per Nutzername einladen, per E-Mail einladen (bis zu 50 Adressen auf einmal — die Person registriert sich und landet in der Gruppe) oder Lernende ohne Konto anlegen." },
+      "invites": { "title": "Gesendete Einladungen", "text": "Solange die Einladung nicht angenommen ist, steht sie hier. Sie können sie zurückziehen." },
+      "card": { "title": "Profil der Lernenden", "text": "„Profil öffnen“ zeigt Gruppen und Kurse, Anwesenheit, Hausaufgaben und Saldo in einem Fenster." },
+      "merge": { "title": "Die Person hat sich registriert", "text": "Haben Sie jemanden ohne Konto geführt, der sich nun registriert hat, klicken Sie in der Gruppe auf „Übertragen“ und wählen das Konto. Anwesenheit, Zahlungen und Hausaufgaben bleiben erhalten." },
+      "weak": { "title": "Schwache Stellen und gezielter Test", "text": "Teilt eine Person einen Lernpfad mit Ihnen, sehen Sie ihre schwachen Unterthemen. Daraus erstellt die KI einen gezielten Test, den Sie als Hausaufgabe stellen können." }
+    },
+    "homework": {
+      "create": { "title": "Hausaufgabe stellen", "text": "Wählen Sie eine Gruppe, dann eine Stunde, schreiben Sie die Aufgabe und bei Bedarf eine Abgabefrist. Sie können einen Test aus der Bibliothek anhängen." },
+      "check": { "title": "Korrektur", "text": "Öffnen Sie die Aufgabe: wer abgegeben hat, Dateien und Kommentare. Vergeben Sie eine Note von 0 bis 100 — die Person wird benachrichtigt." },
+      "quiz": { "title": "Test statt Handkorrektur", "text": "Ist ein Test angehängt, wird das Ergebnis automatisch berechnet, und Sie sehen die Antworten aller Lernenden." }
+    },
+    "attendance": {
+      "tabs": { "title": "Journal", "text": "„Journal“ — Ihre Einträge, „Warten auf Lernende“ — noch nicht bestätigt, „Strittige“ — wo Lernende widersprechen." },
+      "journal": { "title": "So tragen Sie ein", "text": "Raster „Lernende × Termine“: Klick auf eine Zelle — anwesend oder abwesend. Ein Klick auf das Datum markiert die ganze Stunde. Vergessen Sie nicht zu speichern." },
+      "confirm": { "title": "Doppelte Bestätigung", "text": "Lernende mit Konto bestätigen den Eintrag bei sich. Bei Lernenden ohne Konto zählt er sofort." },
+      "disputes": { "title": "Widersprüche", "text": "Widerspricht jemand einem Eintrag, übernehmen Sie dessen Version oder behalten Ihre. Solange der Widerspruch offen ist, zählt die Stunde nicht zur Anwesenheitsquote." },
+      "money": { "title": "Verbindung zu Zahlungen", "text": "Jede besuchte Stunde kommt mit ihrem Preis auf den Saldo. Separat rechnen müssen Sie nichts." }
+    },
+    "materials": {
+      "intro": { "title": "Alle Materialien", "text": "Dateien, Links und Texte aus allen Stunden an einem Ort, mit Suche." },
+      "add": { "title": "So fügen Sie hinzu", "text": "Materialien werden in der Stunde hinzugefügt: Gruppe → „Unterricht“ → Stunde. Lernende sehen sie im selben Bereich." }
+    },
+    "tests": {
+      "tabs": { "title": "KI-Tests", "text": "„Meine Tests“ — Ihre Bibliothek, „Erstellen“ — ein neuer Test zu einem beliebigen Thema." },
+      "create": { "title": "Test erstellen", "text": "Thema, Anzahl der Fragen, Schwierigkeit und Typ: eine Antwort, mehrere, wahr/falsch, offen oder gemischt — mit Fallen-Optionen und frei einzutippenden Antworten." },
+      "assign": { "title": "An Lernende vergeben", "text": "Speichern Sie den Test — er landet in der Bibliothek. Hängen Sie ihn an eine Hausaufgabe, und das Ergebnis wird automatisch berechnet." },
+      "targeted": { "title": "Gezielter Test", "text": "Auf der Seite „Lernende“ erstellen Sie einen Test zu den schwachen Stellen einer bestimmten Person — wenn sie ihren Lernpfad geteilt hat." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanzen", "text": "„Salden“ — wer wie viel schuldet, „Rechnungen“ — Zahlungsdokumente, „Zahlungshistorie“ — alle Eingänge." },
+      "debts": { "title": "Der Saldo rechnet sich selbst", "text": "Saldo = gehaltene Stunden × Preis − Zahlungen. Geld erhalten? Klicken Sie bei der Person auf „Erfassen“." },
+      "review": { "title": "Zahlungen von Lernenden", "text": "Lernende können eine Zahlung mit Screenshot melden. Sie geht bei Ihnen zur Prüfung ein: bestätigen — der Saldo sinkt, ablehnen — mit Begründung." },
+      "invoices": { "title": "Rechnungen", "text": "Stellen Sie eine Rechnung für einen Zeitraum: Stunden und Beträge werden automatisch übernommen. Drucken oder als PDF speichern, danach als bezahlt markieren." },
+      "details": { "title": "Ihre Zahlungsdaten", "text": "Hinterlegen Sie Zahlungsmethoden in den „Einstellungen“ (IBAN, BLIK, PayPal, Revolut u. a.) — Lernende sehen sie auf der Zahlungsseite." }
+    },
+    "settings": {
+      "tabs": { "title": "Einstellungen", "text": "„Persönliche Daten“, „Zahlungsmethoden“ und „Sicherheit“ (Passwort ändern)." },
+      "profile": { "title": "Nutzername und Profil", "text": "Über Ihren Nutzernamen (@username) finden Sie Lernende. Hier legen Sie auch die Währung für Preise und Salden fest." },
+      "payment": { "title": "Zahlungsmethoden", "text": "Hinterlegen Sie die Daten, an die Lernende Geld überweisen. Ohne sie können Lernende nicht bezahlen." },
+      "extra": { "title": "Kalender und Benachrichtigungen", "text": "Abo-Link für Google oder Apple Kalender und Benachrichtigungen aufs Handy, auch wenn die App geschlossen ist." }
+    },
+    "plans": {
+      "intro": { "title": "Tarife", "text": "Alle Funktionen in jedem Tarif. Nur die Limits unterscheiden sich: Gruppen, Lernende, Einzelkurse und KI-Anfragen pro Tag." },
+      "manage": { "title": "Zahlung und Kündigung", "text": "Die Zahlung läuft über Paddle. Ihr Abo verwalten Sie hier: Eine Kündigung wird zum Ende des bezahlten Zeitraums wirksam." }
+    },
+    "notifications": {
+      "intro": { "title": "Alle Ereignisse", "text": "Abgegebene Hausaufgaben, Zahlungen, Einladungen, Anwesenheit. Gelesenes verschwindet nach einer Stunde aus der Glocke, bleibt aber hier." },
+      "push": { "title": "Aufs Handy", "text": "Aktivieren Sie Benachrichtigungen in den „Einstellungen“ — sie kommen auch bei geschlossener App. Auf dem iPhone nur in der installierten App." }
+    }
+  },
+  "student": {
+    "dashboard": {
+      "welcome": { "title": "Willkommen bei Peravenor", "text": "Hier lernen Sie mit einer Lehrkraft oder selbstständig: Zeitplan, Hausaufgaben, Noten, dazu Lernpfade, Tests und ein Wörterbuch. Beim ersten Besuch jedes Bereichs erscheint ein kurzer Rundgang." },
+      "kpi": { "title": "Ihre Woche im Überblick", "text": "Stunden diese Woche, fällige Hausaufgaben, Anwesenheit und Saldo. Ein Klick auf die Karte öffnet den passenden Bereich." },
+      "nav": { "title": "Alle Bereiche", "text": "Das Menü links: „Mit Lehrkraft“ — Gruppen, Hausaufgaben, Anwesenheit, Zahlungen; „Selbstständig“ — Lernpfade, Tests, Wörterbuch und Tagebuch." },
+      "menu": { "title": "Alle Bereiche", "text": "Die Menütaste öffnet alles: Unterricht mit Lehrkraft und Selbststudium — Lernpfade, Tests, Wörterbuch und Tagebuch." },
+      "self": { "title": "Auch ohne Lehrkraft lernen", "text": "Lernpfade erstellen einen Plan zu jedem Thema, Tests passen sich Ihrem Niveau an, und das Wörterbuch erinnert ans Wiederholen. Beginnen Sie mit „Lernpfade“." },
+      "profile": { "title": "Profilmenü", "text": "Einstellungen, Hilfe, Support und Sprache. Hier finden Sie auch „Tipps zur Seite“ — damit wiederholen Sie diesen Rundgang in jedem Bereich." }
+    },
+    "calendar": {
+      "intro": { "title": "Zeitplan", "text": "Alle Ihre Stunden: in Gruppen, einzeln und außerhalb der Plattform — in verschiedenen Farben." },
+      "calendar": { "title": "Monat oder Woche", "text": "Wechseln Sie die Ansicht mit den Tasten oben. Ein Klick auf eine Stunde zeigt Details und die Taste zum Beitreten." },
+      "feed": { "title": "Stunden in Ihrem Kalender", "text": "In den „Einstellungen“ gibt es einen Abo-Link: Fügen Sie ihn in Google oder Apple Kalender ein, und die Stunden erscheinen dort automatisch." }
+    },
+    "study": {
+      "intro": { "title": "Tägliche Wiederholung", "text": "Alles, was heute zur Wiederholung ansteht — Karten aus allen Lernpfaden und dem Wörterbuch." },
+      "how": { "title": "So funktioniert es", "text": "Gewusst — die Karte kommt später wieder, falsch — bald. So wiederholen Sie genau dann, wenn Sie zu vergessen beginnen. 10 Minuten am Tag genügen." }
+    },
+    "groups": {
+      "intro": { "title": "Meine Gruppen", "text": "Die Gruppen, in denen Sie lernen: Zeitplan, Stunden und Materialien." },
+      "invites": { "title": "Einladungen", "text": "Lädt Sie eine Lehrkraft ein, erscheint die Einladung hier — klicken Sie auf „Akzeptieren“. Damit man Sie findet, legen Sie in den „Einstellungen“ einen Nutzernamen fest." }
+    },
+    "homework": {
+      "intro": { "title": "Hausaufgaben", "text": "Aufgaben Ihrer Lehrkräfte mit Abgabefrist: von wem, in welcher Gruppe und zu welcher Stunde." },
+      "submit": { "title": "So geben Sie ab", "text": "Aufgabe öffnen → „Abgeben“: Datei anhängen oder Kommentar schreiben. Ist ein Test angehängt, lösen Sie ihn direkt hier." },
+      "grade": { "title": "Note", "text": "Nach der Korrektur erscheint eine Note von 0 bis 100 auf der Aufgabenkarte, und Sie erhalten eine Benachrichtigung." }
+    },
+    "attendance": {
+      "tabs": { "title": "Anwesenheit", "text": "„Historie“ — Ihre Anwesenheit, „Bestätigen“ — Einträge der Lehrkraft, die auf Ihre Antwort warten, „Strittige“ — wo Sie widersprochen haben." },
+      "confirm": { "title": "Bestätigen oder widersprechen", "text": "Klicken Sie „Anwesend“ oder „Abwesend“. Hat sich die Lehrkraft geirrt, widersprechen Sie — sie sieht den Widerspruch und entscheidet." }
+    },
+    "materials": {
+      "intro": { "title": "Materialien", "text": "Dateien, Links und Texte aus allen Stunden an einem Ort, mit Suche." }
+    },
+    "payments": {
+      "tabs": { "title": "Finanzen", "text": "„Mein Saldo“ — je Lehrkraft, „Rechnungen“ — Zahlungsdokumente, „Zahlungshistorie“ — was Sie wann bezahlt haben." },
+      "pay": { "title": "So bezahlen Sie", "text": "„Bezahlen“ öffnet die Zahlungsdaten der Lehrkraft. Überweisen Sie, fügen Sie einen Screenshot hinzu — die Lehrkraft prüft, und der Saldo sinkt." },
+      "own": { "title": "Eigene Lehrkräfte", "text": "Lernen Sie mit jemandem außerhalb der Plattform? Führen Sie diese Stunden und Salden unter „Mein Tagebuch“ → „Externe Stunden“ — sie erscheinen auch hier." }
+    },
+    "topics": {
+      "create": { "title": "Neuer Lernpfad oder Ziel", "text": "„Thema“ ist ein Lernpfad: Die KI erstellt einen Plan aus Modulen und Unterthemen. „Ziel“ ist ein großes Ziel wie „Mechanik in einem Semester“: bis zu 10 Themen-Lernpfade mit Einschätzung Ihres Niveaus." },
+      "ideas": { "title": "Wissen Sie nicht, wo anfangen?", "text": "Beispiele für einen Lernpfad: ein Schulfach, eine Sprache, eine Fähigkeit, ein Buch, Prüfungsvorbereitung — oder jedes eigene Thema." },
+      "track": { "title": "Lernpfad-Karte", "text": "Die Karte zeigt, wie gut Sie das Thema beherrschen. Der Wert steigt mit jedem Test, und 100 % gibt es nur für schwere Fragen." },
+      "goal": { "title": "Ziele", "text": "Ein Ziel bündelt mehrere Themen. Der ausführliche Plan eines Themas entsteht beim Öffnen, der Fortschritt des Ziels ist der Durchschnitt der Themen." }
+    },
+    "topicDetail": {
+      "intro": { "title": "Lernpfad", "text": "Der Themenplan: Module und Unterthemen mit Ihrem Fortschritt in jedem." },
+      "tabs": { "title": "Drei Arten zu lernen", "text": "„Theorie“ — das Wichtigste eines Unterthemas mit Beispielen und typischen Fehlern, „Test“ — Fragen auf Ihrem Niveau, „Offene Antwort“ — die KI prüft Ihre ausführliche Antwort." },
+      "plan": { "title": "Schritt für Schritt", "text": "Gehen Sie die Unterthemen der Reihe nach durch: Die Schwierigkeit steigt mit Ihren Ergebnissen. Unter jedem Unterthema finden Sie geprüfte Quellen zum Lesen." },
+      "cards": { "title": "Karten", "text": "Wiederholungskarten können Sie erzeugen oder aus eigenem Text importieren — sie kommen in die tägliche Wiederholung." },
+      "share": { "title": "Mit Lehrkraft teilen", "text": "Einschalten — und Ihre Lehrkraft sieht Ihre schwachen Unterthemen und kann Ihnen einen gezielten Test geben. Den Zugriff können Sie zurückziehen." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests", "text": "„Meine Tests“ — gelöste und gespeicherte, „Erstellen“ — ein neuer Test zu einem beliebigen Thema." },
+      "create": { "title": "Ein Test für Sie", "text": "Thema, Anzahl der Fragen, Schwierigkeit und Typ — die KI erstellt den Test. Praktisch zur Selbstkontrolle vor einer Prüfung." },
+      "history": { "title": "Historie", "text": "Gelöste Tests werden mit Ergebnis gespeichert: Sie sehen Ihre Antworten, die richtigen Antworten und Erklärungen." }
+    },
+    "vocab": {
+      "tabs": { "title": "Wörterbuch", "text": "„Wiederholung“ — Karten für heute, „Alle Wörter“ — das ganze Wörterbuch, „Hinzufügen“ — neue Wörter." },
+      "add": { "title": "Drei Wege zum Hinzufügen", "text": "Einzeln, als Liste (Paare „Wort - Übersetzung“ einfügen) oder als KI-Set nach Thema und Niveau. Für Sprachen und für Fachbegriffe jedes Fachs." },
+      "review": { "title": "Wiederholung", "text": "Karten kommen in wachsenden Abständen wieder. Lernen Sie mehrere Sprachen, wählen Sie, welche Sie jetzt wiederholen." }
+    },
+    "diary": {
+      "tabs": { "title": "Mein Tagebuch", "text": "„Notizen“, „Externe Stunden“ und „Fortschritt“ — Ihr Lernen an einem Ort." },
+      "notes": { "title": "Notizen", "text": "Ein persönliches Notizbuch — nur Sie sehen es." },
+      "lessons": { "title": "Stunden außerhalb der Plattform", "text": "Nachhilfe, Kurse, Schule oder Selbststudium: Lehrkraft anlegen, Stunden eintragen („Wöchentlich wiederholen“ geht auch) und Zahlungen markieren — der Saldo rechnet sich selbst." },
+      "invite": { "title": "Lehrkraft einladen", "text": "Die Umschlag-Taste auf der Karte einer Lehrkraft schickt ihr eine Einladung zur Plattform. Sobald sie beitritt, werden Ihre Stunden gemeinsam geführt." },
+      "progress": { "title": "Fortschritt", "text": "Ihre Lernserie, Aktivitätskarte, Noten, Anwesenheit und Wörterbuch." }
+    },
+    "settings": {
+      "tabs": { "title": "Einstellungen", "text": "„Persönliche Daten“ und „Sicherheit“ (Passwort ändern)." },
+      "profile": { "title": "Nutzername", "text": "Legen Sie einen Nutzernamen (@username) fest — darüber findet Sie Ihre Lehrkraft und lädt Sie in eine Gruppe ein." },
+      "extra": { "title": "Kalender und Benachrichtigungen", "text": "Abo-Link für Google oder Apple Kalender und Benachrichtigungen aufs Handy, auch wenn die App geschlossen ist." }
+    },
+    "plans": {
+      "intro": { "title": "Tarife", "text": "Alle Funktionen in jedem Tarif. Nur die Limits unterscheiden sich: Lernpfade und Ziele, Wörter im Wörterbuch, Notizen und KI-Anfragen pro Tag." }
+    },
+    "notifications": {
+      "intro": { "title": "Alle Ereignisse", "text": "Neue Hausaufgaben, Noten, Einladungen und Anwesenheitseinträge. Gelesenes verschwindet nach einer Stunde aus der Glocke, bleibt aber hier." },
+      "push": { "title": "Aufs Handy", "text": "Aktivieren Sie Benachrichtigungen in den „Einstellungen“ — sie kommen auch bei geschlossener App. Auf dem iPhone nur in der installierten App." }
+    }
+  }
+}

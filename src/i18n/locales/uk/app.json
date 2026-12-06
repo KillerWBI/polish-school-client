@@ -54,7 +54,8 @@
     "planUpgrade": "Розширити можливості",
     "planCurrent": "Ваш тариф — {{plan}}",
     "adminMode": "Режим адміністратора",
-    "planUnlimited": "без лімітів"
+    "planUnlimited": "без лімітів",
+    "pageTour": "Підказки до сторінки"
   },
   "role": {
     "teacher": "Викладач",

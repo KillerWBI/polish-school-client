@@ -36,7 +36,7 @@ export default function AppLayout() {
       <div className="flex-1 flex flex-col min-w-0">
         {/* Мобильный хедер */}
         <header className="lg:hidden flex items-center gap-2 px-3 h-14 bg-white border-b border-[#EAECEF]">
-          <button onClick={() => setMobileOpen(true)} aria-label={t('topbar.openMenu')}
+          <button data-tour="menu" onClick={() => setMobileOpen(true)} aria-label={t('topbar.openMenu')}
             className="w-9 h-9 flex items-center justify-center rounded-lg text-[#64748B] hover:bg-[#F1F5F9] transition-colors cursor-pointer">
             <IconMenu size={20} />
           </button>
@@ -50,8 +50,8 @@ export default function AppLayout() {
             <RoleBadge className="!h-6 !px-2 !text-[11px]" />
           </span>
           <div className="ml-auto flex items-center gap-1">
-            <NotifBell navigate={navigate} />
-            <ProfileMenu navigate={navigate} onNavigate={() => setMobileOpen(false)} />
+            <span data-tour="bell"><NotifBell navigate={navigate} /></span>
+            <span data-tour="profile"><ProfileMenu navigate={navigate} onNavigate={() => setMobileOpen(false)} /></span>
           </div>
         </header>
 
@@ -72,8 +72,8 @@ export default function AppLayout() {
         </main>
       </div>
 
-      {/* Интерактивный тур (авто-старт для новичка-учителя) */}
-      <Tour autoStart={isTeacher} />
+      {/* Тур по странице: при первом заходе на каждую вкладку, повтор — из меню профиля */}
+      <Tour role={isTeacher ? 'teacher' : 'student'} />
     </div>
   )
 }

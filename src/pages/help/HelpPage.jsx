@@ -423,10 +423,10 @@ export default function HelpPage() {
     if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60)
   }, [hash])
 
-  // Запуск интерактивного тура: уходим на дашборд и стартуем после отрисовки.
+  // Запуск тура по главной: уходим на дашборд, тур сам дождётся отрисовки страницы.
   const startTour = () => {
     navigate('/dashboard')
-    setTimeout(() => window.dispatchEvent(new Event('lf:tour-start')), 400)
+    setTimeout(() => window.dispatchEvent(new Event('lf:tour-start')), 100)
   }
 
   return (
@@ -434,7 +434,7 @@ export default function HelpPage() {
       <PageHeader
         title={t('title')}
         subtitle={t('subtitle')}
-        actions={isTeacher && (
+        actions={(
           <button onClick={startTour}
             className="shrink-0 inline-flex items-center gap-1.5 h-9 px-4 rounded-xl border border-teal-200 bg-teal-50 text-teal-700 text-sm font-medium hover:bg-teal-100 transition-colors cursor-pointer">
             {t('startTour')}

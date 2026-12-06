@@ -54,7 +54,8 @@
     "planUpgrade": "Zwiększ możliwości",
     "planCurrent": "Twój plan — {{plan}}",
     "adminMode": "Tryb administratora",
-    "planUnlimited": "bez limitów"
+    "planUnlimited": "bez limitów",
+    "pageTour": "Podpowiedzi do strony"
   },
   "role": {
     "teacher": "Nauczyciel",

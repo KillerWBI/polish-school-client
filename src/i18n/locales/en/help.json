@@ -2,7 +2,7 @@
   "title": "Help",
   "subtitle": "How to do things in the app — briefly, with hints right on the elements.",
   "startTour": "Take the tour",
-  "footer": "Didn't find an answer? Write to us — we'll add it. And we keep expanding in-app hints: an interactive tour across the interface is planned.",
+  "footer": "Didn't find an answer? Write to us — we'll add it. Every tab has a short interface tour: it opens on your first visit, and you can replay it with \"Page tips\" in the profile menu.",
   "t": {
     "dashboard": {
       "title": "Dashboard",

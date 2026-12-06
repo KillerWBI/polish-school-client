@@ -80,7 +80,7 @@ export default function TopicsPage() {
         }
       />
 
-      <button onClick={() => setIdeasOpen(true)}
+      <button data-tour="ideas" onClick={() => setIdeasOpen(true)}
         className="inline-flex items-center gap-1.5 text-sm text-teal-600 hover:text-teal-700 mb-6 transition-colors">
         <Lightbulb className="w-4 h-4" /> {t('topics.whatToStudy')}
       </button>

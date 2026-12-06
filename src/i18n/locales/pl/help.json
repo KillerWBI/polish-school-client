@@ -2,7 +2,7 @@
   "title": "Pomoc",
   "subtitle": "Jak co zrobić w aplikacji — krótko, z podpowiedziami bezpośrednio na elementach.",
   "startTour": "Przejdź samouczek",
-  "footer": "Nie znalazłeś odpowiedzi? Napisz do nas — dodamy. Wciąż rozwijamy podpowiedzi w aplikacji: planujemy interaktywny samouczek po interfejsie.",
+  "footer": "Nie znalazłeś odpowiedzi? Napisz do nas — dodamy. Każda zakładka ma krótki samouczek po interfejsie: otwiera się przy pierwszej wizycie, a powtórzysz go przez „Podpowiedzi do strony” w menu profilu.",
   "t": {
     "dashboard": {
       "title": "Pulpit",

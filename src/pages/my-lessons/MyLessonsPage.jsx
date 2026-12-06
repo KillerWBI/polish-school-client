@@ -79,7 +79,7 @@ export default function MyLessonsPage({ embedded = false }) {
     </>
   )
 
-  if (embedded) return <div className="space-y-4"><div className="flex justify-end">{addBtn}</div>{body}</div>
+  if (embedded) return <div className="space-y-4"><div data-tour="page-actions" className="flex justify-end">{addBtn}</div>{body}</div>
 
   return (
     <PageContainer>

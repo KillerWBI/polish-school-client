@@ -106,7 +106,7 @@ function StudentDashboard() {
 
   return (
     <Page firstName={user?.name?.split(' ')[0]} navigate={navigate}>
-      <div className="grid grid-cols-2 xl:grid-cols-4 gap-4 mb-4">
+      <div data-tour="kpi" className="grid grid-cols-2 xl:grid-cols-4 gap-4 mb-4">
         <Kpi Icon={CalendarDays} accent="teal"    tip={t('dashboard.tipLessonsWeek')}        label={t('dashboard.lessonsWeek')} value={kpi.lessonsThisWeek ?? 0} pill={{ t: t('dashboard.pill7days'), tone: 'info' }} onClick={() => navigate('/calendar')} />
         <Kpi Icon={FileText}     accent="lilac"   tip={t('dashboard.tipHwPending')}          label={t('dashboard.hwToSubmit')}       value={kpi.pendingHomework ?? 0} pill={kpi.pendingHomework > 0 ? { t: t('dashboard.pillNotSubmitted'), tone: 'warn' } : { t: t('dashboard.pillAllSubmitted'), tone: 'good' }} onClick={() => navigate('/homework')} />
         <Kpi Icon={CheckCircle2} accent="emerald" tip={t('dashboard.tipAttendanceStudent')} label={t('dashboard.attendance')}     value={kpi.attendancePercent != null ? `${kpi.attendancePercent}%` : '—'} pill={{ t: t('dashboard.pillMonth'), tone: 'muted' }} onClick={() => navigate('/attendance')} />

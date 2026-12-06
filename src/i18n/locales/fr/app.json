@@ -54,7 +54,8 @@
     "planUpgrade": "Obtenir plus de capacité",
     "planCurrent": "Votre offre — {{plan}}",
     "adminMode": "Mode administrateur",
-    "planUnlimited": "sans limites"
+    "planUnlimited": "sans limites",
+    "pageTour": "Astuces de la page"
   },
   "role": {
     "teacher": "Enseignant",

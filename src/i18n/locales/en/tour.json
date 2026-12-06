@@ -1,0 +1,181 @@
+{
+  "ui": {
+    "step": "Step {{n}} of {{total}}",
+    "next": "Next",
+    "back": "Back",
+    "done": "Got it",
+    "skip": "Skip",
+    "never": "Don't show tips again"
+  },
+  "teacher": {
+    "dashboard": {
+      "welcome": { "title": "Welcome to Peravenor", "text": "Here you manage students, lessons, homework, attendance and money — in groups, one-on-one, or with no students on the platform at all. On your first visit to each tab you'll see a short guide: the basics first, then the advanced parts." },
+      "quickstart": { "title": "Quick start", "text": "Three steps to get going: create a group, add a student and set homework. The checkmarks tick themselves." },
+      "kpi": { "title": "Key numbers", "text": "Lessons this week, unchecked homework, student balances and attendance. Click a card to open that section." },
+      "create": { "title": "Create in two clicks", "text": "Add a new lesson, homework or student from here without switching sections." },
+      "nav": { "title": "All sections", "text": "The menu on the left: lessons, students, homework, attendance, materials, tests and payments. Hover over it and it expands with labels." },
+      "menu": { "title": "All sections", "text": "The menu button opens every section: lessons, students, homework, attendance, materials, tests and payments." },
+      "plan": { "title": "Your plan", "text": "Every plan has every feature; only the limits differ: groups, students and AI requests. Click to compare." },
+      "profile": { "title": "Profile menu", "text": "Settings, help, support and language. This is also where \"Page tips\" lives — replay this guide on any tab." }
+    },
+    "calendar": {
+      "intro": { "title": "Schedule", "text": "All lessons in one calendar: group and individual ones in different colors." },
+      "calendar": { "title": "Month or week", "text": "Switch the view with the buttons at the top. Click a lesson to see its details, the lesson link and the group chat." },
+      "feed": { "title": "Lessons in your own calendar", "text": "\"Settings\" has a subscription link: add it to Google or Apple Calendar and your lessons, including changes, will appear there automatically." }
+    },
+    "lessons": {
+      "tabs": { "title": "Groups and individual", "text": "The \"Groups\" tab is for lessons with several students, \"Individual courses\" for one-on-one. They work the same way." },
+      "create": { "title": "Create", "text": "A new group or individual course. Set the lesson price and a weekly schedule — three months of lessons appear automatically." },
+      "groups": { "title": "Inside a group", "text": "Open a group to see its members, lessons, materials and chat link. You can manage students even without their accounts." },
+      "individual": { "title": "Individual courses", "text": "A course with one student: a series of scheduled lessons or single lessons added by hand. Attendance and balances work just like in groups." }
+    },
+    "groupDetail": {
+      "intro": { "title": "Group page", "text": "Schedule, lesson price and number of students. If you add a chat link, a \"Group chat\" button appears here." },
+      "tabs": { "title": "Three tabs", "text": "\"Students\" — members, \"Lessons\" — dates, topics and materials, \"Settings\" — schedule, price and links." },
+      "students": { "title": "How to add students", "text": "\"Student without an account\" — you keep the records yourself and they receive nothing. \"Invite\" — find a student by username: they accept and see the schedule, homework and grades. Invitations by email are sent from the \"Students\" page." },
+      "lessons": { "title": "Lessons and materials", "text": "Add a lesson by hand or generate them from the schedule. A lesson holds a topic, a video call link, files, links and text — your students see all of it." },
+      "settings": { "title": "Group settings", "text": "Change the name, schedule, lesson price and chat link." }
+    },
+    "courseDetail": {
+      "intro": { "title": "Individual course", "text": "A course with one student: their schedule, price and all lessons." },
+      "lessons": { "title": "Course lessons", "text": "\"Generate a series\" creates scheduled lessons for a period, \"+ Lesson\" adds a single one by hand. A lesson holds a topic, materials and a call link." },
+      "money": { "title": "Attendance and money", "text": "Mark attendance in \"Attendance\" → \"Individual\". Every lesson held is added to the student's balance at the course price." }
+    },
+    "individualLessons": {
+      "intro": { "title": "One-off lessons", "text": "Individual lessons as a list — handy when lessons don't follow a fixed schedule." },
+      "create": { "title": "New lesson", "text": "Pick a student (or add one without an account), a date, time and price. The lesson shows up in the schedule right away." }
+    },
+    "students": {
+      "add": { "title": "Add a student", "text": "Three ways: invite by username, invite by email (up to 50 addresses at once — they sign up and land in the group), or add a student without an account." },
+      "invites": { "title": "Sent invitations", "text": "Until a student accepts, the invitation is shown here. You can cancel it." },
+      "card": { "title": "Student profile", "text": "\"Open profile\" shows the student's groups and courses, attendance, homework and balance in one window." },
+      "merge": { "title": "The student signed up", "text": "If you tracked a student without an account and they have now signed up, click \"Transfer\" next to them in the group and choose their account. Attendance, payments and homework are kept." },
+      "weak": { "title": "Weak spots and a targeted test", "text": "If a student shares a learning track with you, you see their weak subtopics. From them the AI builds a targeted test you can set as homework." }
+    },
+    "homework": {
+      "create": { "title": "Set homework", "text": "Choose a group, then a lesson, write the task and, if needed, a due date. You can attach a test from your library." },
+      "check": { "title": "Checking", "text": "Open the homework: who submitted, files and comments. Give a grade from 0 to 100 — the student gets a notification." },
+      "quiz": { "title": "A test instead of manual checking", "text": "If a test is attached, the result is scored automatically and you see each student's answers." }
+    },
+    "attendance": {
+      "tabs": { "title": "Journal", "text": "\"Journal\" — your marks, \"Awaiting students\" — waiting for the student to confirm, \"Disputed\" — where the student disagrees." },
+      "journal": { "title": "How to mark", "text": "A students × dates grid: click a cell for present or absent. Clicking a date marks the whole lesson. Don't forget to save." },
+      "confirm": { "title": "Double confirmation", "text": "A student with an account confirms the mark on their side. For students without an account the mark counts right away." },
+      "disputes": { "title": "Disputes", "text": "If a student disputes a mark, accept their version or keep yours. While the dispute is open, the lesson doesn't affect the attendance rate." },
+      "money": { "title": "Link to payments", "text": "Every lesson the student attended adds the lesson price to their balance. Nothing to calculate separately." }
+    },
+    "materials": {
+      "intro": { "title": "All materials", "text": "Files, links and texts from every lesson in one place, with search." },
+      "add": { "title": "How to add", "text": "Materials are added inside a lesson: group → \"Lessons\" → lesson. Students see them in this same section." }
+    },
+    "tests": {
+      "tabs": { "title": "AI tests", "text": "\"My tests\" — your library, \"Create\" — a new test on any topic." },
+      "create": { "title": "Create a test", "text": "Set the topic, number of questions, difficulty and type: single answer, multiple, true/false, open or mixed — with trap options and typed-in answers." },
+      "assign": { "title": "Assign to students", "text": "Save the test — it goes to your library. Attach it to homework and the result is scored automatically." },
+      "targeted": { "title": "Targeted test", "text": "On the \"Students\" page you can build a test around a specific student's weak spots — if they've shared their learning track." }
+    },
+    "payments": {
+      "tabs": { "title": "Finance", "text": "\"Balances\" — who owes what, \"Invoices\" — payment documents, \"Payment history\" — everything received." },
+      "debts": { "title": "Balances count themselves", "text": "Balance = lessons held × price − payments. Got paid? Click \"Record\" next to the student." },
+      "review": { "title": "Payments from students", "text": "A student can report a payment with a screenshot. It comes to you for review: approve it and the balance drops, or reject it with a reason." },
+      "invoices": { "title": "Invoices", "text": "Issue an invoice for a period: lessons and amounts are filled in automatically. Print it or save as PDF, then mark it paid." },
+      "details": { "title": "Your payment details", "text": "Fill in payment methods in \"Settings\" (IBAN, BLIK, PayPal, Revolut and more) — students see them on the payment page." }
+    },
+    "settings": {
+      "tabs": { "title": "Settings", "text": "\"Personal data\", \"Payment methods\" and \"Security\" (password change)." },
+      "profile": { "title": "Username and profile", "text": "Your username (@username) is how students find you. This is also where you set the currency for prices and balances." },
+      "payment": { "title": "Payment methods", "text": "Add the details students send money to. Without them, students have nowhere to pay." },
+      "extra": { "title": "Calendar and notifications", "text": "A subscription link for Google or Apple Calendar, and phone notifications even when the app is closed." }
+    },
+    "plans": {
+      "intro": { "title": "Plans", "text": "Every feature on every plan. Only the limits differ: groups, students, individual courses and AI requests per day." },
+      "manage": { "title": "Payment and cancellation", "text": "Payments are handled by Paddle. Manage your subscription here: cancelling takes effect at the end of the paid period." }
+    },
+    "notifications": {
+      "intro": { "title": "All events", "text": "Submitted homework, payments, invitations, attendance. Read items leave the bell after an hour but stay here." },
+      "push": { "title": "On your phone", "text": "Turn on notifications in \"Settings\" — they arrive even when the app is closed. On iPhone, only in the installed app." }
+    }
+  },
+  "student": {
+    "dashboard": {
+      "welcome": { "title": "Welcome to Peravenor", "text": "Here you learn with a teacher or on your own: schedule, homework, grades, plus learning tracks, tests and a vocabulary. On your first visit to each tab you'll see a short guide." },
+      "kpi": { "title": "Your week at a glance", "text": "Lessons this week, homework due, attendance and balance. Click a card to open that section." },
+      "nav": { "title": "All sections", "text": "The menu on the left: \"With teacher\" — groups, homework, attendance, payments; \"On your own\" — learning tracks, tests, vocabulary and diary." },
+      "menu": { "title": "All sections", "text": "The menu button opens everything: lessons with a teacher and self-study — tracks, tests, vocabulary and diary." },
+      "self": { "title": "Learn without a teacher too", "text": "Learning tracks build a plan for any topic, tests adapt to your level, and the vocabulary reminds you to review. Start with \"Learning tracks\"." },
+      "profile": { "title": "Profile menu", "text": "Settings, help, support and language. This is also where \"Page tips\" lives — replay this guide on any tab." }
+    },
+    "calendar": {
+      "intro": { "title": "Schedule", "text": "All your lessons: group, individual and those outside the platform — in different colors." },
+      "calendar": { "title": "Month or week", "text": "Switch the view with the buttons at the top. Click a lesson to see its details and a button to join." },
+      "feed": { "title": "Lessons in your own calendar", "text": "\"Settings\" has a subscription link: add it to Google or Apple Calendar and your lessons will appear there automatically." }
+    },
+    "study": {
+      "intro": { "title": "Daily review", "text": "Everything due for review today — cards from all your learning tracks and your vocabulary." },
+      "how": { "title": "How it works", "text": "Remembered it — the card comes back later; got it wrong — it comes back soon. That way you review right when you start to forget. 10 minutes a day is enough." }
+    },
+    "groups": {
+      "intro": { "title": "My groups", "text": "The groups you study in: schedule, lessons and materials." },
+      "invites": { "title": "Invitations", "text": "When a teacher invites you, the invitation appears here — click \"Accept\". To be findable, set a username in \"Settings\"." }
+    },
+    "homework": {
+      "intro": { "title": "Homework", "text": "Tasks from your teachers with due dates: who set them, in which group and for which lesson." },
+      "submit": { "title": "How to submit", "text": "Open the homework → \"Submit\": attach a file or write a comment. If a test is attached, take it right here." },
+      "grade": { "title": "Grade", "text": "Once checked, a grade from 0 to 100 appears on the homework card and you get a notification." }
+    },
+    "attendance": {
+      "tabs": { "title": "Attendance", "text": "\"History\" — your attendance, \"Confirm\" — teacher marks waiting for your answer, \"Disputed\" — where you disagreed." },
+      "confirm": { "title": "Confirm or dispute", "text": "Click \"Present\" or \"Absent\". If the teacher made a mistake, dispute it — they'll see the dispute and resolve it." }
+    },
+    "materials": {
+      "intro": { "title": "Materials", "text": "Files, links and texts from every lesson in one place, with search." }
+    },
+    "payments": {
+      "tabs": { "title": "Finance", "text": "\"My balance\" — per teacher, \"Invoices\" — payment documents, \"Payment history\" — what you paid and when." },
+      "pay": { "title": "How to pay", "text": "\"Pay\" opens the teacher's payment details. Send the money, add a screenshot — the teacher checks it and your balance goes down." },
+      "own": { "title": "Your own teachers", "text": "Studying with someone outside the platform? Track those lessons and balances in \"My diary\" → \"External lessons\" — they'll show up here too." }
+    },
+    "topics": {
+      "create": { "title": "New track or goal", "text": "\"Topic\" is a learning track: the AI builds a plan of modules and subtopics. \"Goal\" is a big goal like \"Mechanics in a semester\": up to 10 topic tracks with an estimate of your level." },
+      "ideas": { "title": "Not sure where to start?", "text": "Examples of what a track can be: a school subject, a language, a skill, a book, exam prep — or any topic of your own." },
+      "track": { "title": "Track card", "text": "The card shows how well you've mastered the topic. It grows with every test, and only hard questions take you to 100%." },
+      "goal": { "title": "Goals", "text": "A goal combines several topics. Each topic's detailed plan is created when you open it, and the goal's progress is the average across topics." }
+    },
+    "topicDetail": {
+      "intro": { "title": "Learning track", "text": "The topic plan: modules and subtopics, with your progress in each." },
+      "tabs": { "title": "Three ways to learn", "text": "\"Theory\" — the essentials of a subtopic with examples and common mistakes, \"Test\" — questions at your level, \"Open answer\" — the AI checks your written answer." },
+      "plan": { "title": "Step by step", "text": "Work through subtopics in order: difficulty rises with your results. Under each subtopic you'll find verified sources to read." },
+      "cards": { "title": "Cards", "text": "Generate review cards or import them from your own text — they go into the daily review." },
+      "share": { "title": "Share with teacher", "text": "Turn it on and your teacher sees your weak subtopics and can give you a targeted test. You can revoke access." }
+    },
+    "tests": {
+      "tabs": { "title": "Tests", "text": "\"My tests\" — taken and saved, \"Create\" — a new test on any topic." },
+      "create": { "title": "A test for yourself", "text": "Topic, number of questions, difficulty and type — the AI builds the test. Handy for checking yourself before an exam." },
+      "history": { "title": "History", "text": "Taken tests are saved with the result: you see your answers, the correct answers and explanations." }
+    },
+    "vocab": {
+      "tabs": { "title": "Vocabulary", "text": "\"Review\" — today's cards, \"All words\" — your whole vocabulary, \"Add\" — new words." },
+      "add": { "title": "Three ways to add", "text": "One at a time, as a list (paste \"word - translation\" pairs) or as an AI set by topic and level. Works for languages and for terms in any subject." },
+      "review": { "title": "Review", "text": "Cards come back at growing intervals. If you're learning several languages, choose which one to review now." }
+    },
+    "diary": {
+      "tabs": { "title": "My diary", "text": "\"Notes\", \"External lessons\" and \"Progress\" — your learning in one place." },
+      "notes": { "title": "Notes", "text": "A personal notebook — only you can see it." },
+      "lessons": { "title": "Lessons outside the platform", "text": "A tutor, courses, school or self-study: add the teacher, log lessons (\"Repeat weekly\" works too) and mark payments — the balance is counted for you." },
+      "invite": { "title": "Invite your teacher", "text": "The envelope button on a teacher's card sends them an invitation to the platform. Once they join, your lessons become shared." },
+      "progress": { "title": "Progress", "text": "Your study streak, activity map, grades, attendance and vocabulary." }
+    },
+    "settings": {
+      "tabs": { "title": "Settings", "text": "\"Personal data\" and \"Security\" (password change)." },
+      "profile": { "title": "Username", "text": "Set a username (@username) — that's how a teacher finds you and invites you to a group." },
+      "extra": { "title": "Calendar and notifications", "text": "A subscription link for Google or Apple Calendar, and phone notifications even when the app is closed." }
+    },
+    "plans": {
+      "intro": { "title": "Plans", "text": "Every feature on every plan. Only the limits differ: learning tracks and goals, vocabulary words, notes and AI requests per day." }
+    },
+    "notifications": {
+      "intro": { "title": "All events", "text": "New homework, grades, invitations and attendance marks. Read items leave the bell after an hour but stay here." },
+      "push": { "title": "On your phone", "text": "Turn on notifications in \"Settings\" — they arrive even when the app is closed. On iPhone, only in the installed app." }
+    }
+  }
+}
