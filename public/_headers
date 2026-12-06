@@ -1,0 +1,11 @@
+# Заголовки безопасности для всех страниц (Cloudflare Workers Static Assets читает этот файл из dist/).
+# Полной CSP нет сознательно: Paddle (оплата в iframe), Sentry, Cloudinary, курсы валют —
+# строгий список источников легко сломает оплату, а проверить его можно только на проде.
+# frame-ancestors запрещает встраивать сайт в чужие iframe (защита от кликджекинга).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains

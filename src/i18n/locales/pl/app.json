@@ -403,7 +403,14 @@
     "yesterday": "wczoraj",
     "invitedBy": "{{name}} zaprosił(a) Państwa do Peravenor — ten uczeń już prowadzi tu ewidencję Państwa zajęć.",
     "invitedByWithSubject": "{{name}} zaprosił(a) Państwa do Peravenor — ten uczeń już prowadzi tu ewidencję zajęć z przedmiotu „{{subject}}”.",
-    "invitedByCta": "Dodaj ucznia"
+    "invitedByCta": "Dodaj ucznia",
+    "act": {
+      "submitted": "{{name}} oddał(a) „{{title}}”",
+      "paid": "{{name}} zapłacił(a) {{amount}}",
+      "graded": "Ocena {{grade}}/100 za „{{title}}”",
+      "mySubmitted": "Oddano „{{title}}” — czeka na sprawdzenie",
+      "myPaid": "Zapłacono {{amount}}"
+    }
   },
   "materials": {
     "title": "Materiały",

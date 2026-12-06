@@ -403,7 +403,14 @@
     "tipMonthChip": "Les indicateurs ci-dessous sont calculés pour le mois en cours.",
     "invitedBy": "{{name}} vous a invité(e) sur Peravenor — cet élève y tient déjà le suivi de vos cours.",
     "invitedByWithSubject": "{{name}} vous a invité(e) sur Peravenor — cet élève y tient déjà le suivi de vos cours de {{subject}}.",
-    "invitedByCta": "Ajouter un élève"
+    "invitedByCta": "Ajouter un élève",
+    "act": {
+      "submitted": "{{name}} a rendu « {{title}} »",
+      "paid": "{{name}} a payé {{amount}}",
+      "graded": "Note {{grade}}/100 pour « {{title}} »",
+      "mySubmitted": "« {{title}} » rendu — en attente de correction",
+      "myPaid": "Payé {{amount}}"
+    }
   },
   "materials": {
     "title": "Supports",

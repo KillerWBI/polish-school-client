@@ -403,7 +403,14 @@
     "tipMonthChip": "Las cifras de abajo están calculadas para el mes en curso.",
     "invitedBy": "{{name}} le ha invitado a Peravenor — este alumno ya lleva aquí el registro de sus clases.",
     "invitedByWithSubject": "{{name}} le ha invitado a Peravenor — este alumno ya lleva aquí el registro de sus clases de {{subject}}.",
-    "invitedByCta": "Añadir alumno"
+    "invitedByCta": "Añadir alumno",
+    "act": {
+      "submitted": "{{name}} entregó «{{title}}»",
+      "paid": "{{name}} pagó {{amount}}",
+      "graded": "Nota {{grade}}/100 en «{{title}}»",
+      "mySubmitted": "Entregado «{{title}}»: pendiente de revisión",
+      "myPaid": "Pagado {{amount}}"
+    }
   },
   "materials": {
     "title": "Materiales",

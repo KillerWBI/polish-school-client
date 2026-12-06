@@ -403,7 +403,14 @@
     "tipMonthChip": "Показатели ниже посчитаны за текущий месяц.",
     "invitedBy": "{{name}} пригласил(а) вас в Peravenor — этот ученик уже ведёт здесь учёт ваших занятий.",
     "invitedByWithSubject": "{{name}} пригласил(а) вас в Peravenor — этот ученик уже ведёт здесь учёт занятий по предмету «{{subject}}».",
-    "invitedByCta": "Добавить ученика"
+    "invitedByCta": "Добавить ученика",
+    "act": {
+      "submitted": "{{name}} сдал(а) «{{title}}»",
+      "paid": "{{name}} оплатил(а) {{amount}}",
+      "graded": "Оценка {{grade}}/100 за «{{title}}»",
+      "mySubmitted": "Сдано «{{title}}» — ждёт проверки",
+      "myPaid": "Оплачено {{amount}}"
+    }
   },
   "materials": {
     "title": "Материалы",

@@ -344,6 +344,16 @@ const ACT = {
   payment:    { Icon: Wallet,       cls: 'bg-emerald-50 text-emerald-600' },
   attendance: { Icon: CheckCircle2, cls: 'bg-slate-100 text-slate-500' },
 }
+// Фраза события на языке интерфейса. Сервер шлёт данные (name/title/grade/amount/currency);
+// старый сервер — только русский `text`, тогда показываем его как есть.
+function activityText(e, t, lang) {
+  if (e.title === undefined && e.amount === undefined) return e.text
+  const amount = e.amount !== undefined ? formatMoney(e.amount, e.currency || 'PLN', lang) : ''
+  if (e.type === 'payment') return e.name ? t('dashboard.act.paid', { name: e.name, amount }) : t('dashboard.act.myPaid', { amount })
+  if (e.type === 'grade') return t('dashboard.act.graded', { grade: e.grade, title: e.title })
+  return e.name ? t('dashboard.act.submitted', { name: e.name, title: e.title }) : t('dashboard.act.mySubmitted', { title: e.title })
+}
+
 function ActivityCard({ events, title, empty }) {
   const { t, i18n } = useTranslation('app')
   return (
@@ -356,7 +366,7 @@ function ActivityCard({ events, title, empty }) {
             return (
               <div key={e.id} className="flex items-start gap-3 px-5 py-3 border-t border-slate-100 first:border-0 hover:bg-slate-50 transition-colors">
                 <span className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${a.cls}`}><a.Icon className="w-3.5 h-3.5" /></span>
-                <p className="flex-1 min-w-0 text-[12px] text-slate-600 leading-snug pt-0.5">{e.text}</p>
+                <p className="flex-1 min-w-0 text-[12px] text-slate-600 leading-snug pt-0.5">{activityText(e, t, i18n.language)}</p>
                 <span className="text-[10px] text-slate-400 shrink-0 pt-1">{relativeTime(e.at, t, i18n.language)}</span>
               </div>
             )

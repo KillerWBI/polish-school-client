@@ -403,7 +403,14 @@
     "yesterday": "вчора",
     "invitedBy": "{{name}} запросив(ла) вас до Peravenor — цей учень уже веде тут облік ваших занять.",
     "invitedByWithSubject": "{{name}} запросив(ла) вас до Peravenor — цей учень уже веде тут облік занять із предмета «{{subject}}».",
-    "invitedByCta": "Додати учня"
+    "invitedByCta": "Додати учня",
+    "act": {
+      "submitted": "{{name}} здав(ла) «{{title}}»",
+      "paid": "{{name}} сплатив(ла) {{amount}}",
+      "graded": "Оцінка {{grade}}/100 за «{{title}}»",
+      "mySubmitted": "Здано «{{title}}» — чекає на перевірку",
+      "myPaid": "Сплачено {{amount}}"
+    }
   },
   "materials": {
     "title": "Матеріали",

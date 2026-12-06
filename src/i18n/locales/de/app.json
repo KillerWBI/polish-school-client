@@ -403,7 +403,14 @@
     "tipMonthChip": "Die Kennzahlen unten sind für den laufenden Monat berechnet.",
     "invitedBy": "{{name}} hat Sie zu Peravenor eingeladen — diese Person führt hier bereits Buch über Ihren Unterricht.",
     "invitedByWithSubject": "{{name}} hat Sie zu Peravenor eingeladen — diese Person führt hier bereits Buch über Ihren Unterricht im Fach „{{subject}}“.",
-    "invitedByCta": "Lernende hinzufügen"
+    "invitedByCta": "Lernende hinzufügen",
+    "act": {
+      "submitted": "{{name}} hat „{{title}}“ abgegeben",
+      "paid": "{{name}} hat {{amount}} bezahlt",
+      "graded": "Note {{grade}}/100 für „{{title}}“",
+      "mySubmitted": "„{{title}}“ abgegeben — wartet auf Prüfung",
+      "myPaid": "{{amount}} bezahlt"
+    }
   },
   "materials": {
     "title": "Materialien",

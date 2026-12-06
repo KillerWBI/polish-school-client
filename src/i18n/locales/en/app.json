@@ -403,7 +403,14 @@
     "tipMonthChip": "The metrics below are calculated for the current month.",
     "invitedBy": "{{name}} invited you to Peravenor — this student already keeps a record of your lessons here.",
     "invitedByWithSubject": "{{name}} invited you to Peravenor — this student already keeps a record of your {{subject}} lessons here.",
-    "invitedByCta": "Add a student"
+    "invitedByCta": "Add a student",
+    "act": {
+      "submitted": "{{name}} submitted “{{title}}”",
+      "paid": "{{name}} paid {{amount}}",
+      "graded": "Grade {{grade}}/100 for “{{title}}”",
+      "mySubmitted": "Submitted “{{title}}” — awaiting review",
+      "myPaid": "Paid {{amount}}"
+    }
   },
   "materials": {
     "title": "Materials",
