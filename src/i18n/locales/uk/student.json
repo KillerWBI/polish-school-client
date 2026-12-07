@@ -150,7 +150,8 @@
     "tipTheme": "За темою — «їжа», «одяг», «емоції», «погода»",
     "lvlBeginner": "Початковий (A1–A2)",
     "lvlIntermediate": "Середній (B1–B2)",
-    "lvlAdvanced": "Просунутий (C1–C2)"
+    "lvlAdvanced": "Просунутий (C1–C2)",
+    "bulkExample": "cat - кіт\nhouse - дім\ngato — кіт"
   },
   "detail": {
     "notFound": "Тему не знайдено",

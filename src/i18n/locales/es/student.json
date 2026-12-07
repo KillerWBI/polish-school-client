@@ -147,7 +147,8 @@
     "tipTheme": "Por temas — «comida», «ropa», «emociones», «tiempo»",
     "lvlBeginner": "Principiante (A1–A2)",
     "lvlIntermediate": "Intermedio (B1–B2)",
-    "lvlAdvanced": "Avanzado (C1–C2)"
+    "lvlAdvanced": "Avanzado (C1–C2)",
+    "bulkExample": "cat - gato\nhouse - casa\nchat — gato"
   },
   "detail": {
     "notFound": "Tema no encontrado",

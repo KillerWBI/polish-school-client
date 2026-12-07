@@ -150,7 +150,8 @@
     "tipTheme": "Wg tematu — „jedzenie”, „ubrania”, „emocje”, „pogoda”",
     "lvlBeginner": "Początkujący (A1–A2)",
     "lvlIntermediate": "Średni (B1–B2)",
-    "lvlAdvanced": "Zaawansowany (C1–C2)"
+    "lvlAdvanced": "Zaawansowany (C1–C2)",
+    "bulkExample": "cat - kot\nhouse - dom\ngato — kot"
   },
   "detail": {
     "notFound": "Nie znaleziono tematu",

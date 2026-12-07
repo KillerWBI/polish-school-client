@@ -73,5 +73,6 @@
   "toHome": "Home page",
   "reload": "Reload",
   "uploadError": "Couldn't upload the file. Please try again.",
-  "paymentUnavailable": "Payment is unavailable right now. Please try later."
+  "paymentUnavailable": "Payment is unavailable right now. Please try later.",
+  "aiLanguageInSettings": "AI response language — in Settings"
 }

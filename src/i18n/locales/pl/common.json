@@ -73,5 +73,6 @@
   "toHome": "Strona główna",
   "reload": "Odśwież",
   "uploadError": "Nie udało się przesłać pliku. Spróbuj ponownie.",
-  "paymentUnavailable": "Płatność jest teraz niedostępna. Spróbuj później."
+  "paymentUnavailable": "Płatność jest teraz niedostępna. Spróbuj później.",
+  "aiLanguageInSettings": "Język odpowiedzi AI — w ustawieniach"
 }

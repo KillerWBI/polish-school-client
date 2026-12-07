@@ -73,5 +73,6 @@
   "toHome": "Accueil",
   "reload": "Recharger",
   "uploadError": "Impossible d'envoyer le fichier. Réessayez.",
-  "paymentUnavailable": "Le paiement est indisponible pour le moment. Réessayez plus tard."
+  "paymentUnavailable": "Le paiement est indisponible pour le moment. Réessayez plus tard.",
+  "aiLanguageInSettings": "Langue des réponses de l'IA — dans les Paramètres"
 }

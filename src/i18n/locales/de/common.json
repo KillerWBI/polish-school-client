@@ -73,5 +73,6 @@
   "toHome": "Startseite",
   "reload": "Neu laden",
   "uploadError": "Die Datei konnte nicht hochgeladen werden. Bitte versuchen Sie es erneut.",
-  "paymentUnavailable": "Die Zahlung ist gerade nicht verfügbar. Bitte versuchen Sie es später."
+  "paymentUnavailable": "Die Zahlung ist gerade nicht verfügbar. Bitte versuchen Sie es später.",
+  "aiLanguageInSettings": "Sprache der KI-Antworten — in den Einstellungen"
 }

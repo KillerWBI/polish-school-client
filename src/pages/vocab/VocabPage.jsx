@@ -390,7 +390,7 @@ function BulkForm({ lang, native, onAdded }) {
           <li>• {t('vocab.rule2')}</li>
           <li>• {t('vocab.rule3')}</li>
         </ul>
-        <div className="mt-3 rounded-lg bg-white border border-slate-200 p-2 font-mono text-[12px] text-slate-600 whitespace-pre">кот - cat{'\n'}dom - house{'\n'}gato — cat</div>
+        <div className="mt-3 rounded-lg bg-white border border-slate-200 p-2 font-mono text-[12px] text-slate-600 whitespace-pre">{t('vocab.bulkExample')}</div>
       </aside>
     </div>
   )

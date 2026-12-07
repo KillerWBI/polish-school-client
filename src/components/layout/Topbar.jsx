@@ -155,6 +155,11 @@ export function ProfileMenu({ navigate, onNavigate }) {
                     {currentLang === lng && <IconCheck size={14} />}
                   </button>
                 ))}
+                {/* Язык ответов ИИ живёт в настройках — отсюда ведём туда, чтобы его не искали */}
+                <button onClick={() => go('/settings')}
+                  className="w-full pl-10 pr-3 py-2 text-xs text-left text-teal-700 hover:underline border-t border-slate-100">
+                  {tc('aiLanguageInSettings')}
+                </button>
               </div>
             )}
             {installPrompt && (

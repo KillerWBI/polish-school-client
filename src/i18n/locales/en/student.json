@@ -147,7 +147,8 @@
     "tipTheme": "By theme — “food”, “clothes”, “emotions”, “weather”",
     "lvlBeginner": "Beginner (A1–A2)",
     "lvlIntermediate": "Intermediate (B1–B2)",
-    "lvlAdvanced": "Advanced (C1–C2)"
+    "lvlAdvanced": "Advanced (C1–C2)",
+    "bulkExample": "kot - cat\nmaison - house\ngato — cat"
   },
   "detail": {
     "notFound": "Topic not found",

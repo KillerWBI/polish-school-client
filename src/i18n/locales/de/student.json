@@ -147,7 +147,8 @@
     "tipTheme": "Nach Thema — „Essen“, „Kleidung“, „Gefühle“, „Wetter“",
     "lvlBeginner": "Anfänger (A1–A2)",
     "lvlIntermediate": "Mittelstufe (B1–B2)",
-    "lvlAdvanced": "Fortgeschritten (C1–C2)"
+    "lvlAdvanced": "Fortgeschritten (C1–C2)",
+    "bulkExample": "cat - Katze\nhouse - Haus\ngato — Katze"
   },
   "detail": {
     "notFound": "Thema nicht gefunden",

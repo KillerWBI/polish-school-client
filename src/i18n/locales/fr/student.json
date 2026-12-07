@@ -147,7 +147,8 @@
     "tipTheme": "Par thème — « nourriture », « vêtements », « émotions », « météo »",
     "lvlBeginner": "Débutant (A1–A2)",
     "lvlIntermediate": "Intermédiaire (B1–B2)",
-    "lvlAdvanced": "Avancé (C1–C2)"
+    "lvlAdvanced": "Avancé (C1–C2)",
+    "bulkExample": "cat - chat\nhouse - maison\ngato — chat"
   },
   "detail": {
     "notFound": "Sujet introuvable",

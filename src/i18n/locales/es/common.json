@@ -73,5 +73,6 @@
   "toHome": "Inicio",
   "reload": "Recargar",
   "uploadError": "No se pudo subir el archivo. Inténtalo de nuevo.",
-  "paymentUnavailable": "El pago no está disponible ahora. Inténtalo más tarde."
+  "paymentUnavailable": "El pago no está disponible ahora. Inténtalo más tarde.",
+  "aiLanguageInSettings": "Idioma de las respuestas de la IA — en Ajustes"
 }
