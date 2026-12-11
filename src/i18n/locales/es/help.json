@@ -61,7 +61,7 @@
     "calendar": {
       "title": "Horario",
       "q0": "¿Qué muestra el calendario?",
-      "a0": "Todas las clases por fecha: de grupo (azul) e individuales (rosa). Pulsa una clase para ver los detalles y el enlace a la reunión."
+      "a0": "Todas las clases por fecha: de grupo (turquesa) e individuales (rosa). Pulsa una clase para ver los detalles y el enlace a la reunión."
     },
     "individual-courses": {
       "title": "Cursos individuales",

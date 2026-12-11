@@ -61,7 +61,7 @@
     "calendar": {
       "title": "Schedule",
       "q0": "What does the calendar show?",
-      "a0": "All lessons by date: group (blue) and individual (pink). Click a lesson for details and the meeting link."
+      "a0": "All lessons by date: group (teal) and individual (pink). Click a lesson for details and the meeting link."
     },
     "individual-courses": {
       "title": "Individual courses",

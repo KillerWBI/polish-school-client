@@ -61,7 +61,7 @@
     "calendar": {
       "title": "Zeitplan",
       "q0": "Was zeigt der Kalender?",
-      "a0": "Allen Unterricht nach Datum: Gruppenstunden (blau) und Einzelstunden (rosa). Klicken Sie auf eine Stunde für Details und den Link zum Treffen."
+      "a0": "Alle Stunden nach Datum: Gruppenstunden (türkis) und Einzelstunden (rosa). Klicken Sie auf eine Stunde für Details und den Link zum Treffen."
     },
     "individual-courses": {
       "title": "Einzelkurse",
@@ -121,12 +121,12 @@
     "dashboard": {
       "title": "Dashboard",
       "q0": "Was zeigt der Hauptbildschirm?",
-      "a0": "Deinen Überblick: Stunden diese Woche, abzugebende Hausaufgaben, Anwesenheit und offener Betrag. Dazu die nächsten Stunden und die letzten Noten."
+      "a0": "Ihr Überblick: Stunden diese Woche, abzugebende Hausaufgaben, Anwesenheit und offener Betrag. Dazu die nächsten Stunden und die letzten Noten."
     },
     "groups": {
       "title": "Meine Gruppen",
       "q0": "Wie nehme ich eine Gruppeneinladung an?",
-      "a0": "Auf „Meine Gruppen“ erscheint oben ein Block „Einladungen“ — auf „Annehmen“ klicken, und die Gruppe wird hinzugefügt. Eine Lehrkraft kann dich über deinen Nutzernamen einladen."
+      "a0": "Unter „Meine Gruppen“ erscheint oben ein Block „Einladungen“ — klicken Sie auf „Annehmen“, und die Gruppe wird hinzugefügt. Eine Lehrkraft kann Sie über Ihren Nutzernamen einladen."
     },
     "homework": {
       "title": "Hausaufgaben",
@@ -138,40 +138,40 @@
     "attendance": {
       "title": "Anwesenheit",
       "q0": "Wie bestätige ich, ob ich in der Stunde war?",
-      "a0": "Im Tab „Bestätigen“ klickst du zu jeder Stunde auf „Anwesend“ oder „Abwesend“. Hat die Lehrkraft falsch markiert — widersprich, und sie sieht den Widerspruch."
+      "a0": "Im Tab „Bestätigen“ klicken Sie zu jeder Stunde auf „Anwesend“ oder „Abwesend“. Hat die Lehrkraft falsch markiert, widersprechen Sie — sie sieht den Widerspruch."
     },
     "payments": {
       "title": "Finanzen",
       "q0": "Wo sehe ich meinen offenen Betrag?",
-      "a0": "Unter „Finanzen“ — der offene Betrag je Lehrkraft: berechnet, bezahlt und Saldo. Wird automatisch aus deinen Stunden berechnet."
+      "a0": "Unter „Finanzen“ — der offene Betrag je Lehrkraft: berechnet, bezahlt und Saldo. Wird automatisch aus Ihren Stunden berechnet."
     },
     "calendar": {
       "title": "Zeitplan",
       "q0": "Wo ist der Zeitplan und der Link zur Stunde?",
-      "a0": "Unter „Zeitplan“ siehst du alle deine Stunden. Klick auf eine Stunde für Details und die Schaltfläche „Zur Stunde“ (Link zum Anruf)."
+      "a0": "Unter „Zeitplan“ sehen Sie alle Ihre Stunden. Klicken Sie auf eine Stunde für Details und die Schaltfläche „Zur Stunde“ (Link zum Anruf)."
     },
     "profile": {
       "title": "Profil",
       "q0": "Wozu brauche ich einen Nutzernamen (@username)?",
-      "a0": "Über den Nutzernamen findet dich die Lehrkraft, um dich in eine Gruppe einzuladen. Setze im „Profil“ einen Nutzernamen, damit man dich einladen kann.",
+      "a0": "Über den Nutzernamen findet Sie die Lehrkraft, um Sie in eine Gruppe einzuladen. Legen Sie im „Profil“ einen Nutzernamen fest, damit man Sie einladen kann.",
       "q1": "Wie ändere ich mein Passwort?",
       "a1": "Im „Profil“ → Tab „Sicherheit“ → Passwort ändern. Passwort vergessen — auf der Anmeldeseite gibt es „Passwort vergessen?“."
     },
     "quiz": {
       "title": "KI-Tests",
       "q0": "Wie mache ich einen Test für mich selbst?",
-      "a0": "Unter „Werkzeuge → KI-Tests“ gibst du ein Thema (beliebiges Fach), die Anzahl der Fragen und den Typ an — die KI baut den Test. Praktisch zur Selbstkontrolle vor einer Arbeit.",
+      "a0": "Unter „Werkzeuge → KI-Tests“ geben Sie ein Thema (beliebiges Fach), die Anzahl der Fragen und den Typ an — die KI erstellt den Test. Praktisch zur Selbstkontrolle vor einer Arbeit.",
       "q1": "Wie mache ich ihn und speichere das Ergebnis?",
-      "a1": "Antworten wählen → „Prüfen“ (du siehst, wie viele richtig sind) → „Ergebnis speichern“. Der Versuch mit Note landet in deiner Historie.",
+      "a1": "Antworten wählen → „Prüfen“ (Sie sehen, wie viele richtig sind) → „Ergebnis speichern“. Der Versuch mit Note landet in Ihrer Historie.",
       "q2": "Wo ist meine Testhistorie?",
-      "a2": "Der Bereich „Meine Tests“ — alle gemachten, mit deinem Ergebnis. Öffne einen — du siehst deine Antworten und die richtigen."
+      "a2": "Der Bereich „Meine Tests“ — alle absolvierten Tests mit Ihrem Ergebnis. Öffnen Sie einen — Sie sehen Ihre Antworten und die richtigen."
     },
     "video-calls": {
       "title": "Videoanrufe",
       "q0": "Wie trete ich einer Stunde bei?",
       "a0": "In der Stundenkarte (Zeitplan oder Meine Gruppen → Stunde) gibt es die Schaltfläche „Zur Stunde“ — anklicken, und ein Videotreffen öffnet sich in einem neuen Tab. Ohne Registrierung.",
       "q1": "Brauche ich für den Videoanruf ein Konto?",
-      "a1": "Nein. Als lernende Person kommst du sofort hinein — einfach auf „Zur Stunde“ klicken und Kamera/Mikrofon im Browser erlauben."
+      "a1": "Nein. Als lernende Person kommen Sie sofort hinein — einfach auf „Zur Stunde“ klicken und Kamera/Mikrofon im Browser erlauben."
     },
     "pwa": {
       "title": "Als App installieren",
@@ -285,10 +285,10 @@
     "balanceDue": "offener Restbetrag",
     "callLink": "Link zum Anruf",
     "goToLesson": "Zur Stunde",
-    "howTheyFindYou": "so findet man dich",
+    "howTheyFindYou": "so findet man Sie",
     "gradeAndSave": "Ergebnis + Speichern",
     "resultSample": "Ergebnis: 4 / 5",
-    "yourScore": "dein Ergebnis",
+    "yourScore": "Ihr Ergebnis",
     "noSignupNeeded": "Ohne Registrierung"
   }
 }

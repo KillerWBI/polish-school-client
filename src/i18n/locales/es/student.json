@@ -391,7 +391,7 @@
     "inviteError": "No se ha podido enviar la invitación",
     "onPlatform": "En la plataforma",
     "fEmail": "Correo del profesor",
-    "errEmail": "Introduzca una dirección válida"
+    "errEmail": "Introduce una dirección válida"
   },
   "goals": {
     "add": "Meta",

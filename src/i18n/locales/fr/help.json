@@ -61,7 +61,7 @@
     "calendar": {
       "title": "Planning",
       "q0": "Que montre le calendrier ?",
-      "a0": "Tous les cours par date : collectifs (bleu) et particuliers (rose). Cliquez sur un cours pour voir les détails et le lien de la réunion."
+      "a0": "Tous les cours par date : collectifs (turquoise) et particuliers (rose). Cliquez sur un cours pour voir les détails et le lien de la réunion."
     },
     "individual-courses": {
       "title": "Cours particuliers",
@@ -121,64 +121,64 @@
     "dashboard": {
       "title": "Tableau de bord",
       "q0": "Que montre l'écran principal ?",
-      "a0": "Ton aperçu : cours de la semaine, devoirs à rendre, présence et solde. Ainsi que les prochains cours et les dernières notes."
+      "a0": "Votre aperçu : cours de la semaine, devoirs à rendre, présence et solde. Ainsi que les prochains cours et les dernières notes."
     },
     "groups": {
       "title": "Mes groupes",
       "q0": "Comment accepter une invitation à un groupe ?",
-      "a0": "Sur « Mes groupes », un bloc « Invitations » apparaît en haut — clique sur « Accepter » et le groupe est ajouté. Un enseignant peut t'inviter grâce à ton identifiant."
+      "a0": "Sur « Mes groupes », un bloc « Invitations » apparaît en haut — cliquez sur « Accepter » et le groupe est ajouté. Un enseignant peut vous inviter grâce à votre identifiant."
     },
     "homework": {
       "title": "Devoirs",
       "q0": "Comment rendre un devoir ?",
-      "a0": "Ouvre le devoir → « Rendre » : joins un fichier (PDF/photo) ou écris un commentaire, puis envoie — avant l'échéance.",
+      "a0": "Ouvrez le devoir → « Rendre » : joignez un fichier (PDF/photo) ou écrivez un commentaire, puis envoyez — avant l'échéance.",
       "q1": "Où vois-je la note ?",
       "a1": "Après la correction, la note (0–100) apparaît directement dans la fiche du devoir avec le statut « Noté »."
     },
     "attendance": {
       "title": "Présence",
       "q0": "Comment confirmer si j'étais au cours ?",
-      "a0": "Dans l'onglet « Confirmer », tu cliques sur « Présent » ou « Absent » pour chaque cours. Si l'enseignant s'est trompé — conteste, et il verra la contestation."
+      "a0": "Dans l'onglet « Confirmer », vous cliquez sur « Présent » ou « Absent » pour chaque cours. Si l'enseignant s'est trompé, contestez — il verra la contestation."
     },
     "payments": {
       "title": "Finances",
       "q0": "Où vois-je ce que je dois ?",
-      "a0": "Dans « Finances » — le montant dû à chaque enseignant : facturé, payé et solde. Calculé automatiquement à partir de tes cours."
+      "a0": "Dans « Finances » — le montant dû à chaque enseignant : facturé, payé et solde. Calculé automatiquement à partir de vos cours."
     },
     "calendar": {
       "title": "Planning",
       "q0": "Où sont le planning et le lien du cours ?",
-      "a0": "Dans « Planning » tu vois tous tes cours. Clique sur un cours pour les détails et le bouton « Aller au cours » (le lien de l'appel)."
+      "a0": "Dans « Planning », vous voyez tous vos cours. Cliquez sur un cours pour les détails et le bouton « Aller au cours » (le lien de l'appel)."
     },
     "profile": {
       "title": "Profil",
       "q0": "À quoi me sert l'identifiant (@username) ?",
-      "a0": "C'est par l'identifiant que l'enseignant te trouve pour t'inviter dans un groupe. Définis un identifiant dans « Profil » pour qu'on puisse t'inviter.",
+      "a0": "C'est par l'identifiant que l'enseignant vous trouve pour vous inviter dans un groupe. Définissez un identifiant dans « Profil » pour qu'on puisse vous inviter.",
       "q1": "Comment changer mon mot de passe ?",
       "a1": "Dans « Profil » → onglet « Sécurité » → changement de mot de passe. Mot de passe oublié — il y a « Mot de passe oublié ? » sur la page de connexion."
     },
     "quiz": {
       "title": "Tests IA",
       "q0": "Comment faire un test pour moi-même ?",
-      "a0": "Dans « Outils → Tests IA », indique un thème (n'importe quelle matière), le nombre de questions et le type — l'IA construit le test. Pratique pour se tester avant un contrôle.",
+      "a0": "Dans « Outils → Tests IA », indiquez un thème (n'importe quelle matière), le nombre de questions et le type — l'IA construit le test. Pratique pour se tester avant un contrôle.",
       "q1": "Comment le faire et enregistrer le résultat ?",
-      "a1": "Choisis les réponses → « Vérifier » (tu vois combien sont justes) → « Enregistrer le résultat ». La tentative et sa note rejoignent ton historique.",
+      "a1": "Choisissez les réponses → « Vérifier » (vous voyez combien sont justes) → « Enregistrer le résultat ». La tentative et sa note rejoignent votre historique.",
       "q2": "Où est mon historique de tests ?",
-      "a2": "La rubrique « Mes tests » — tous les tests faits, avec ton résultat. Ouvre-en un — tu vois tes réponses et les bonnes."
+      "a2": "La rubrique « Mes tests » — tous les tests faits, avec votre résultat. Ouvrez-en un : vous voyez vos réponses et les bonnes."
     },
     "video-calls": {
       "title": "Appels vidéo",
       "q0": "Comment rejoindre un cours ?",
-      "a0": "Dans la fiche du cours (Planning ou Mes groupes → cours) il y a un bouton « Aller au cours » — clique dessus, une réunion vidéo s'ouvre dans un nouvel onglet. Sans inscription.",
+      "a0": "Dans la fiche du cours (Planning ou Mes groupes → cours) il y a un bouton « Aller au cours » — cliquez dessus, une réunion vidéo s'ouvre dans un nouvel onglet. Sans inscription.",
       "q1": "Ai-je besoin d'un compte pour l'appel vidéo ?",
-      "a1": "Non. En tant qu'élève tu entres directement — il suffit de cliquer sur « Aller au cours » et d'autoriser la caméra et le micro dans le navigateur."
+      "a1": "Non. En tant qu'élève, vous entrez directement — il suffit de cliquer sur « Aller au cours » et d'autoriser la caméra et le micro dans le navigateur."
     },
     "pwa": {
       "title": "Installer comme application",
       "q0": "Comment installer Peravenor sur un téléphone (Android / iPhone) ?",
-      "a0": "Android : ouvre le site dans Chrome → trois points (⋮) → « Ajouter à l'écran d'accueil » → « Installer ». iPhone : ouvre dans Safari → bouton « Partager » (rectangle avec une flèche) → « Sur l'écran d'accueil ».",
+      "a0": "Android : ouvrez le site dans Chrome → trois points (⋮) → « Ajouter à l'écran d'accueil » → « Installer ». iPhone : ouvrez-le dans Safari → bouton « Partager » (rectangle avec une flèche) → « Sur l'écran d'accueil ».",
       "q1": "Comment l'installer sur un ordinateur ?",
-      "a1": "Dans Chrome/Edge, une icône « Installer » apparaît dans la barre d'adresse — clique et confirme. Après l'installation, Peravenor s'ouvre dans une fenêtre à part."
+      "a1": "Dans Chrome/Edge, une icône « Installer » apparaît dans la barre d'adresse — cliquez et confirmez. Après l'installation, Peravenor s'ouvre dans une fenêtre à part."
     }
   },
   "viz": {
@@ -285,10 +285,10 @@
     "balanceDue": "reste à payer",
     "callLink": "lien de l'appel",
     "goToLesson": "Aller au cours",
-    "howTheyFindYou": "c'est ainsi qu'on te trouve",
+    "howTheyFindYou": "c'est ainsi qu'on vous trouve",
     "gradeAndSave": "résultat + enregistrement",
     "resultSample": "Résultat : 4 / 5",
-    "yourScore": "ton score",
+    "yourScore": "votre score",
     "noSignupNeeded": "Sans inscription"
   }
 }
