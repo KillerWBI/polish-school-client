@@ -10,9 +10,13 @@ import { initSentry } from './utils/sentry.js'
 import { queryClient } from './queryClient.js'
 import i18n, { i18nReady } from './i18n'
 import { runGeoDetect } from './i18n/detectLocale.js'
+import { captureSignupSource } from './utils/signupSource.js'
 
 // Sentry грузится динамически только при наличии DSN (экономит ~50KB бандла в dev и без DSN).
 initSentry(import.meta.env.VITE_SENTRY_DSN)
+
+// Откуда пришёл посетитель (?ref=, utm_source, сайт-реферер) — уйдёт с регистрацией.
+captureSignupSource()
 
 // Гео-определение языка по IP (один раз, если пользователь не выбрал язык вручную).
 runGeoDetect(i18n)

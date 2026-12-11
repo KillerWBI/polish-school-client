@@ -704,7 +704,12 @@
     "subManual": "manuell vergeben",
     "planUnlimited": "Ohne Limits",
     "planFree": "Kostenlos",
-    "planPerMonth": "{{price}} pro Monat"
+    "planPerMonth": "{{price}} pro Monat",
+    "sourcesTitle": "Herkunft der Registrierungen",
+    "sourcesHint": "Die Kennung aus dem Link (?ref=fb-korepetycje) oder die Website, von der sie kamen. „Aktiv geworden“ — Lehrkräfte, die mindestens einen Schüler hinzugefügt haben.",
+    "sourceCol": "Quelle",
+    "sourceActive": "Aktiv geworden",
+    "sourceNone": "direkt oder unbekannt"
   },
   "indCourseDetail": {
     "notFoundTitle": "Kurs nicht gefunden",

@@ -706,7 +706,12 @@
     "subManual": "przyznany ręcznie",
     "planUnlimited": "Bez limitów",
     "planFree": "Bezpłatnie",
-    "planPerMonth": "{{price}} miesięcznie"
+    "planPerMonth": "{{price}} miesięcznie",
+    "sourcesTitle": "Skąd przyszli",
+    "sourcesHint": "Znacznik z linku (?ref=fb-korepetycje) lub strona, z której przeszli. „Zaczęli pracę” — nauczyciele, którzy dodali co najmniej jednego ucznia.",
+    "sourceCol": "Źródło",
+    "sourceActive": "Zaczęli pracę",
+    "sourceNone": "bezpośrednio lub nieznane"
   },
   "indCourseDetail": {
     "notFoundTitle": "Nie znaleziono kursu",

@@ -705,7 +705,12 @@
     "subManual": "attribué manuellement",
     "planUnlimited": "Sans limites",
     "planFree": "Gratuit",
-    "planPerMonth": "{{price}} par mois"
+    "planPerMonth": "{{price}} par mois",
+    "sourcesTitle": "Provenance des inscriptions",
+    "sourcesHint": "Le marqueur du lien (?ref=fb-korepetycje) ou le site d’où ils viennent. « Ont commencé » : enseignants ayant ajouté au moins un élève.",
+    "sourceCol": "Source",
+    "sourceActive": "Ont commencé",
+    "sourceNone": "direct ou inconnu"
   },
   "indCourseDetail": {
     "notFoundTitle": "Cours introuvable",

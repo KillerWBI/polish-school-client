@@ -705,7 +705,12 @@
     "subManual": "asignado manualmente",
     "planUnlimited": "Sin límites",
     "planFree": "Gratis",
-    "planPerMonth": "{{price}} al mes"
+    "planPerMonth": "{{price}} al mes",
+    "sourcesTitle": "De dónde llegaron",
+    "sourcesHint": "La etiqueta del enlace (?ref=fb-korepetycje) o el sitio desde el que llegaron. «Empezaron a trabajar»: profesores que añadieron al menos un alumno.",
+    "sourceCol": "Fuente",
+    "sourceActive": "Empezaron a trabajar",
+    "sourceNone": "directo o desconocido"
   },
   "indCourseDetail": {
     "notFoundTitle": "Curso no encontrado",

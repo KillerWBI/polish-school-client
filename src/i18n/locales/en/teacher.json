@@ -704,7 +704,12 @@
     "subManual": "granted manually",
     "planUnlimited": "No limits",
     "planFree": "Free",
-    "planPerMonth": "{{price}} per month"
+    "planPerMonth": "{{price}} per month",
+    "sourcesTitle": "Where sign-ups came from",
+    "sourcesHint": "The tag from the link (?ref=fb-korepetycje) or the site they came from. “Started working” — teachers who added at least one student.",
+    "sourceCol": "Source",
+    "sourceActive": "Started working",
+    "sourceNone": "direct or unknown"
   },
   "indCourseDetail": {
     "notFoundTitle": "Course not found",

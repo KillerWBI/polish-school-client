@@ -706,7 +706,12 @@
     "subManual": "видано вручну",
     "planUnlimited": "Без лімітів",
     "planFree": "Безкоштовно",
-    "planPerMonth": "{{price}} на місяць"
+    "planPerMonth": "{{price}} на місяць",
+    "sourcesTitle": "Звідки прийшли",
+    "sourcesHint": "Мітка з посилання (?ref=fb-korepetycje) або сайт, з якого перейшли. «Почали роботу» — викладачі, які додали хоча б одного учня.",
+    "sourceCol": "Джерело",
+    "sourceActive": "Почали роботу",
+    "sourceNone": "напряму або невідомо"
   },
   "indCourseDetail": {
     "notFoundTitle": "Курс не знайдено",

@@ -706,7 +706,12 @@
     "subManual": "выдан вручную",
     "planUnlimited": "Без лимитов",
     "planFree": "Бесплатно",
-    "planPerMonth": "{{price}} в месяц"
+    "planPerMonth": "{{price}} в месяц",
+    "sourcesTitle": "Откуда пришли",
+    "sourcesHint": "Метка из ссылки (?ref=fb-korepetycje) или сайт, с которого перешли. «Начали работу» — учителя, добавившие хотя бы одного ученика.",
+    "sourceCol": "Источник",
+    "sourceActive": "Начали работу",
+    "sourceNone": "напрямую или неизвестно"
   },
   "indCourseDetail": {
     "notFoundTitle": "Курс не найден",

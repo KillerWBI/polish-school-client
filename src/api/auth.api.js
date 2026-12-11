@@ -1,15 +1,16 @@
 import client from './client'
+import { getSignupSource } from '../utils/signupSource'
 
 // POST /auth/register — публичная регистрация (student).
 // invite — токен из ссылки в письме: сервер сразу зачислит в группу, куда звали.
 export const register = async ({ name, email, password, invite }) => {
-  const { data } = await client.post('/auth/register', { name, email, password, invite })
+  const { data } = await client.post('/auth/register', { name, email, password, invite, ref: getSignupSource() })
   return data.data
 }
 
 // POST /auth/register-teacher — открытая регистрация учителя (invite — если позвал ученик)
 export const registerTeacher = async ({ name, email, password, invite }) => {
-  const { data } = await client.post('/auth/register-teacher', { name, email, password, invite })
+  const { data } = await client.post('/auth/register-teacher', { name, email, password, invite, ref: getSignupSource() })
   return data.data
 }
 

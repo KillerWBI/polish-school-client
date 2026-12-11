@@ -97,6 +97,35 @@ function OverviewTab() {
         ))}
       </div>
 
+      {stats.sources?.length > 0 && (
+        <div className="rounded-2xl border border-slate-200 bg-white p-5">
+          <h3 className="font-semibold text-slate-900">{t('admin.sourcesTitle')}</h3>
+          <p className="text-xs text-slate-500 mt-1 mb-3">{t('admin.sourcesHint')}</p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="text-left text-slate-500 border-b border-slate-100">
+                  <th className="py-2 pr-4 font-medium">{t('admin.sourceCol')}</th>
+                  <th className="py-2 pr-4 font-medium text-right">{t('admin.cardTeachers')}</th>
+                  <th className="py-2 pr-4 font-medium text-right">{t('admin.sourceActive')}</th>
+                  <th className="py-2 font-medium text-right">{t('admin.cardStudents')}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stats.sources.map((r) => (
+                  <tr key={r.source ?? '-'} className="border-b border-slate-50 last:border-0">
+                    <td className="py-2 pr-4 text-slate-800">{r.source || <span className="text-slate-400">{t('admin.sourceNone')}</span>}</td>
+                    <td className="py-2 pr-4 text-right">{r.teachers}</td>
+                    <td className="py-2 pr-4 text-right">{r.teachersActive}</td>
+                    <td className="py-2 text-right">{r.students}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
       <p className="text-xs text-slate-400">{t('admin.realOnly')}</p>
 
       {stats.demoUsers > 0 && (
