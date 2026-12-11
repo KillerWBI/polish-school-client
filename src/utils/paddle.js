@@ -46,6 +46,9 @@ function loadPaddle() {
   return paddlePromise
 }
 
+// Языки интерфейса, которые есть у Paddle; украинского нет — тогда Paddle выбирает сам по браузеру
+const PADDLE_LOCALES = ['en', 'pl', 'ru', 'de', 'es', 'fr']
+
 // Открыть чекаут подписки. onSuccess вызовется при checkout.completed.
 export async function openCheckout({ priceId, email, userId, onSuccess }) {
   if (!priceId) throw unavailable('Не указан priceId тарифа (VITE_PADDLE_PRICE_*)')
@@ -55,7 +58,11 @@ export async function openCheckout({ priceId, email, userId, onSuccess }) {
     items: [{ priceId, quantity: 1 }],
     ...(usableEmail(email) ? { customer: { email } } : {}), // не пред-заполняем нереальные email
     customData: userId ? { userId: String(userId) } : undefined,
-    settings: { displayMode: 'overlay', theme: 'light' },
+    settings: {
+      displayMode: 'overlay', theme: 'light',
+      // Без locale окно открывалось на языке браузера, а не интерфейса
+      ...(PADDLE_LOCALES.includes(i18n.language?.slice(0, 2)) ? { locale: i18n.language.slice(0, 2) } : {}),
+    },
   })
 }
 
