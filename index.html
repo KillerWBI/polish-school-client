@@ -97,5 +97,8 @@
     </noscript>
 
     <script type="module" src="/src/main.jsx"></script>
+    <!-- Статистика посещений Cloudflare Web Analytics: без cookie, баннер согласия не нужен.
+         Автовставка Cloudflare на сайт через Workers не срабатывает — подключаем вручную. Токен публичный. -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "34bbb1b268f5402a9fdcdac0d543d016"}'></script>
   </body>
 </html>

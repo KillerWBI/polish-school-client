@@ -23,7 +23,7 @@
     "s3t": "Weitergabe an Dritte (Auftragsverarbeiter)",
     "s3lead": "Für den Betrieb des Dienstes setzen wir Drittanbieter ein, die Daten in unserem Auftrag verarbeiten:",
     "s3": [
-      "Hosting und Datenbank — Neon (PostgreSQL), Railway (Backend), Cloudflare (Frontend).",
+      "Hosting und Datenbank — Neon (PostgreSQL), Railway (Backend), Cloudflare (Frontend; Besuchsstatistik Web Analytics — ohne Cookies und ohne websiteübergreifendes Tracking).",
       "Dateispeicher — Cloudinary (Avatare, Titelbilder, Anhänge).",
       "E-Mail — Resend (Bestätigungs-E-Mails, Benachrichtigungen, Support-Antworten).",
       "Zahlungen — Paddle (Merchant of Record; Abwicklung von Abonnements und Steuern).",

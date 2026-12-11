@@ -23,7 +23,7 @@
     "s3t": "Transmission à des tiers (sous-traitants)",
     "s3lead": "Pour exploiter le Service, nous faisons appel à des prestataires tiers qui traitent les données pour notre compte :",
     "s3": [
-      "Hébergement et base de données — Neon (PostgreSQL), Railway (backend), Cloudflare (frontend).",
+      "Hébergement et base de données — Neon (PostgreSQL), Railway (backend), Cloudflare (frontend ; statistiques de visites Web Analytics, sans cookies ni suivi intersites).",
       "Stockage de fichiers — Cloudinary (avatars, bannières, pièces jointes).",
       "E-mail — Resend (e-mails de confirmation, notifications, réponses de l'assistance).",
       "Paiements — Paddle (merchant of record ; gestion des abonnements et des taxes).",

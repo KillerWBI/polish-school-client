@@ -23,7 +23,7 @@
     "s3t": "Comunicación a terceros (encargados del tratamiento)",
     "s3lead": "Para operar el Servicio utilizamos proveedores externos que tratan datos por cuenta nuestra:",
     "s3": [
-      "Alojamiento y base de datos — Neon (PostgreSQL), Railway (backend), Cloudflare (frontend).",
+      "Alojamiento y base de datos — Neon (PostgreSQL), Railway (backend), Cloudflare (frontend; estadísticas de visitas Web Analytics, sin cookies ni seguimiento entre sitios).",
       "Almacenamiento de archivos — Cloudinary (avatares, portadas, adjuntos).",
       "Correo electrónico — Resend (correos de confirmación, notificaciones, respuestas de soporte).",
       "Pagos — Paddle (merchant of record; gestión de suscripciones e impuestos).",
