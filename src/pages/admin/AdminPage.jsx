@@ -375,8 +375,9 @@ function UsersTab() {
       ) : users.length === 0 ? (
         <div className="h-32 flex items-center justify-center text-sm text-slate-400">{t('admin.usersNotFound')}</div>
       ) : (
-        <div className="rounded-2xl border border-slate-200 bg-white overflow-hidden">
-          <table className="w-full text-sm">
+        <div className="rounded-2xl border border-slate-200 bg-white overflow-x-auto">
+          {/* min-w: на телефоне таблица не сжимается, а листается вбок до последней колонки */}
+          <table className="w-full min-w-[760px] text-sm">
             <thead>
               <tr className="border-b border-slate-100 bg-slate-50 text-left">
                 <th className="px-4 py-3 text-xs font-medium text-slate-500">{t('admin.colUser')}</th>
@@ -500,7 +501,7 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
   }
 
   const regDate = user.createdAt
-    ? new Date(user.createdAt).toLocaleDateString(i18n.language, { day: '2-digit', month: '2-digit', year: '2-digit' })
+    ? new Date(user.createdAt).toLocaleDateString(i18n.language, { day: '2-digit', month: '2-digit', year: 'numeric' })
     : '—'
 
   return (
@@ -550,7 +551,7 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
       </td>
 
       {/* Дата */}
-      <td className="px-4 py-3 text-xs text-slate-500">{regDate}</td>
+      <td className="px-4 py-3 text-xs text-slate-500 whitespace-nowrap">{regDate}</td>
 
       {/* Действия */}
       <td className="px-4 py-3 text-right">
@@ -562,7 +563,7 @@ function UserRow({ user, onDeactivate, onActivate, onRole, onPlan }) {
         </button>
         )}
 
-        {/* Portal — рендерим в document.body, вне overflow-hidden таблицы */}
+        {/* Portal — рендерим в document.body, вне прокрутки таблицы */}
         {open && createPortal(
           <>
             {/* Прозрачный оверлей — закрывает по клику вне */}
