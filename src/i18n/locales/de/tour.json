@@ -92,7 +92,7 @@
       "manage": { "title": "Zahlung und Kündigung", "text": "Die Zahlung läuft über Paddle. Ihr Abo verwalten Sie hier: Eine Kündigung wird zum Ende des bezahlten Zeitraums wirksam." }
     },
     "notifications": {
-      "intro": { "title": "Alle Ereignisse", "text": "Abgegebene Hausaufgaben, Zahlungen, Einladungen, Anwesenheit. Gelesenes verschwindet nach einer Stunde aus der Glocke, bleibt aber hier." },
+      "intro": { "title": "Alle Ereignisse", "text": "Abgegebene Hausaufgaben, Zahlungen, Einladungen, Anwesenheit. Gesehenes verschwindet sofort aus der Glocke, bleibt aber hier." },
       "push": { "title": "Aufs Handy", "text": "Aktivieren Sie Benachrichtigungen in den „Einstellungen“ — sie kommen auch bei geschlossener App. Auf dem iPhone nur in der installierten App." }
     }
   },
@@ -174,7 +174,7 @@
       "intro": { "title": "Tarife", "text": "Alle Funktionen in jedem Tarif. Nur die Limits unterscheiden sich: Lernpfade und Ziele, Wörter im Wörterbuch, Notizen und KI-Anfragen pro Tag." }
     },
     "notifications": {
-      "intro": { "title": "Alle Ereignisse", "text": "Neue Hausaufgaben, Noten, Einladungen und Anwesenheitseinträge. Gelesenes verschwindet nach einer Stunde aus der Glocke, bleibt aber hier." },
+      "intro": { "title": "Alle Ereignisse", "text": "Neue Hausaufgaben, Noten, Einladungen und Anwesenheitseinträge. Gesehenes verschwindet sofort aus der Glocke, bleibt aber hier." },
       "push": { "title": "Aufs Handy", "text": "Aktivieren Sie Benachrichtigungen in den „Einstellungen“ — sie kommen auch bei geschlossener App. Auf dem iPhone nur in der installierten App." }
     }
   }

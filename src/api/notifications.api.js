@@ -17,7 +17,8 @@ export const markNotificationRead = async (id) => {
   return data.data
 }
 
-export const markAllNotificationsRead = async () => {
-  const { data } = await client.patch('/notifications/read-all')
+// Без ids — отметить все, с ids — только эти
+export const markNotificationsRead = async (ids) => {
+  const { data } = await client.patch('/notifications/read-all', ids ? { ids } : {})
   return data.data
 }

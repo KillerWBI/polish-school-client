@@ -92,7 +92,7 @@
       "manage": { "title": "Płatność i anulowanie", "text": "Płatność obsługuje Paddle. Subskrypcją zarządzasz tutaj: anulowanie działa z końcem opłaconego okresu." }
     },
     "notifications": {
-      "intro": { "title": "Wszystkie zdarzenia", "text": "Oddane zadania, wpłaty, zaproszenia, obecność. Przeczytane po godzinie znikają z dzwonka, ale zostają tutaj." },
+      "intro": { "title": "Wszystkie zdarzenia", "text": "Oddane zadania, wpłaty, zaproszenia, obecność. Obejrzane od razu znikają z dzwonka, ale zostają tutaj." },
       "push": { "title": "Na telefon", "text": "Włącz powiadomienia w „Ustawieniach” — będą przychodzić, nawet gdy aplikacja jest zamknięta. Na iPhonie — tylko w zainstalowanej aplikacji." }
     }
   },
@@ -174,7 +174,7 @@
       "intro": { "title": "Plany", "text": "Wszystkie funkcje w każdym planie. Różnią się tylko limity: ścieżki nauki i cele, słowa w słowniku, notatki i zapytania do AI dziennie." }
     },
     "notifications": {
-      "intro": { "title": "Wszystkie zdarzenia", "text": "Nowe zadania, oceny, zaproszenia i znaczniki obecności. Przeczytane po godzinie znikają z dzwonka, ale zostają tutaj." },
+      "intro": { "title": "Wszystkie zdarzenia", "text": "Nowe zadania, oceny, zaproszenia i znaczniki obecności. Obejrzane od razu znikają z dzwonka, ale zostają tutaj." },
       "push": { "title": "Na telefon", "text": "Włącz powiadomienia w „Ustawieniach” — będą przychodzić, nawet gdy aplikacja jest zamknięta. Na iPhonie — tylko w zainstalowanej aplikacji." }
     }
   }

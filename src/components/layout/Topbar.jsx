@@ -1,8 +1,8 @@
-import { useState, useRef, useEffect } from 'react'
+import { useState, useRef, useEffect, useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import useAuth from '../../hooks/useAuth'
-import { getNotifications, markNotificationRead, markAllNotificationsRead } from '../../api/notifications.api'
+import { getNotifications, markNotificationsRead } from '../../api/notifications.api'
 import { safeUrl } from '../../utils/safeUrl'
 import { SUPPORTED, LANG_NAMES } from '../../i18n/countryToLang'
 import Tooltip from '../ui/Tooltip'
@@ -199,34 +199,45 @@ export function NotifBell({ navigate }) {
     return () => document.removeEventListener('mousedown', h)
   }, [])
 
-  const load = () => {
-    getNotifications({ }).then((res) => {
+  const load = useCallback(() => {
+    getNotifications().then((res) => {
       setItems(res.data || [])
       setUnread(res.meta?.unreadCount ?? 0)
     }).catch(() => {})
-  }
+  }, [])
 
   // Загрузка при монтировании + опрос раз в 60с
   useEffect(() => {
     load()
     const t = setInterval(load, 60000)
     return () => clearInterval(t)
-  }, [])
+  }, [load])
 
-  const openItem = async (n) => {
+  // Закрыли колокольчик (клик по записи, мимо, по кнопке) — всё показанное считается просмотренным
+  // и уходит из списка; найти его можно в «Истории событий». Убираем при закрытии, а не при
+  // открытии: иначе записи исчезали бы под курсором. Новое, что пришло позже, не трогаем.
+  const shownRef = useRef([])
+  useEffect(() => { shownRef.current = items }, [items])
+
+  const markShown = useCallback(() => {
+    const ids = shownRef.current.map((n) => n.id)
+    if (!ids.length) return
+    setItems((list) => list.filter((n) => !ids.includes(n.id)))
+    setUnread((u) => Math.max(0, u - ids.length))
+    markNotificationsRead(ids).then(load).catch(() => {})
+  }, [load])
+
+  useEffect(() => (open ? markShown : undefined), [open, markShown])
+
+  const openItem = (n) => {
     setOpen(false)
-    if (!n.readAt) {
-      setUnread(u => Math.max(0, u - 1))
-      setItems(list => list.map(x => x.id === n.id ? { ...x, readAt: new Date().toISOString() } : x))
-      markNotificationRead(n.id).catch(() => {})
-    }
     if (n.link) navigate(n.link)
   }
 
-  const readAll = async () => {
+  const readAll = () => {
     setUnread(0)
-    setItems(list => list.map(x => ({ ...x, readAt: x.readAt || new Date().toISOString() })))
-    markAllNotificationsRead().catch(() => {})
+    setItems([])
+    markNotificationsRead().catch(() => {})
   }
 
   return (
@@ -260,20 +271,20 @@ export function NotifBell({ navigate }) {
                 const meta = notifMeta(n.type)
                 return (
                   <button key={n.id} onClick={() => openItem(n)}
-                    className={`w-full flex items-start gap-3 px-4 py-2.5 hover:bg-slate-50 cursor-pointer text-left ${!n.readAt ? 'bg-teal-50/40' : ''}`}>
+                    className="w-full flex items-start gap-3 px-4 py-2.5 hover:bg-slate-50 cursor-pointer text-left bg-teal-50/40">
                     <span className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${meta.cls}`}><meta.Icon size={16} /></span>
                     <span className="flex-1 min-w-0">
                       <span className="block text-sm font-medium text-slate-800">{n.title}</span>
                       {n.body && <span className="block text-xs text-slate-500 truncate">{n.body}</span>}
                     </span>
-                    {!n.readAt && <span className="w-2 h-2 rounded-full bg-teal-500 shrink-0 mt-1.5" />}
+                    <span className="w-2 h-2 rounded-full bg-teal-500 shrink-0 mt-1.5" />
                   </button>
                 )
               })}
             </div>
           )}
 
-          {/* Прочитанное уходит из колокольчика через час — но не пропадает совсем */}
+          {/* Просмотренное уходит из колокольчика — но не пропадает совсем */}
           <button onClick={() => { setOpen(false); navigate('/notifications') }}
             className="w-full px-4 py-2.5 border-t border-slate-100 text-[11px] text-teal-600 hover:bg-slate-50 transition-colors cursor-pointer">
             {t('topbar.allNotifications')}

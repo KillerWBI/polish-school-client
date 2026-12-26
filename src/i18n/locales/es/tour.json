@@ -92,7 +92,7 @@
       "manage": { "title": "Pago y cancelación", "text": "El pago lo gestiona Paddle. Aquí administras la suscripción: la cancelación se aplica al final del periodo pagado." }
     },
     "notifications": {
-      "intro": { "title": "Todos los eventos", "text": "Deberes entregados, pagos, invitaciones, asistencia. Lo leído desaparece de la campana al cabo de una hora, pero queda aquí." },
+      "intro": { "title": "Todos los eventos", "text": "Deberes entregados, pagos, invitaciones, asistencia. Lo que ya has visto desaparece enseguida de la campana, pero queda aquí." },
       "push": { "title": "En el móvil", "text": "Activa las notificaciones en «Ajustes»: llegan aunque la app esté cerrada. En iPhone, solo en la app instalada." }
     }
   },
@@ -174,7 +174,7 @@
       "intro": { "title": "Planes", "text": "Todas las funciones en todos los planes. Solo cambian los límites: rutas de aprendizaje y metas, palabras del vocabulario, notas y consultas a la IA al día." }
     },
     "notifications": {
-      "intro": { "title": "Todos los eventos", "text": "Nuevos deberes, notas, invitaciones y marcas de asistencia. Lo leído desaparece de la campana al cabo de una hora, pero queda aquí." },
+      "intro": { "title": "Todos los eventos", "text": "Nuevos deberes, notas, invitaciones y marcas de asistencia. Lo que ya has visto desaparece enseguida de la campana, pero queda aquí." },
       "push": { "title": "En el móvil", "text": "Activa las notificaciones en «Ajustes»: llegan aunque la app esté cerrada. En iPhone, solo en la app instalada." }
     }
   }

@@ -92,7 +92,7 @@
       "manage": { "title": "Paiement et résiliation", "text": "Le paiement passe par Paddle. Gérez votre abonnement ici : la résiliation prend effet à la fin de la période payée." }
     },
     "notifications": {
-      "intro": { "title": "Tous les événements", "text": "Devoirs rendus, paiements, invitations, présence. Ce qui est lu quitte la cloche au bout d'une heure, mais reste ici." },
+      "intro": { "title": "Tous les événements", "text": "Devoirs rendus, paiements, invitations, présence. Ce que vous avez vu quitte aussitôt la cloche, mais reste ici." },
       "push": { "title": "Sur votre téléphone", "text": "Activez les notifications dans « Paramètres » — elles arrivent même application fermée. Sur iPhone, uniquement dans l'application installée." }
     }
   },
@@ -174,7 +174,7 @@
       "intro": { "title": "Tarifs", "text": "Toutes les fonctions dans chaque formule. Seules les limites changent : parcours d'apprentissage et objectifs, mots du lexique, notes et requêtes IA par jour." }
     },
     "notifications": {
-      "intro": { "title": "Tous les événements", "text": "Nouveaux devoirs, notes, invitations et pointages de présence. Ce qui est lu quitte la cloche au bout d'une heure, mais reste ici." },
+      "intro": { "title": "Tous les événements", "text": "Nouveaux devoirs, notes, invitations et pointages de présence. Ce que vous avez vu quitte aussitôt la cloche, mais reste ici." },
       "push": { "title": "Sur votre téléphone", "text": "Activez les notifications dans « Paramètres » — elles arrivent même application fermée. Sur iPhone, uniquement dans l'application installée." }
     }
   }

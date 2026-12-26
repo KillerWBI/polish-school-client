@@ -92,7 +92,7 @@
       "manage": { "title": "Payment and cancellation", "text": "Payments are handled by Paddle. Manage your subscription here: cancelling takes effect at the end of the paid period." }
     },
     "notifications": {
-      "intro": { "title": "All events", "text": "Submitted homework, payments, invitations, attendance. Read items leave the bell after an hour but stay here." },
+      "intro": { "title": "All events", "text": "Submitted homework, payments, invitations, attendance. Items you have seen leave the bell but stay here." },
       "push": { "title": "On your phone", "text": "Turn on notifications in \"Settings\" — they arrive even when the app is closed. On iPhone, only in the installed app." }
     }
   },
@@ -174,7 +174,7 @@
       "intro": { "title": "Plans", "text": "Every feature on every plan. Only the limits differ: learning tracks and goals, vocabulary words, notes and AI requests per day." }
     },
     "notifications": {
-      "intro": { "title": "All events", "text": "New homework, grades, invitations and attendance marks. Read items leave the bell after an hour but stay here." },
+      "intro": { "title": "All events", "text": "New homework, grades, invitations and attendance marks. Items you have seen leave the bell but stay here." },
       "push": { "title": "On your phone", "text": "Turn on notifications in \"Settings\" — they arrive even when the app is closed. On iPhone, only in the installed app." }
     }
   }
