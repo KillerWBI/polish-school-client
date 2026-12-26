@@ -46,6 +46,7 @@
     "AI_ERROR": "Die KI konnte die Anfrage nicht ausführen. Bitte versuchen Sie es erneut.",
     "AI_TIMEOUT": "Die KI hat nicht rechtzeitig geantwortet. Bitte versuchen Sie es erneut.",
     "AI_UNAVAILABLE": "Die KI ist vorübergehend nicht verfügbar. Versuchen Sie es in ein paar Minuten.",
+    "NO_NEW_WORDS": "Keine neuen Wörter zu diesem Thema gefunden: Alle sind schon im Wörterbuch. Präzisieren Sie das Thema oder ändern Sie das Niveau.",
     "AI_BUSY": "Die KI ist überlastet. Versuchen Sie es in einer Minute.",
     "AI_LIMIT": "Das tägliche Limit für KI-Anfragen ist erreicht ({{limit}} pro Tag). Kommen Sie morgen wieder oder wechseln Sie zu einem höheren Tarif.",
     "VALIDATION": "Einige Felder sind falsch ausgefüllt. Bitte prüfen Sie das Formular.",

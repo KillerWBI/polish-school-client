@@ -46,6 +46,7 @@
     "AI_ERROR": "La IA no pudo completar la solicitud. Inténtalo de nuevo.",
     "AI_TIMEOUT": "La IA no respondió a tiempo. Inténtalo de nuevo.",
     "AI_UNAVAILABLE": "La IA no está disponible temporalmente. Inténtalo en unos minutos.",
+    "NO_NEW_WORDS": "No hay palabras nuevas sobre este tema: todas están ya en el diccionario. Precisa el tema o cambia el nivel.",
     "AI_BUSY": "La IA está sobrecargada. Inténtalo en un minuto.",
     "AI_LIMIT": "Has agotado el límite diario de consultas de IA ({{limit}} al día). Vuelve mañana o cambia a un plan superior.",
     "VALIDATION": "Algunos campos no son correctos. Revisa el formulario.",

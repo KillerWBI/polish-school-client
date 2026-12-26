@@ -46,6 +46,7 @@
     "AI_ERROR": "AI nie zdołało wykonać zapytania. Spróbuj ponownie.",
     "AI_TIMEOUT": "AI nie odpowiedziało na czas. Spróbuj ponownie.",
     "AI_UNAVAILABLE": "AI jest chwilowo niedostępne. Spróbuj za kilka minut.",
+    "NO_NEW_WORDS": "Brak nowych słów na ten temat: wszystkie są już w słowniku. Doprecyzuj temat lub zmień poziom.",
     "AI_BUSY": "AI jest przeciążone. Spróbuj za minutę.",
     "AI_LIMIT": "Dzienny limit zapytań AI wyczerpany ({{limit}} dziennie). Wróć jutro lub przejdź na wyższy plan.",
     "VALIDATION": "Niektóre pola są wypełnione niepoprawnie. Sprawdź formularz.",
