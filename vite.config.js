@@ -2,6 +2,7 @@ import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { cloudflare } from '@cloudflare/vite-plugin'
+import { blogPlugin, readPosts } from './blog.plugin.js'
 
 // Публичные страницы: адрес → приоритет и частота обновления в sitemap.
 // Кабинет сюда не попадает — он под авторизацией и закрыт в robots.txt.
@@ -26,9 +27,14 @@ const PRIVATE_PATHS = [
   '/study', '/vocab', '/tests', '/quiz', '/quizzes', '/help',
 ]
 
+const blogPages = () => [
+  ['/blog/', '0.7', 'weekly'],
+  ...readPosts().map((p) => [`/blog/${p.slug}/`, '0.6', 'monthly']),
+]
+
 const sitemapXml = (site) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${PUBLIC_PAGES.map(([path, priority, freq]) => `  <url>
+${[...PUBLIC_PAGES, ...blogPages()].map(([path, priority, freq]) => `  <url>
     <loc>${site}${path}</loc>
     <changefreq>${freq}</changefreq>
     <priority>${priority}</priority>
@@ -83,6 +89,7 @@ export default defineConfig(({ mode }) => {
       react(),
       tailwindcss(),
       siteUrlPlugin(siteUrl),
+      blogPlugin(siteUrl),
       ...(mode === 'test' ? [] : [cloudflare()]),
     ],
     test: {
