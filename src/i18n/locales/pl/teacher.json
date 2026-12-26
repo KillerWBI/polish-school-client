@@ -942,7 +942,7 @@
     "included": "W zestawie",
     "upgrade": "Wybierz",
     "upgradeToast": "Płatność za subskrypcję wkrótce",
-    "approxFrom": "≈ z ${{price}} · dokładna kwota przy płatności",
+    "approxFrom": "≈ z {{price}} zł · dokładna kwota przy płatności",
     "paymentAccepted": "Płatność przyjęta — plan zaktualizuje się w ciągu minuty",
     "checkoutFailed": "Nie udało się otworzyć płatności",
     "freeName": "Darmowy",

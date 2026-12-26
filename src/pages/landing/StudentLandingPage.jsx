@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Header from './sections/Header'
+import Pricing from './sections/Pricing'
 import { SectionShell, IconTile, BrowserFrame, PrimaryButton, GhostButton } from './sections/_kit'
 import { IconHomework, IconMoney, IconAttendance, IconClose, IconArrow } from '../../components/ui/icons'
 
@@ -237,6 +238,9 @@ export default function StudentLandingPage() {
             </div>
           </div>
         </SectionShell>
+
+        {/* ── Тарифы для самостоятельной учёбы ── */}
+        <Pricing role="student" onPrimary={toRegister} />
 
         {/* ── FAQ ── */}
         <section id="faq" className="bg-[#F7FAFB]">

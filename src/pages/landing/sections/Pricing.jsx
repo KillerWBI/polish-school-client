@@ -1,18 +1,15 @@
 import { useTranslation } from 'react-i18next'
 import { IconCheck } from '../../../components/ui/icons'
 import { SectionShell } from './_kit'
+import { PLAN_LIMITS, PLAN_PRICE, plansFor, popularPlan } from '../../../config/plans'
 
-// Публичные тарифы на лендинге. Цены и лимиты — синхронно с backend src/config/planLimits.js
-// (роль teacher: лендинг teacher-first) и с каталогом Paddle.
-const PLANS = [
-  { key: 'free',  price: '0',    limits: { groups: 1,   students: 3,    courses: 3,   ai: 5    } },
-  { key: 'basic', price: '1.99', limits: { groups: 8,   students: 60,   courses: 20,  ai: 60   } },
-  { key: 'pro',   price: '3.99', limits: { groups: 15,  students: 150,  courses: 40,  ai: 150  }, popular: true },
-  { key: 'max',   price: '7.99', limits: { groups: 200, students: 3000, courses: 500, ai: 1000 } },
-]
+// Публичные тарифы на лендингах: role="teacher" — «/», role="student" — страница для учеников.
+// Названия и подписи тарифов лежат под ключом max, а в коде и в Paddle он school.
+const textKey = (key) => (key === 'school' ? 'max' : key)
 
-export default function Pricing({ onPrimary }) {
-  const { t, i18n } = useTranslation('landing')
+export default function Pricing({ onPrimary, role = 'teacher' }) {
+  const { t, i18n } = useTranslation(['landing', 'teacher'])
+  const plans = plansFor(role)
   const n = (v) => v.toLocaleString(i18n.language)
 
   return (
@@ -27,37 +24,47 @@ export default function Pricing({ onPrimary }) {
         <p className="text-[13px] text-[#8FA0AE] max-w-xs">{t('pricing.note')}</p>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
-        {PLANS.map(p => {
-          const feats = [
-            [n(p.limits.groups), t('pricing.featGroups', { count: p.limits.groups })],
-            [n(p.limits.students), t('pricing.featStudents', { count: p.limits.students })],
-            [n(p.limits.courses), t('pricing.featCourses', { count: p.limits.courses })],
-            [n(p.limits.ai), t('pricing.featAi', { count: p.limits.ai })],
-          ]
+      <div className={`grid sm:grid-cols-2 ${plans.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-4 items-stretch`}>
+        {plans.map(key => {
+          const lim = PLAN_LIMITS[role][key]
+          const popular = key === popularPlan(role)
+          const upTo = (v, label) => [`${t('teacher:plans.upTo')} ${n(v)}`, label]
+          const feats = role === 'student'
+            ? [
+                upTo(lim.tracks, t('teacher:plans.limitTracks', { count: lim.tracks })),
+                upTo(lim.vocab, t('teacher:plans.limitVocab')),
+                upTo(lim.notes, t('teacher:plans.limitNotes')),
+                [n(lim.aiPerDay), t('pricing.featAi', { count: lim.aiPerDay })],
+              ]
+            : [
+                [n(lim.groups), t('pricing.featGroups', { count: lim.groups })],
+                [n(lim.students), t('pricing.featStudents', { count: lim.students })],
+                [n(lim.courses), t('pricing.featCourses', { count: lim.courses })],
+                [n(lim.aiPerDay), t('pricing.featAi', { count: lim.aiPerDay })],
+              ]
           return (
             <div
-              key={p.key}
+              key={key}
               className={`relative flex flex-col soft-card p-6 ${
-                p.popular ? 'border-teal-400 shadow-[0_1px_2px_rgba(16,24,40,0.04),0_20px_44px_-22px_rgba(43,176,174,0.5)]' : ''
+                popular ? 'border-teal-400 shadow-[0_1px_2px_rgba(16,24,40,0.04),0_20px_44px_-22px_rgba(43,176,174,0.5)]' : ''
               }`}
             >
-              {p.popular && (
+              {popular && (
                 <span className="absolute -top-3 left-6 h-6 inline-flex items-center px-3 rounded-full bg-teal-500 text-white text-[11px] font-semibold">
                   {t('pricing.popular')}
                 </span>
               )}
 
-              <div className="text-[13px] font-semibold text-[#5A6B7C] uppercase tracking-wide">{t(`pricing.${p.key}Name`)}</div>
+              <div className="text-[13px] font-semibold text-[#5A6B7C] uppercase tracking-wide">{t(`pricing.${textKey(key)}Name`)}</div>
 
               <div className="mt-3 flex items-baseline gap-1.5">
-                <span className="font-display text-[34px] font-bold text-[#0E1726] leading-none">${p.price}</span>
+                <span className="font-display text-[34px] font-bold text-[#0E1726] leading-none">{PLAN_PRICE[key]} zł</span>
                 <span className="text-[12px] text-[#8FA0AE]">
-                  {p.key === 'free' ? t('pricing.forever') : t('pricing.perMonth')}
+                  {key === 'free' ? t('pricing.forever') : t('pricing.perMonth')}
                 </span>
               </div>
 
-              <p className="mt-3 text-[14px] text-[#5A6B7C] leading-relaxed">{t(`pricing.${p.key}Tagline`)}</p>
+              <p className="mt-3 text-[14px] text-[#5A6B7C] leading-relaxed">{t(`pricing.${textKey(key)}Tagline`)}</p>
 
               <div className="mt-5 pt-5 border-t border-[#EDF1F4]">
                 <p className="text-[11px] uppercase tracking-wide text-[#8FA0AE] mb-3">{t('pricing.limitsTitle')}</p>
@@ -78,12 +85,12 @@ export default function Pricing({ onPrimary }) {
                 <button
                   onClick={onPrimary}
                   className={`w-full h-11 rounded-xl text-[14px] font-semibold transition-colors cursor-pointer ${
-                    p.popular
+                    popular
                       ? 'bg-teal-500 text-white hover:bg-teal-600'
                       : 'border-[1.5px] border-[#DDE5EA] text-[#3D4C5C] hover:border-teal-400 hover:text-teal-700'
                   }`}
                 >
-                  {p.key === 'free' ? t('pricing.ctaFree') : t('pricing.cta')}
+                  {key === 'free' ? t('pricing.ctaFree') : t('pricing.cta')}
                 </button>
               </div>
             </div>

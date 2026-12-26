@@ -940,7 +940,7 @@
     "included": "Enthalten",
     "upgrade": "Wählen",
     "upgradeToast": "Abo-Zahlung kommt bald",
-    "approxFrom": "≈ ab ${{price}} · genauer Betrag beim Bezahlen",
+    "approxFrom": "≈ ab {{price}} zł · genauer Betrag beim Bezahlen",
     "paymentAccepted": "Zahlung angenommen — der Tarif wird innerhalb einer Minute aktualisiert",
     "checkoutFailed": "Die Bezahlseite konnte nicht geöffnet werden",
     "freeName": "Kostenlos",

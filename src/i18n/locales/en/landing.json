@@ -265,7 +265,7 @@
   "student": {
     "createAccount": "Create a student account",
     "haveAccount": "I have an account",
-    "heroLabel": "For students — free",
+    "heroLabel": "For students",
     "heroTitle1": "«What was the homework?»",
     "heroTitle2": "Not your question anymore.",
     "heroSubtitle": "Schedule, homework, grades and balance, straight on your phone. Plus your own studying: your topics, AI quizzes, vocabulary and progress. Even if your teacher is not on the platform.",
@@ -322,8 +322,8 @@
     "short2d": "Personal progress, lesson materials, notes and vocabulary — in one portal.",
     "short3t": "on mobile",
     "short3d": "Works in the browser — nothing to install.",
-    "short4t": "free",
-    "short4d": "The student portal is free. You only pay for lessons — to the teacher.",
+    "short4t": "free with a teacher",
+    "short4d": "Lessons, homework and balance with your teacher are free. The subscription is for studying on your own: tracks, dictionary and AI tests.",
     "howLabel": "// how to start",
     "howTitle": "Three steps",
     "step1t": "Sign up",
@@ -337,7 +337,7 @@
     "sq1": "What does Peravenor give a student?",
     "sa1": "All your studies in one place: schedule with lesson links, homework with deadlines, grades, attendance and balance. Plus personal tools — learning progress, lesson materials, notes and vocabulary. No need to scroll chats and remember what's assigned and when the lesson is.",
     "sq2": "Is it paid for the student?",
-    "sa2": "The student portal is free. You pay the teacher for the lessons themselves, and the platform shows how much is charged and paid. You can send a payment right in the app with a confirmation — the teacher approves it.",
+    "sa2": "Everything linked to your teacher is free: schedule, homework, grades and balance. For studying on your own there is a free trial plan: 1 track, 50 words and 5 AI requests a day. After that, a subscription starts at 29 zł a month.",
     "sq3": "Do I need to install an app?",
     "sa3": "No. Everything works in the browser on your phone and computer. If you wish, the app can be added to your home screen (PWA).",
     "sq4": "How do I sign up and get to my teacher?",
@@ -379,6 +379,6 @@
     "proTagline": "For active work",
     "maxName": "Maximum",
     "maxTagline": "Practically no limits",
-    "vatNote": "Prices in US dollars. Final amount and taxes are shown at checkout."
+    "vatNote": "Prices in Polish złoty. Final amount and taxes are shown at checkout."
   }
 }

@@ -940,7 +940,7 @@
     "included": "Included",
     "upgrade": "Choose",
     "upgradeToast": "Subscription billing coming soon",
-    "approxFrom": "≈ from ${{price}} · exact amount at checkout",
+    "approxFrom": "≈ from {{price}} zł · exact amount at checkout",
     "paymentAccepted": "Payment accepted — your plan updates within a minute",
     "checkoutFailed": "Couldn't open the checkout",
     "freeName": "Free",

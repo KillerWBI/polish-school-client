@@ -941,7 +941,7 @@
     "included": "Inclus",
     "upgrade": "Choisir",
     "upgradeToast": "Le paiement de l'abonnement arrive bientôt",
-    "approxFrom": "≈ à partir de ${{price}} · montant exact au paiement",
+    "approxFrom": "≈ à partir de {{price}} zł · montant exact au paiement",
     "paymentAccepted": "Paiement accepté — votre offre sera mise à jour d'ici une minute",
     "checkoutFailed": "Impossible d'ouvrir la page de paiement",
     "freeName": "Gratuit",

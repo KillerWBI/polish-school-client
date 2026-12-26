@@ -7,7 +7,8 @@ import { openCheckout, paddleConfigured } from '../../utils/paddle'
 import { fetchMe } from '../../api/auth.api'
 import { getBillingStatus, cancelSubscription, resumeSubscription } from '../../api/billing.api'
 import useApiQuery from '../../hooks/useApiQuery'
-import { useCurrency, formatMoney } from '../../utils/money'
+import { useCurrency, formatMoney, convert } from '../../utils/money'
+import { PLAN_CURRENCY, PLAN_LIMITS, PLAN_PRICE, plansFor, popularPlan } from '../../config/plans'
 import PageContainer from '../../components/ui/PageContainer'
 import ConfirmDialog from '../../components/ui/ConfirmDialog'
 import Button from '../../components/ui/Button'
@@ -15,32 +16,16 @@ import Button from '../../components/ui/Button'
 // Внутренние ключи: free/basic/pro/school → Бесплатный/Базовый/Стандартный/Максимальный
 const RANK = { free: 0, basic: 1, pro: 2, school: 3 }
 const PRICE_BY_PLAN = {
-  basic:  import.meta.env.VITE_PADDLE_PRICE_BASIC,  // Базовый ($1.99) — реальная валюта задаётся в Paddle
-  pro:    import.meta.env.VITE_PADDLE_PRICE_PRO,    // Стандартный ($3.99)
-  school: import.meta.env.VITE_PADDLE_PRICE_SCHOOL, // Максимальный ($7.99)
-}
-
-// Лимиты — СИНХРОННО с backend src/config/planLimits.js (по ролям)
-const LIMITS = {
-  teacher: {
-    free:   { groups: 1,   students: 3,    courses: 3,   aiPerDay: 5    },
-    basic:  { groups: 8,   students: 60,   courses: 20,  aiPerDay: 60   },
-    pro:    { groups: 15,  students: 150,  courses: 40,  aiPerDay: 150  },
-    school: { groups: 200, students: 3000, courses: 500, aiPerDay: 1000 },
-  },
-  student: {
-    free:   { tracks: 1,   vocab: 50,    notes: 10,   aiPerDay: 5   },
-    basic:  { tracks: 8,   vocab: 300,   notes: 100,  aiPerDay: 40  },
-    pro:    { tracks: 20,  vocab: 1000,  notes: 500,  aiPerDay: 100 },
-    school: { tracks: 200, vocab: 10000, notes: 5000, aiPerDay: 500 },
-  },
+  basic:  import.meta.env.VITE_PADDLE_PRICE_BASIC,  // Базовый (29 zł)
+  pro:    import.meta.env.VITE_PADDLE_PRICE_PRO,    // Стандартный (49 zł)
+  school: import.meta.env.VITE_PADDLE_PRICE_SCHOOL, // Максимальный (99 zł)
 }
 
 const PLANS = [
-  { key: 'free',   price: '0',    periodKey: 'periodForever', nameKey: 'plans.freeName',     taglineKey: 'plans.freeTagline' },
-  { key: 'basic',  price: '1.99', periodKey: 'periodMonth', nameKey: 'plans.basicName',      taglineKey: 'plans.basicTagline' },
-  { key: 'pro',    price: '3.99', periodKey: 'periodMonth', highlight: true, nameKey: 'plans.standardName', taglineKey: 'plans.standardTagline' },
-  { key: 'school', price: '7.99', periodKey: 'periodMonth', nameKey: 'plans.maxName',        taglineKey: 'plans.maxTagline' },
+  { key: 'free',   periodKey: 'periodForever', nameKey: 'plans.freeName',     taglineKey: 'plans.freeTagline' },
+  { key: 'basic',  periodKey: 'periodMonth', nameKey: 'plans.basicName',      taglineKey: 'plans.basicTagline' },
+  { key: 'pro',    periodKey: 'periodMonth', nameKey: 'plans.standardName', taglineKey: 'plans.standardTagline' },
+  { key: 'school', periodKey: 'periodMonth', nameKey: 'plans.maxName',        taglineKey: 'plans.maxTagline' },
 ]
 
 export default function PlansPage() {
@@ -48,6 +33,8 @@ export default function PlansPage() {
   const { user, updateUser, isStudent } = useAuth()
   const current = user?.plan ?? 'free'
   const role = isStudent ? 'student' : 'teacher'
+  // Свой текущий тариф показываем всегда, даже если для роли он обычно скрыт
+  const shown = PLANS.filter((p) => plansFor(role).includes(p.key) || p.key === current)
   const money = useCurrency() // { cur, rates } — валюта пользователя по IP + курсы к USD
 
   const refetchMe = async () => {
@@ -90,8 +77,8 @@ export default function PlansPage() {
       <SubscriptionPanel onChanged={refetchMe} />
 
       {/* Карточки поставлены плотнее — цены рядом легче сравнить */}
-      <div className="max-w-5xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-2.5 items-stretch">
-        {PLANS.map((p) => (
+      <div className={`max-w-5xl mx-auto grid sm:grid-cols-2 ${shown.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'} gap-2.5 items-stretch`}>
+        {shown.map((p) => (
           <PlanCard key={p.key} plan={p} current={current} role={role} onUpgrade={handleUpgrade} money={money} />
         ))}
       </div>
@@ -179,21 +166,18 @@ function SubscriptionPanel({ onChanged }) {
 
 function PlanCard({ plan, current, role, onUpgrade, money }) {
   const { t, i18n } = useTranslation('teacher')
+  const highlight = plan.key === popularPlan(role)
   const isMax = plan.key === 'school'
   const isPaid = plan.key !== 'free'
   const isCurrent = plan.key === current
   const isIncluded = (RANK[plan.key] ?? 0) < (RANK[current] ?? 0) // ниже текущего — уже входит
-  const lim = LIMITS[role][plan.key]
+  const lim = PLAN_LIMITS[role][plan.key]
 
-  // Цена: у бесплатного — '0'; иначе показываем в валюте пользователя (по IP) с «≈», база — USD.
-  const usd = Number(plan.price)
-  const rate = money?.rates?.[money?.cur?.code]
-  const localised = isPaid && money?.cur?.code && money.cur.code !== 'USD' && rate
-  const priceText = plan.key === 'free'
-    ? plan.price
-    : localised
-      ? `≈ ${formatMoney(usd * rate, money.cur.code, i18n.language)}`
-      : `$${plan.price}`
+  // Цена — в злотых (так её списывает Paddle). У кого валюта по IP другая — ещё и примерно в ней.
+  const price = PLAN_PRICE[plan.key]
+  const code = money?.cur?.code
+  const local = isPaid && code !== PLAN_CURRENCY ? convert(price, PLAN_CURRENCY, code, money?.rates) : null
+  const priceText = local ? `≈ ${formatMoney(local, code, i18n.language)}` : `${price} zł`
 
   const rows = role === 'student'
     ? [
@@ -206,13 +190,14 @@ function PlanCard({ plan, current, role, onUpgrade, money }) {
         { n: lim.groups,   label: t('plans.limitGroups', { count: lim.groups }) },
         { n: lim.students, label: t('plans.limitStudents') },
         { n: lim.courses,  label: t('plans.limitCourses') },
+        { n: lim.aiPerDay, label: t('plans.aiPerDay') },
       ]
 
   return (
     <div className={`relative rounded-2xl border bg-white p-5 flex flex-col ${
-      plan.highlight ? 'border-teal-500 shadow-sm ring-1 ring-teal-500/10' : 'border-slate-200'
+      highlight ? 'border-teal-500 shadow-sm ring-1 ring-teal-500/10' : 'border-slate-200'
     }`}>
-      {plan.highlight && (
+      {highlight && (
         <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 text-[11px] font-medium bg-teal-500 text-white px-2.5 py-0.5 rounded-full">
           <Sparkles className="w-3 h-3" /> {t('plans.popular')}
         </span>
@@ -224,7 +209,7 @@ function PlanCard({ plan, current, role, onUpgrade, money }) {
           <span className="text-xl font-semibold text-slate-900">{priceText}</span>
           <span className="text-xs text-slate-400">{t(`plans.${plan.periodKey}`)}</span>
         </div>
-        {localised && <div className="text-[11px] text-slate-400 mt-0.5">{t('plans.approxFrom', { price: plan.price })}</div>}
+        {local && <div className="text-[11px] text-slate-400 mt-0.5">{t('plans.approxFrom', { price })}</div>}
         <p className="text-xs text-slate-500 mt-1.5">{t(plan.taglineKey)}</p>
       </div>
 
@@ -254,7 +239,7 @@ function PlanCard({ plan, current, role, onUpgrade, money }) {
       ) : isPaid ? (
         <button onClick={() => onUpgrade(plan.key)}
           className={`h-10 rounded-xl text-sm font-medium transition-colors cursor-pointer ${
-            plan.highlight ? 'bg-teal-500 text-white hover:bg-teal-600' : 'border border-slate-200 text-slate-700 hover:bg-slate-50'
+            highlight ? 'bg-teal-500 text-white hover:bg-teal-600' : 'border border-slate-200 text-slate-700 hover:bg-slate-50'
           }`}>
           {t('plans.upgrade')}
         </button>

@@ -265,7 +265,7 @@
   "student": {
     "createAccount": "Lernenden-Konto erstellen",
     "haveAccount": "Ich habe ein Konto",
-    "heroLabel": "Für Lernende — kostenlos",
+    "heroLabel": "Für Lernende",
     "heroTitle1": "«Was war die Hausaufgabe?»",
     "heroTitle2": "Nicht mehr Ihre Frage.",
     "heroSubtitle": "Stundenplan, Aufgaben, Noten und Saldo, direkt auf dem Handy. Dazu das eigene Lernen: eigene Themen, KI-Tests, Vokabeln und Fortschritt. Auch wenn Ihre Lehrkraft nicht auf der Plattform ist.",
@@ -322,8 +322,8 @@
     "short2d": "Eigener Fortschritt, Unterrichtsmaterialien, Notizen und Vokabeln — in einem Bereich.",
     "short3t": "mobil",
     "short3d": "Läuft im Browser — nichts zu installieren.",
-    "short4t": "kostenlos",
-    "short4d": "Der Bereich für Lernende ist kostenlos. Sie zahlen nur für die Stunden — an die Lehrkraft.",
+    "short4t": "mit Lehrkraft kostenlos",
+    "short4d": "Stunden, Aufgaben und Saldo bei der Lehrkraft sind kostenlos. Das Abo ist für selbstständiges Lernen: Lernpfade, Wörterbuch und KI-Tests.",
     "howLabel": "// so starten Sie",
     "howTitle": "Drei Schritte",
     "step1t": "Anmelden",
@@ -337,7 +337,7 @@
     "sq1": "Was bringt Peravenor Lernenden?",
     "sa1": "Ihr ganzes Lernen an einem Ort: Zeitplan mit Links zum Unterricht, Hausaufgaben mit Fristen, Noten, Anwesenheit und Saldo. Dazu eigene Werkzeuge — Lernfortschritt, Unterrichtsmaterialien, Notizen und Vokabeln. Kein Scrollen durch Chats und kein Merken, was wann aufgegeben wurde.",
     "sq2": "Ist es für Lernende kostenpflichtig?",
-    "sa2": "Der Bereich für Lernende ist kostenlos. Sie zahlen die Lehrkraft für die Stunden selbst, und die Plattform zeigt, wie viel berechnet und bezahlt wurde. Sie können eine Zahlung mit Beleg direkt in der App senden — die Lehrkraft bestätigt sie.",
+    "sa2": "Alles rund um Ihre Lehrkraft ist kostenlos: Stundenplan, Aufgaben, Noten und Saldo. Zum selbstständigen Lernen gibt es einen kostenlosen Probetarif: 1 Lernpfad, 50 Wörter und 5 KI-Anfragen am Tag. Danach kostet das Abo ab 29 zł im Monat.",
     "sq3": "Muss ich eine App installieren?",
     "sa3": "Nein. Alles läuft im Browser auf Handy und Computer. Auf Wunsch lässt sich die App zum Startbildschirm hinzufügen (PWA).",
     "sq4": "Wie melde ich mich an und komme zu meiner Lehrkraft?",
@@ -379,6 +379,6 @@
     "proTagline": "Für aktives Arbeiten",
     "maxName": "Maximum",
     "maxTagline": "Praktisch ohne Grenzen",
-    "vatNote": "Preise in US-Dollar. Endbetrag und Steuern werden beim Bezahlen angezeigt."
+    "vatNote": "Preise in polnischen Złoty. Endbetrag und Steuern werden beim Bezahlen angezeigt."
   }
 }
