@@ -16,7 +16,7 @@ const PUBLIC_PAGES = [
 
 // Языки, для которых на публичных страницах отдаём hreflang.
 // Без них Google считает языковые версии разными страницами с дублем контента.
-const LANGS = ['ru', 'en', 'pl', 'uk']
+const LANGS = ['pl', 'uk', 'ru', 'en', 'de', 'es', 'fr']
 
 // Разделы кабинета, закрытые от индексации
 const PRIVATE_PATHS = [

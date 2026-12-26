@@ -128,6 +128,15 @@ export default function AuthPage({ mode = 'login', role = 'teacher' }) {
               </button>
             </form>
 
+            {/* Условия и политика — до создания аккаунта, на виду (RODO, закон об электронных услугах) */}
+            {isRegister && (
+              <p className="mt-3 text-xs leading-relaxed text-[#64748B]">
+                {t('authPage.legalPre')} <Link to="/terms" className="underline hover:text-brand-600">{t('authPage.legalTerms')}</Link>{' '}
+                {t('authPage.legalAnd')} <Link to="/privacy" className="underline hover:text-brand-600">{t('authPage.legalPrivacy')}</Link>.
+                {!isTeacher && <> {t('authPage.legalMinor')}</>}
+              </p>
+            )}
+
             {isRegister ? (
               <div className="mt-6 text-sm text-center text-[#64748B]">
                 <p>{t('authPage.haveAccount')} <Link to="/login" className="text-brand-600 hover:text-brand-700 font-medium">{t('authPage.login')}</Link></p>

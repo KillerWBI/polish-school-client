@@ -4,7 +4,7 @@
   "footerPrivacy": "Prywatność",
   "footerTerms": "Regulamin",
   "footerSupport": "Pomoc",
-  "updated": "19 lipca 2026 r.",
+  "updated": "26 grudnia 2026 r.",
   "privacy": {
     "title": "Polityka prywatności",
     "intro": "Niniejsza Polityka opisuje, w jaki sposób Artem Proskurovskyi (osoba fizyczna, Poznań, Polska) („Operator”, „my”) zbiera, wykorzystuje i chroni dane osobowe użytkowników serwisu Peravenor dostępnego pod adresem peravenor.com („Serwis”). Korzystając z Serwisu, akceptujesz niniejszą Politykę.",
@@ -28,7 +28,8 @@
       "Poczta e-mail — Resend (e-maile potwierdzające, powiadomienia, odpowiedzi pomocy).",
       "Płatności — Paddle (merchant of record; obsługa subskrypcji i podatków).",
       "Monitorowanie błędów — Sentry.",
-      "Funkcje AI — zewnętrzny dostawca modelu (np. Groq): do generowania testów, słów i planów przekazywane są treści zadań i tematów (bez zbędnych danych osobowych)."
+      "Funkcje AI — zewnętrzny dostawca modelu (np. Groq, OpenRouter): do generowania testów, słów i planów przekazywane są treści zadań i tematów (bez zbędnych danych osobowych).",
+      "Język i kursy walut — ipwho.is (na podstawie adresu IP ustalany jest kraj, aby dobrać język interfejsu) oraz open.er-api.com (kursy walut)."
     ],
     "s3end": "Nie sprzedajemy danych osobowych.",
     "s4t": "Międzynarodowy transfer danych",
@@ -65,7 +66,7 @@
     ],
     "s4t": "Zwrot środków",
     "s4": [
-      "Po dokonaniu płatności środki nie podlegają zwrotowi. Po anulowaniu subskrypcji dostęp do planu płatnego pozostaje do końca już opłaconego okresu, po czym automatyczne odnowienie nie następuje.",
+      "W ciągu 14 dni od pierwszej płatności na prośbę zwracamy pełną kwotę, bez podawania przyczyny (szczegóły w „Polityce zwrotów”). Po tym terminie opłacony okres nie podlega zwrotowi: po anulowaniu subskrypcji dostęp pozostaje do jego końca, po czym automatyczne odnowienie nie następuje.",
       "Zasada ta nie ogranicza praw konsumentów wynikających z bezwzględnie obowiązującego prawa ani obowiązujących zasad dostawcy płatności Paddle. Pytania dotyczące płatności — przez formularz pomocy."
     ],
     "s5t": "Treści użytkownika",

@@ -4,7 +4,7 @@
   "footerPrivacy": "Privacy",
   "footerTerms": "Terms of Use",
   "footerSupport": "Support",
-  "updated": "July 19, 2026",
+  "updated": "December 26, 2026",
   "privacy": {
     "title": "Privacy Policy",
     "intro": "This Policy describes how Artem Proskurovskyi (an individual, Poznań, Poland) (the \"Operator\", \"we\") collects, uses and protects the personal data of users of the Peravenor service available at peravenor.com (the \"Service\"). By using the Service, you agree to this Policy.",
@@ -28,7 +28,8 @@
       "Email — Resend (confirmation emails, notifications, support replies).",
       "Payments — Paddle (merchant of record; handling subscriptions and taxes).",
       "Error monitoring — Sentry.",
-      "AI features — a third-party model provider (e.g. Groq): task and topic wording is sent for generating quizzes, words and roadmaps (without unnecessary personal data)."
+      "AI features — a third-party model provider (e.g. Groq, OpenRouter): task and topic wording is sent for generating quizzes, words and roadmaps (without unnecessary personal data).",
+      "Language and exchange rates — ipwho.is (the country is determined from the IP address to choose the interface language) and open.er-api.com (exchange rates)."
     ],
     "s3end": "We do not sell personal data.",
     "s4t": "International data transfers",
@@ -65,7 +66,7 @@
     ],
     "s4t": "Refunds",
     "s4": [
-      "After a payment is made, funds are non-refundable. If you cancel the subscription, access to the paid plan remains until the end of the already-paid period, after which automatic renewal does not occur.",
+      "Within 14 days of your first payment we refund the full amount on request, no reason needed (see the Refund Policy). After that, the paid period is not refunded: if you cancel, access remains until it ends and the subscription does not renew.",
       "This rule does not limit consumer rights provided by mandatory law, nor the applicable rules of the payment provider Paddle. Payment questions — via the support form."
     ],
     "s5t": "User content",

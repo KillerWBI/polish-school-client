@@ -4,7 +4,7 @@
   "footerPrivacy": "Datenschutz",
   "footerTerms": "Nutzungsbedingungen",
   "footerSupport": "Support",
-  "updated": "19. Juli 2026",
+  "updated": "26. Dezember 2026",
   "privacy": {
     "title": "Datenschutzerklärung",
     "intro": "Diese Erklärung beschreibt, wie Artem Proskurovskyi (Privatperson, Poznań, Polen) (der „Betreiber“, „wir“) personenbezogene Daten der Nutzerinnen und Nutzer des Dienstes Peravenor unter peravenor.com (der „Dienst“) erhebt, verwendet und schützt. Mit der Nutzung des Dienstes stimmen Sie dieser Erklärung zu.",
@@ -28,7 +28,8 @@
       "E-Mail — Resend (Bestätigungs-E-Mails, Benachrichtigungen, Support-Antworten).",
       "Zahlungen — Paddle (Merchant of Record; Abwicklung von Abonnements und Steuern).",
       "Fehlerüberwachung — Sentry.",
-      "KI-Funktionen — ein externer Modellanbieter (z. B. Groq): Formulierungen von Aufgaben und Themen werden zur Erzeugung von Tests, Wörtern und Fahrplänen übermittelt (ohne unnötige personenbezogene Daten)."
+      "KI-Funktionen — ein externer Modellanbieter (z. B. Groq, OpenRouter): Formulierungen von Aufgaben und Themen werden zur Erzeugung von Tests, Wörtern und Fahrplänen übermittelt (ohne unnötige personenbezogene Daten).",
+      "Sprache und Wechselkurse — ipwho.is (anhand der IP-Adresse wird das Land bestimmt, um die Sprache der Oberfläche zu wählen) und open.er-api.com (Wechselkurse)."
     ],
     "s3end": "Wir verkaufen keine personenbezogenen Daten.",
     "s4t": "Internationale Datenübermittlung",
@@ -65,7 +66,7 @@
     ],
     "s4t": "Rückerstattungen",
     "s4": [
-      "Nach erfolgter Zahlung sind die Beträge nicht erstattungsfähig. Bei Kündigung des Abonnements bleibt der Zugang zum kostenpflichtigen Tarif bis zum Ende des bereits bezahlten Zeitraums bestehen; danach erfolgt keine automatische Verlängerung.",
+      "Innerhalb von 14 Tagen nach der ersten Zahlung erstatten wir auf Anfrage den vollen Betrag, ohne Angabe von Gründen (siehe Erstattungsrichtlinie). Danach wird der bezahlte Zeitraum nicht erstattet: Bei Kündigung bleibt der Zugang bis zu dessen Ende bestehen; danach erfolgt keine automatische Verlängerung.",
       "Diese Regel schränkt weder gesetzlich zwingende Verbraucherrechte noch die geltenden Regeln des Zahlungsanbieters Paddle ein. Fragen zur Zahlung — über das Support-Formular."
     ],
     "s5t": "Nutzerinhalte",

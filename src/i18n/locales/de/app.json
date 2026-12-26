@@ -170,7 +170,12 @@
     "roleStudent": "Ich lerne",
     "roleTeacherHint": "Ich unterrichte: Lernende, Gruppen, Hausaufgaben, Zahlungen",
     "roleStudentHint": "Ich lerne allein oder mit meiner Lehrkraft",
-    "loginHint": "Ein Login für Lehrkräfte und Lernende — der passende Bereich öffnet sich automatisch."
+    "loginHint": "Ein Login für Lehrkräfte und Lernende — der passende Bereich öffnet sich automatisch.",
+    "legalPre": "Mit der Registrierung akzeptieren Sie die",
+    "legalTerms": "Nutzungsbedingungen",
+    "legalAnd": "und die",
+    "legalPrivacy": "Datenschutzerklärung",
+    "legalMinor": "Wenn du unter 16 bist, registriere dich zusammen mit einem Elternteil oder Vormund."
   },
   "calendar": {
     "title": "Zeitplan",

@@ -170,7 +170,12 @@
     "roleStudent": "Soy estudiante",
     "roleTeacherHint": "Doy clases: estudiantes, grupos, deberes y pagos",
     "roleStudentHint": "Estudio por mi cuenta o con mi docente",
-    "loginHint": "Un solo acceso para docentes y estudiantes: se abre el panel correcto automáticamente."
+    "loginHint": "Un solo acceso para docentes y estudiantes: se abre el panel correcto automáticamente.",
+    "legalPre": "Al crear una cuenta acepta las",
+    "legalTerms": "condiciones de uso",
+    "legalAnd": "y la",
+    "legalPrivacy": "política de privacidad",
+    "legalMinor": "Si tienes menos de 16 años, regístrate junto con tu madre, padre o tutor."
   },
   "calendar": {
     "title": "Horario",
