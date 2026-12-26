@@ -5,7 +5,7 @@ import { SectionShell } from './_kit'
 // Публичные тарифы на лендинге. Цены и лимиты — синхронно с backend src/config/planLimits.js
 // (роль teacher: лендинг teacher-first) и с каталогом Paddle.
 const PLANS = [
-  { key: 'free',  price: '0',    limits: { groups: 3,   students: 25,   courses: 8,   ai: 30   } },
+  { key: 'free',  price: '0',    limits: { groups: 1,   students: 3,    courses: 3,   ai: 5    } },
   { key: 'basic', price: '1.99', limits: { groups: 8,   students: 60,   courses: 20,  ai: 60   } },
   { key: 'pro',   price: '3.99', limits: { groups: 15,  students: 150,  courses: 40,  ai: 150  }, popular: true },
   { key: 'max',   price: '7.99', limits: { groups: 200, students: 3000, courses: 500, ai: 1000 } },

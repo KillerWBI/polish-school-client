@@ -4,9 +4,11 @@
     "action": "Tarife",
     "resource": {
       "groups": "Gruppen",
+      "groups_one": "Gruppe",
       "students": "Lernende",
       "courses": "Einzelkurse",
       "tracks": "Lernpfade",
+      "tracks_one": "Lernpfad",
       "vocab": "Wörter im Wörterbuch",
       "notes": "Notizen"
     }

@@ -4,9 +4,11 @@
     "action": "Plans",
     "resource": {
       "groups": "groups",
+      "groups_one": "group",
       "students": "students",
       "courses": "individual courses",
       "tracks": "study tracks",
+      "tracks_one": "study track",
       "vocab": "words in the dictionary",
       "notes": "notes"
     }

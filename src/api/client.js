@@ -110,7 +110,7 @@ client.interceptors.response.use(
       toast.error(
         i18n.t('app:planLimit.message', {
           max,
-          resource: i18n.t(`app:planLimit.resource.${resource}`, resource),
+          resource: i18n.t(`app:planLimit.resource.${resource}`, { count: max, defaultValue: resource }),
         }),
         {
           duration: 8000,

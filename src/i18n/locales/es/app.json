@@ -4,9 +4,11 @@
     "action": "Planes",
     "resource": {
       "groups": "grupos",
+      "groups_one": "grupo",
       "students": "estudiantes",
       "courses": "cursos individuales",
       "tracks": "rutas de aprendizaje",
+      "tracks_one": "ruta de aprendizaje",
       "vocab": "palabras en el vocabulario",
       "notes": "notas"
     }

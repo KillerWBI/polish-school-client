@@ -23,13 +23,13 @@ const PRICE_BY_PLAN = {
 // Лимиты — СИНХРОННО с backend src/config/planLimits.js (по ролям)
 const LIMITS = {
   teacher: {
-    free:   { groups: 3,   students: 25,   courses: 8,   aiPerDay: 30   },
+    free:   { groups: 1,   students: 3,    courses: 3,   aiPerDay: 5    },
     basic:  { groups: 8,   students: 60,   courses: 20,  aiPerDay: 60   },
     pro:    { groups: 15,  students: 150,  courses: 40,  aiPerDay: 150  },
     school: { groups: 200, students: 3000, courses: 500, aiPerDay: 1000 },
   },
   student: {
-    free:   { tracks: 3,   vocab: 100,   notes: 30,   aiPerDay: 20  },
+    free:   { tracks: 1,   vocab: 50,    notes: 10,   aiPerDay: 5   },
     basic:  { tracks: 8,   vocab: 300,   notes: 100,  aiPerDay: 40  },
     pro:    { tracks: 20,  vocab: 1000,  notes: 500,  aiPerDay: 100 },
     school: { tracks: 200, vocab: 10000, notes: 5000, aiPerDay: 500 },
@@ -198,12 +198,12 @@ function PlanCard({ plan, current, role, onUpgrade, money }) {
   const rows = role === 'student'
     ? [
         { n: lim.aiPerDay, label: t('plans.aiPerDay') },
-        { n: lim.tracks,   label: t('plans.limitTracks') },
+        { n: lim.tracks,   label: t('plans.limitTracks', { count: lim.tracks }) },
         { n: lim.vocab,    label: t('plans.limitVocab') },
         { n: lim.notes,    label: t('plans.limitNotes') },
       ]
     : [
-        { n: lim.groups,   label: t('plans.limitGroups') },
+        { n: lim.groups,   label: t('plans.limitGroups', { count: lim.groups }) },
         { n: lim.students, label: t('plans.limitStudents') },
         { n: lim.courses,  label: t('plans.limitCourses') },
       ]
