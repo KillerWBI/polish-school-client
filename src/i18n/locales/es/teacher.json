@@ -931,6 +931,10 @@
     "submittedOf": "Entregados: {{done}} de {{total}}"
   },
   "plans": {
+    "changeTitle": "¿Cambiar de plan?",
+    "changeText": "El nuevo plan es «{{plan}}», {{price}} zł al mes. Paddle cobrará ahora la diferencia por el resto del mes en la misma tarjeta. No se crea una segunda suscripción.",
+    "changeCta": "Cambiar de plan",
+    "changeDone": "Plan cambiado",
     "title": "Planes",
     "subtitle": "Todas las funciones en todos los planes. Lo único que cambia son los límites.",
     "footNote": "El cobro de la suscripción se hace a través de Paddle. El plan gratuito es para siempre.",

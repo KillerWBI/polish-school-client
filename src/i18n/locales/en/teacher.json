@@ -930,6 +930,10 @@
     "submittedOf": "Submitted: {{done}} of {{total}}"
   },
   "plans": {
+    "changeTitle": "Change plan?",
+    "changeText": "The new plan is {{plan}}, {{price}} zł a month. Paddle will charge the difference for the rest of the month to the same card now. No second subscription is created.",
+    "changeCta": "Change plan",
+    "changeDone": "Plan changed",
     "title": "Plans",
     "subtitle": "All features on every plan. The only difference is the limits.",
     "footNote": "Subscription billing via Paddle. The Free plan is forever.",

@@ -930,6 +930,10 @@
     "submittedOf": "Abgegeben: {{done}} von {{total}}"
   },
   "plans": {
+    "changeTitle": "Tarif wechseln?",
+    "changeText": "Der neue Tarif ist „{{plan}}“ für {{price}} zł im Monat. Paddle bucht die Differenz für den Rest des Monats jetzt von derselben Karte ab. Es entsteht kein zweites Abo.",
+    "changeCta": "Tarif wechseln",
+    "changeDone": "Tarif gewechselt",
     "title": "Tarife",
     "subtitle": "Alle Funktionen in jedem Tarif. Es unterscheiden sich nur die Limits.",
     "footNote": "Abrechnung des Abonnements über Paddle. Der kostenlose Tarif gilt für immer.",

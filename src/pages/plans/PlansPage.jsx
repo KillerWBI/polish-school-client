@@ -5,7 +5,7 @@ import { Check, Sparkles } from 'lucide-react'
 import useAuth from '../../hooks/useAuth'
 import { openCheckout, paddleConfigured } from '../../utils/paddle'
 import { fetchMe } from '../../api/auth.api'
-import { getBillingStatus, cancelSubscription, resumeSubscription } from '../../api/billing.api'
+import { getBillingStatus, cancelSubscription, resumeSubscription, changePlan } from '../../api/billing.api'
 import useApiQuery from '../../hooks/useApiQuery'
 import { useCurrency, formatMoney, convert } from '../../utils/money'
 import { PLAN_CURRENCY, PLAN_LIMITS, PLAN_PRICE, plansFor, popularPlan } from '../../config/plans'
@@ -20,6 +20,9 @@ const PRICE_BY_PLAN = {
   pro:    import.meta.env.VITE_PADDLE_PRICE_PRO,    // Стандартный (49 zł)
   school: import.meta.env.VITE_PADDLE_PRICE_SCHOOL, // Максимальный (99 zł)
 }
+
+// Подписка, которая сейчас списывает деньги: в ней тариф меняем, а не покупаем заново
+const LIVE_STATUSES = ['active', 'trialing', 'past_due']
 
 const PLANS = [
   { key: 'free',   periodKey: 'periodForever', nameKey: 'plans.freeName',     taglineKey: 'plans.freeTagline' },
@@ -37,11 +40,21 @@ export default function PlansPage() {
   const shown = PLANS.filter((p) => plansFor(role).includes(p.key) || p.key === current)
   const money = useCurrency() // { cur, rates } — валюта пользователя по IP + курсы к USD
 
+  const { data: billing, reload: reloadBilling } = useApiQuery(['billing-status'], getBillingStatus)
+  const [changingTo, setChangingTo] = useState(null) // тариф, на который переходит уже платящий
+  const [changing, setChanging] = useState(false)
+
   const refetchMe = async () => {
     try { const me = await fetchMe(); if (me) updateUser?.(me) } catch { /* тихо */ }
   }
 
   const handleUpgrade = async (planKey) => {
+    // Второй checkout создал бы вторую подписку, и списывались бы обе
+    try {
+      const sub = billing ?? await getBillingStatus()
+      if (sub?.hasSubscription && LIVE_STATUSES.includes(sub.subscriptionStatus)) { setChangingTo(planKey); return }
+    } catch { toast.error(t('plans.manageFailed')); return }
+
     const priceId = PRICE_BY_PLAN[planKey]
     if (!paddleConfigured() || !priceId) { toast(t('plans.upgradeToast')); return }
     try {
@@ -56,6 +69,21 @@ export default function PlansPage() {
       toast.error(e.message || t('plans.checkoutFailed'))
     }
   }
+
+  const confirmChange = async () => {
+    setChanging(true)
+    try {
+      await changePlan(changingTo)
+      toast.success(t('plans.changeDone'))
+      await Promise.all([refetchMe(), reloadBilling()])
+    } catch (e) {
+      toast.error(e.response?.data?.error || t('plans.manageFailed'))
+    } finally {
+      setChanging(false)
+      setChangingTo(null)
+    }
+  }
+  const target = PLANS.find((p) => p.key === changingTo)
 
   return (
     <PageContainer>
@@ -84,6 +112,16 @@ export default function PlansPage() {
       </div>
 
       <p className="text-center text-xs text-slate-400 mt-6">{t('plans.footNote')}</p>
+
+      <ConfirmDialog
+        open={Boolean(target)}
+        onClose={() => setChangingTo(null)}
+        onConfirm={confirmChange}
+        title={t('plans.changeTitle')}
+        message={target ? t('plans.changeText', { plan: t(target.nameKey), price: PLAN_PRICE[target.key] }) : ''}
+        confirmLabel={t('plans.changeCta')}
+        busy={changing}
+      />
     </PageContainer>
   )
 }

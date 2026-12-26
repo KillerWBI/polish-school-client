@@ -931,6 +931,10 @@
     "submittedOf": "Rendus : {{done}} sur {{total}}"
   },
   "plans": {
+    "changeTitle": "Changer de formule ?",
+    "changeText": "La nouvelle formule est « {{plan}} », {{price}} zł par mois. Paddle prélèvera maintenant la différence pour le reste du mois sur la même carte. Aucun second abonnement n'est créé.",
+    "changeCta": "Changer de formule",
+    "changeDone": "Formule modifiée",
     "title": "Tarifs",
     "subtitle": "Toutes les fonctions dans chaque offre. Seules les limites changent.",
     "footNote": "Le paiement de l'abonnement passe par Paddle. L'offre gratuite est sans limite de durée.",

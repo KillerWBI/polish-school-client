@@ -932,6 +932,10 @@
     "submittedOf": "Oddano: {{done}} z {{total}}"
   },
   "plans": {
+    "changeTitle": "Zmienić plan?",
+    "changeText": "Nowy plan to „{{plan}}”, {{price}} zł miesięcznie. Różnicę za resztę miesiąca Paddle pobierze teraz z tej samej karty. Druga subskrypcja nie powstanie.",
+    "changeCta": "Zmień plan",
+    "changeDone": "Plan zmieniony",
     "title": "Plany",
     "subtitle": "Wszystkie funkcje w każdym planie. Różnią się tylko limitami.",
     "footNote": "Płatność za subskrypcję przez Paddle. Plan Darmowy — na zawsze.",
