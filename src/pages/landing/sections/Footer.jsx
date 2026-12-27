@@ -25,6 +25,8 @@ export default function Footer({ onPrimary }) {
             <button onClick={() => scrollTo('how')}      className={link}>{t('footer.how')}</button>
             <button onClick={() => scrollTo('pricing')}  className={link}>{t('footer.pricing')}</button>
             <button onClick={() => scrollTo('faq')}      className={link}>{t('footer.faq')}</button>
+            {/* Блог — обычные страницы вне SPA, поэтому <a>, а не <Link> */}
+            <a href="/blog/"                             className={link}>Blog</a>
             <Link to="/support"                          className={link}>{t('footer.support')}</Link>
             <button onClick={onPrimary}                  className={`${link} font-semibold text-teal-600`}>{t('footer.start')}</button>
           </nav>
