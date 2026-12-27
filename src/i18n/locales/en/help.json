@@ -103,7 +103,7 @@
     "plans": {
       "title": "Plans",
       "q0": "What are the plans and how do they differ?",
-      "a0": "Free — free, basic features (a limited number of groups and students). Pro — no limits and priority support. School — several teachers under one brand (in development).",
+      "a0": "Every plan includes all features. Only the limits differ: the number of groups, students, individual courses and AI requests per day. The free plan has no time limit.",
       "q1": "Where do I see my plan and how to upgrade?",
       "a1": "Your plan sits in a clearly visible block at the bottom of the left menu: it shows the current plan and a \"Get more capacity\" button. Click it to open the \"Plans\" page with descriptions and a comparison."
     },

@@ -15,7 +15,7 @@
     "subtitle": "Uczniowie, materiały, pieniądze i przygotowania z AI na jednym ekranie. Wieczór idzie na zajęcia, a nie na tabelki.",
     "b1": "Nie zgadujesz, kto ile jest winien — kwota liczy się sama.",
     "b2": "Nie szukasz materiałów po czatach — leżą przy lekcji.",
-    "b3": "Nie sklejasz zestawień — faktura drukuje się jednym kliknięciem.",
+    "b3": "Nie sklejasz zestawień — rachunek drukuje się jednym kliknięciem.",
     "b4": "Nie układasz testów ręcznie — pisze je AI.",
     "startFree": "Zacznij za darmo",
     "ctaStudent": "Jestem uczniem",
@@ -138,7 +138,7 @@
     "c2t": "Materiały i dane",
     "c2d": "Lekcje, pliki, linki, testy i notatki są przypisane do zajęć i grupy. Nic nie ginie w korespondencji, a historia zostaje u Ciebie, nawet gdy uczeń odejdzie.",
     "c3t": "Księgowość",
-    "c3d": "Saldo nalicza się samo z obecności, wpłaty przechodzą weryfikację, faktury drukujesz jednym kliknięciem. Zawsze wiesz, kto ile jest winien, bez żadnej tabelki.",
+    "c3d": "Saldo nalicza się samo z obecności, wpłaty przechodzą weryfikację, rachunki drukujesz jednym kliknięciem. Zawsze wiesz, kto ile jest winien, bez żadnej tabelki.",
     "c4t": "Narzędzia AI",
     "c4d": "Generowanie testów po temacie i poziomie, sprawdzanie odpowiedzi otwartych, fiszki i zadania celowane w słabe podtematy konkretnego ucznia. Przygotowanie to minuty, nie wieczór."
   },
@@ -214,7 +214,7 @@
     "q1": "Czym jest Peravenor?",
     "a1": "Miejsce pracy nauczyciela. Grupy, plan, lekcje, prace domowe, obecność i finanse — w jednym miejscu, zamiast dziesiątek kart, czatów i arkuszy. Zawsze widzisz, kto ile jest winien, co zadane i kto oddał, kto był na zajęciach. Jeśli chcesz, uczeń dostaje własny panel z planem, ocenami, materiałami i postępami.",
     "q2": "Ile to kosztuje?",
-    "a2": "Plan podstawowy jest darmowy i wystarcza, by prowadzić pierwszych uczniów. Do pracy bez ograniczeń jest plan Pro. Podłączenie płatności za subskrypcję jest w najbliższych planach; obecnie ograniczenia nie blokują pracy.",
+    "a2": "Plan podstawowy jest darmowy i bezterminowy: wystarcza, by prowadzić pierwszych uczniów. Gdy grup i uczniów przybywa, są plany płatne. Funkcje są takie same we wszystkich planach, różnią się tylko limity.",
     "q3": "Czy można prowadzić solo, bez rejestracji uczniów?",
     "a3": "Tak. Dodajesz ucznia bez konta — tylko imię i kontakt, bez jego udziału. Prowadzisz plan i obecność, zadłużenie liczy się automatycznie. Gdy zajdzie potrzeba, historię można przenieść na osobiste konto ucznia bez utraty danych.",
     "q4": "Gdzie to działa i czy trzeba coś instalować?",
@@ -265,7 +265,7 @@
   "student": {
     "createAccount": "Załóż konto ucznia",
     "haveAccount": "Mam już konto",
-    "heroLabel": "Dla uczniów — za darmo",
+    "heroLabel": "Dla uczniów",
     "heroTitle1": "«Co było zadane?»",
     "heroTitle2": "Już nie Twoje pytanie.",
     "heroSubtitle": "Plan, zadania, oceny i saldo — od razu na telefonie. Do tego własna nauka: swoje tematy, testy z AI, słownictwo i postępy. Nawet jeśli nauczyciela nie ma na platformie.",
@@ -322,8 +322,8 @@
     "short2d": "Osobiste postępy, materiały lekcji, notatki i słownik — w jednym panelu.",
     "short3t": "z telefonu",
     "short3d": "Działa w przeglądarce — nic nie trzeba instalować.",
-    "short4t": "za darmo",
-    "short4d": "Panel ucznia jest darmowy. Płacisz tylko za zajęcia — nauczycielowi.",
+    "short4t": "z nauczycielem za darmo",
+    "short4d": "Zajęcia, zadania i saldo u nauczyciela są za darmo. Subskrypcja jest dla uczących się samodzielnie: ścieżki, słownik i testy AI.",
     "howLabel": "// jak zacząć",
     "howTitle": "Trzy kroki",
     "step1t": "Rejestracja",
@@ -337,7 +337,7 @@
     "sq1": "Co daje Peravenor uczniowi?",
     "sa1": "Całą naukę w jednym miejscu: plan z linkami do zajęć, prace domowe z terminami, oceny, obecność i zadłużenie. Plus osobiste narzędzia — postępy nauki, materiały lekcji, notatki i słownik. Nie trzeba przewijać czatów i przypominać sobie, co zadane i kiedy zajęcia.",
     "sq2": "Czy dla ucznia to płatne?",
-    "sa2": "Osobisty panel ucznia jest darmowy. Za same zajęcia płacisz nauczycielowi, a platforma pokazuje, ile naliczono i zapłacono. Wpłatę możesz wysłać prosto w aplikacji, dołączając potwierdzenie — nauczyciel ją zatwierdzi.",
+    "sa2": "Wszystko, co dotyczy nauczyciela, jest darmowe: plan zajęć, zadania, oceny i saldo. Do samodzielnej nauki jest darmowa próba: 1 ścieżka, 50 słów i 5 zapytań AI dziennie. Dalej subskrypcja od 29 zł miesięcznie.",
     "sq3": "Czy trzeba instalować aplikację?",
     "sa3": "Nie. Wszystko działa w przeglądarce telefonu i komputera. Jeśli chcesz, aplikację można dodać na ekran główny (PWA).",
     "sq4": "Jak się zarejestrować i trafić do nauczyciela?",
@@ -387,6 +387,6 @@
     "proTagline": "Do aktywnej pracy",
     "maxName": "Maksymalny",
     "maxTagline": "Praktycznie bez ograniczeń",
-    "vatNote": "Ceny w dolarach amerykańskich. Ostateczna kwota i podatki — na stronie płatności."
+    "vatNote": "Ceny w złotych. Ostateczna kwota i podatki — na stronie płatności."
   }
 }

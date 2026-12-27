@@ -170,7 +170,12 @@
     "roleStudent": "Jestem uczniem",
     "roleTeacherHint": "Prowadzę uczniów, grupy, zadania i płatności",
     "roleStudentHint": "Uczę się sam lub u swojego nauczyciela",
-    "loginHint": "Jedno logowanie dla nauczycieli i uczniów — właściwy panel otworzy się sam."
+    "loginHint": "Jedno logowanie dla nauczycieli i uczniów — właściwy panel otworzy się sam.",
+    "legalPre": "Zakładając konto, akceptujesz",
+    "legalTerms": "regulamin",
+    "legalAnd": "i",
+    "legalPrivacy": "politykę prywatności",
+    "legalMinor": "Jeśli masz mniej niż 16 lat, załóż konto razem z rodzicem lub opiekunem."
   },
   "calendar": {
     "title": "Plan",

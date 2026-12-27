@@ -4,9 +4,11 @@
     "action": "Tarifs",
     "resource": {
       "groups": "groupes",
+      "groups_one": "groupe",
       "students": "élèves",
       "courses": "cours particuliers",
       "tracks": "parcours d'apprentissage",
+      "tracks_one": "parcours d'apprentissage",
       "vocab": "mots dans le lexique",
       "notes": "notes"
     }
@@ -170,7 +172,12 @@
     "roleStudent": "Je suis élève",
     "roleTeacherHint": "J'enseigne : élèves, groupes, devoirs, paiements",
     "roleStudentHint": "J'apprends seul ou avec mon enseignant",
-    "loginHint": "Une seule connexion pour enseignants et élèves — le bon espace s’ouvre automatiquement."
+    "loginHint": "Une seule connexion pour enseignants et élèves — le bon espace s’ouvre automatiquement.",
+    "legalPre": "En créant un compte, vous acceptez les",
+    "legalTerms": "conditions d'utilisation",
+    "legalAnd": "et la",
+    "legalPrivacy": "politique de confidentialité",
+    "legalMinor": "Si tu as moins de 16 ans, inscris-toi avec un parent ou un tuteur."
   },
   "calendar": {
     "title": "Planning",

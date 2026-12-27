@@ -265,7 +265,7 @@
   "student": {
     "createAccount": "Créer un compte élève",
     "haveAccount": "J'ai déjà un compte",
-    "heroLabel": "Pour les élèves — gratuit",
+    "heroLabel": "Pour les élèves",
     "heroTitle1": "« C’était quoi, les devoirs ? »",
     "heroTitle2": "Ce n’est plus votre question.",
     "heroSubtitle": "Emploi du temps, devoirs, notes et solde, directement sur votre téléphone. Et votre propre travail : vos sujets, des quiz IA, du vocabulaire et votre progression. Même si votre professeur n’est pas sur la plateforme.",
@@ -322,8 +322,8 @@
     "short2d": "Progression personnelle, supports de cours, notes et vocabulaire — dans un seul espace.",
     "short3t": "sur mobile",
     "short3d": "Fonctionne dans le navigateur — rien à installer.",
-    "short4t": "gratuit",
-    "short4d": "L'espace élève est gratuit. Vous ne payez que les cours — à l'enseignant.",
+    "short4t": "gratuit avec un enseignant",
+    "short4d": "Cours, devoirs et solde avec votre enseignant sont gratuits. L'abonnement sert à étudier seul : parcours, lexique et tests avec IA.",
     "howLabel": "// comment démarrer",
     "howTitle": "Trois étapes",
     "step1t": "Inscrivez-vous",
@@ -337,7 +337,7 @@
     "sq1": "Qu'apporte Peravenor à un élève ?",
     "sa1": "Toutes vos études au même endroit : planning avec les liens vers les cours, devoirs avec échéances, notes, présence et solde. Plus des outils personnels — progression, supports de cours, notes et vocabulaire. Sans avoir à fouiller les messageries ni à vous rappeler ce qui est donné et quand a lieu le cours.",
     "sq2": "Est-ce payant pour l'élève ?",
-    "sa2": "L'espace élève est gratuit. Vous payez les cours vous-même à l'enseignant, et la plateforme montre ce qui est facturé et ce qui est payé. Vous pouvez envoyer un paiement avec justificatif directement dans l'application — l'enseignant le valide.",
+    "sa2": "Tout ce qui concerne votre enseignant est gratuit : emploi du temps, devoirs, notes et solde. Pour étudier seul, il existe un essai gratuit : 1 parcours, 50 mots et 5 requêtes IA par jour. Ensuite, l'abonnement commence à 29 zł par mois.",
     "sq3": "Faut-il installer une application ?",
     "sa3": "Non. Tout fonctionne dans le navigateur, sur téléphone comme sur ordinateur. Si vous le souhaitez, l'application peut être ajoutée à l'écran d'accueil (PWA).",
     "sq4": "Comment m'inscrire et rejoindre mon enseignant ?",
@@ -383,6 +383,6 @@
     "proTagline": "Pour un usage soutenu",
     "maxName": "Maximum",
     "maxTagline": "Pratiquement sans limites",
-    "vatNote": "Prix en dollars américains. Le montant final et les taxes sont affichés au moment du paiement."
+    "vatNote": "Prix en zlotys polonais. Le montant final et les taxes sont affichés au moment du paiement."
   }
 }

@@ -29,6 +29,7 @@ export default function Header({ role = 'teacher', onLogin, onRegister }) {
     ? [
         { key: 'features', onClick: () => scrollTo('features') },
         { key: 'how',      onClick: () => scrollTo('how') },
+        { key: 'pricing',  onClick: () => scrollTo('pricing') },
         { key: 'faq',      onClick: () => scrollTo('faq') },
       ]
     : [

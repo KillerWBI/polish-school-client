@@ -4,9 +4,11 @@
     "action": "Plans",
     "resource": {
       "groups": "groups",
+      "groups_one": "group",
       "students": "students",
       "courses": "individual courses",
       "tracks": "study tracks",
+      "tracks_one": "study track",
       "vocab": "words in the dictionary",
       "notes": "notes"
     }
@@ -170,7 +172,12 @@
     "roleStudent": "I'm a student",
     "roleTeacherHint": "I teach students, groups, homework, payments",
     "roleStudentHint": "I study on my own or with my teacher",
-    "loginHint": "One sign-in for teachers and students — the right dashboard opens automatically."
+    "loginHint": "One sign-in for teachers and students — the right dashboard opens automatically.",
+    "legalPre": "By creating an account you accept the",
+    "legalTerms": "terms of use",
+    "legalAnd": "and the",
+    "legalPrivacy": "privacy policy",
+    "legalMinor": "If you are under 16, sign up together with a parent or guardian."
   },
   "calendar": {
     "title": "Schedule",

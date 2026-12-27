@@ -4,7 +4,7 @@
   "footerPrivacy": "Confidentialité",
   "footerTerms": "Conditions d'utilisation",
   "footerSupport": "Assistance",
-  "updated": "19 juillet 2026",
+  "updated": "26 décembre 2026",
   "privacy": {
     "title": "Politique de confidentialité",
     "intro": "La présente Politique décrit comment Artem Proskurovskyi (personne physique, Poznań, Pologne) (l'« Opérateur », « nous ») collecte, utilise et protège les données personnelles des utilisateurs du service Peravenor, accessible à l'adresse peravenor.com (le « Service »). En utilisant le Service, vous acceptez la présente Politique.",
@@ -28,7 +28,8 @@
       "E-mail — Resend (e-mails de confirmation, notifications, réponses de l'assistance).",
       "Paiements — Paddle (merchant of record ; gestion des abonnements et des taxes).",
       "Supervision des erreurs — Sentry.",
-      "Fonctions d'IA — un fournisseur de modèles tiers (par ex. Groq) : les énoncés des devoirs et des thèmes sont transmis pour générer des tests, des mots et des feuilles de route (sans données personnelles superflues)."
+      "Fonctions d'IA — un fournisseur de modèles tiers (par ex. Groq, OpenRouter) : les énoncés des devoirs et des thèmes sont transmis pour générer des tests, des mots et des feuilles de route (sans données personnelles superflues).",
+      "Langue et taux de change — ipwho.is (le pays est déterminé à partir de l'adresse IP pour choisir la langue de l'interface) et open.er-api.com (taux de change)."
     ],
     "s3end": "Nous ne vendons pas de données personnelles.",
     "s4t": "Transferts internationaux de données",
@@ -65,7 +66,7 @@
     ],
     "s4t": "Remboursements",
     "s4": [
-      "Une fois le paiement effectué, les sommes ne sont pas remboursables. Si vous résiliez l'abonnement, l'accès à l'offre payante est maintenu jusqu'à la fin de la période déjà réglée, après quoi le renouvellement automatique n'a pas lieu.",
+      "Dans les 14 jours suivant le premier paiement, nous remboursons la totalité sur demande, sans justification (voir la Politique de remboursement). Passé ce délai, la période réglée n'est pas remboursée : en cas de résiliation, l'accès est maintenu jusqu'à son terme, puis l'abonnement n'est pas renouvelé.",
       "Cette règle ne limite ni les droits des consommateurs prévus par les dispositions impératives, ni les règles applicables du prestataire de paiement Paddle. Pour les questions de paiement — via le formulaire d'assistance."
     ],
     "s5t": "Contenu de l'utilisateur",

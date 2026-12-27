@@ -265,7 +265,7 @@
   "student": {
     "createAccount": "Crear cuenta de estudiante",
     "haveAccount": "Ya tengo cuenta",
-    "heroLabel": "Para estudiantes: gratis",
+    "heroLabel": "Para estudiantes",
     "heroTitle1": "«¿Qué había de tarea?»",
     "heroTitle2": "Ya no es su pregunta.",
     "heroSubtitle": "Horario, tareas, notas y saldo, directamente en el móvil. Además su propio estudio: sus temas, test con IA, vocabulario y progreso. Aunque su profesor no esté en la plataforma.",
@@ -322,8 +322,8 @@
     "short2d": "Progreso personal, materiales de clase, notas y vocabulario — en un solo panel.",
     "short3t": "en el móvil",
     "short3d": "Funciona en el navegador — no hay que instalar nada.",
-    "short4t": "gratis",
-    "short4d": "El panel del estudiante es gratuito. Solo pagas las clases — al docente.",
+    "short4t": "gratis con docente",
+    "short4d": "Las clases, las tareas y el saldo con tu docente son gratis. La suscripción es para estudiar por tu cuenta: rutas, vocabulario y tests con IA.",
     "howLabel": "// cómo empezar",
     "howTitle": "Tres pasos",
     "step1t": "Regístrate",
@@ -337,7 +337,7 @@
     "sq1": "¿Qué le aporta Peravenor a un estudiante?",
     "sa1": "Todos tus estudios en un solo sitio: horario con enlaces a las clases, deberes con fechas límite, notas, asistencia y saldo. Además de herramientas propias — progreso de aprendizaje, materiales de clase, notas y vocabulario. Sin tener que rebuscar en los chats ni recordar qué está asignado y cuándo es la clase.",
     "sq2": "¿Es de pago para el estudiante?",
-    "sa2": "El panel del estudiante es gratuito. Al docente le pagas las clases en sí, y la plataforma muestra cuánto se ha facturado y cuánto se ha pagado. Puedes enviar un pago con justificante desde la propia aplicación — el docente lo aprueba.",
+    "sa2": "Todo lo relacionado con tu docente es gratis: horario, tareas, notas y saldo. Para estudiar por tu cuenta hay una prueba gratuita: 1 ruta, 50 palabras y 5 consultas de IA al día. Después, la suscripción cuesta desde 29 zł al mes.",
     "sq3": "¿Hay que instalar una aplicación?",
     "sa3": "No. Todo funciona en el navegador, en el móvil y en el ordenador. Si quieres, la aplicación se puede añadir a la pantalla de inicio (PWA).",
     "sq4": "¿Cómo me registro y llego hasta mi docente?",
@@ -383,6 +383,6 @@
     "proTagline": "Para trabajar de forma activa",
     "maxName": "Máximo",
     "maxTagline": "Prácticamente sin límites",
-    "vatNote": "Precios en dólares estadounidenses. El importe final y los impuestos se muestran al pagar."
+    "vatNote": "Precios en eslotis polacos. El importe final y los impuestos se muestran al pagar."
   }
 }

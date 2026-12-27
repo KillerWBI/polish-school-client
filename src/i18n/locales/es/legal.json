@@ -4,7 +4,7 @@
   "footerPrivacy": "Privacidad",
   "footerTerms": "Condiciones de uso",
   "footerSupport": "Soporte",
-  "updated": "19 de julio de 2026",
+  "updated": "26 de diciembre de 2026",
   "privacy": {
     "title": "Política de privacidad",
     "intro": "Esta Política describe cómo Artem Proskurovskyi (persona física, Poznań, Polonia) (el «Operador», «nosotros») recoge, utiliza y protege los datos personales de los usuarios del servicio Peravenor, disponible en peravenor.com (el «Servicio»). Al utilizar el Servicio, usted acepta esta Política.",
@@ -28,7 +28,8 @@
       "Correo electrónico — Resend (correos de confirmación, notificaciones, respuestas de soporte).",
       "Pagos — Paddle (merchant of record; gestión de suscripciones e impuestos).",
       "Monitorización de errores — Sentry.",
-      "Funciones de IA — un proveedor externo de modelos (p. ej. Groq): se envían los enunciados de tareas y temas para generar tests, palabras e itinerarios (sin datos personales innecesarios)."
+      "Funciones de IA — un proveedor externo de modelos (p. ej. Groq, OpenRouter): se envían los enunciados de tareas y temas para generar tests, palabras e itinerarios (sin datos personales innecesarios).",
+      "Idioma y tipos de cambio — ipwho.is (el país se determina por la dirección IP para elegir el idioma de la interfaz) y open.er-api.com (tipos de cambio)."
     ],
     "s3end": "No vendemos datos personales.",
     "s4t": "Transferencias internacionales de datos",
@@ -65,7 +66,7 @@
     ],
     "s4t": "Reembolsos",
     "s4": [
-      "Una vez efectuado el pago, los importes no son reembolsables. Si cancela la suscripción, el acceso al plan de pago se mantiene hasta el final del periodo ya abonado, tras lo cual no se produce la renovación automática.",
+      "En los 14 días siguientes al primer pago devolvemos el importe íntegro si lo solicita, sin necesidad de justificarlo (consulte la Política de reembolso). Pasado ese plazo, el periodo abonado no se reembolsa: si cancela, conserva el acceso hasta que termine y la suscripción no se renueva.",
       "Esta regla no limita los derechos del consumidor previstos por la legislación imperativa ni las reglas aplicables del proveedor de pagos Paddle. Para cuestiones de pago, use el formulario de soporte."
     ],
     "s5t": "Contenido del usuario",
